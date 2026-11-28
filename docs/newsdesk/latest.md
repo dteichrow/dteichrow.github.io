@@ -1,5 +1,5 @@
 # The Pathogen Dispatch
-Collection: 2026-11-28T02:18:36
+Collection: 2026-11-28T10:28:27
 
 ## Measles transmission and vaccination
 Monitoring: News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....
@@ -10,14 +10,11 @@ Monitoring: EBOLA BUNDIBUGYO VIRUS DISEASE OUTBREAK Democratic Republic of the C
 ## Dengue and arboviruses
 Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 
-## Polio and wastewater surveillance
-Monitoring: WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)
-
 ## Tuberculosis and antimicrobial resistance
 Monitoring: Innovations in Tuberculosis Treatment Using Differentiated Service Delivery, North Central Nigeria, 2021-2022.
 
-## COVID-19 and SARS-CoV-2
-Monitoring: Zero-code deep learning platform for diagnosing tuberculosis and COVID-19 via chest X-ray findings.
+## Polio and wastewater surveillance
+Monitoring: WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)
 
 ### News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....
 Publication date not established · Retrieved Nov 28, 2026
@@ -25,9 +22,19 @@ Learn more about the Sunset process and provide feedback. Limited detail was ava
 https://www.dshs.texas.gov/news-alerts/dshs-alerts-clinicians-public-about-montgomery-county-measles-outbreak
 
 ### Pennsylvania Races to Stem Measles Outbreak as Amish Wedding Season Draws Crowds
-Published Nov 27, 2026 · Retrieved Nov 28, 2026
+Published Nov 28, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://www.wsj.com/health/pennsylvania-races-to-stem-measles-outbreak-as-amish-wedding-season-draws-crowds-75e0d190
+
+### Ugandans can resume travel through Doha as Qatar lifts Ebola restrictions
+Published Nov 28, 2026 · Retrieved Nov 28, 2026
+Copyright © 2026 Mid-Day Infomedia Ltd. Alan Kasujja, government spokesperson, told reporters in Kampala, Uganda's capital, that normal entry and transit arrangements for Ugandans traveling through Qatar's capital of Doha have resumed, Xinhua News Agency reported. Limited detail was available from feed metadata alone.
+https://www.mid-day.com/news/world-news/article/ugandans-can-resume-travel-through-doha-as-qatar-lifts-ebola-restrictions-23661725
+
+### Canada Extends Visa Curbs Despite End of Uganda’s Ebola Outbreak
+Published Nov 27, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://chimpreports.com/canada-extends-visa-curbs-despite-end-of-ugandas-ebola-outbreak/
 
 ### Nahid Rana tests positive for dengue, South Africa T20Is in doubt
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
@@ -54,6 +61,11 @@ Published Nov 27, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://www.eewmagazineonline.com/latest-news/2026/11/27/congo-ebola-outbreak-deaths-near-6000-fighting
 
+### Democratic Republic of the Congo: More Than 12,000 Confirmed Ebola Cases, an Outbreak Still Out of Control
+Published Nov 27, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://africanews.dz/eng/index.php/2026/11/27/democratic-republic-of-the-congo-more-than-12000-confirmed-ebola-cases-an-outbreak-still-out-of-control/
+
 ### Ebola cases cross 12,000 in DR Congo KIGALI, Rwanda – The number of confirmed Ebola cases in the Democratic Republic of Congo has crossed 12,000 since the outbreak declaration in May, official data showed on Thursday as health authorities struggle t
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
@@ -74,6 +86,16 @@ Published Nov 26, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://www.commondreams.org/news/ebola-congo-outbreak
 
+### DR Congo Ebola Outbreak Tops 12,000 Cases and 5,900 Deaths
+Published Nov 26, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://www.telesurenglish.net/dr-congo-ebola-12000-cases-5900-deaths/
+
+### Congo's Ebola outbreak passes 12,000 confirmed cases and 5,904 deaths
+Published Nov 26, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://mlq.ai/news/congos-ebola-outbreak-passes-12000-confirmed-cases-and-5904-deaths/
+
 ### Officials: Ebola cases pass 12,000 in DR Congo, deaths rise to 5,900
 Published Nov 26, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
@@ -83,16 +105,6 @@ https://www.upi.com/Top_News/World-News/2026/11/26/congo-Ebola-cases-pass-12000-
 Published Nov 26, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://www.columbiamissourian.com/news/nation_world/ebola-outbreak-in-congo-reaches-12-000-cases-as-violence-forces-some-responders-to-evacuate/article_ffb532e3-18f5-5e68-92b9-f6db1c6e9f7b.html
-
-### Integrated wastewater and clinical genomic surveillance for high-resolution tracking of measles virus evolution and transmission
-Published Nov 26, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://www.nature.com/articles/s41591-026-04754-3
-
-### Congo’s Ebola cases exceed 12,000 as responders struggle to contain outbreak
-Published Nov 26, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://www.cnbcafrica.com/2026/congos-ebola-cases-exceed-12000-as-responders-struggle-to-contain-outbreak
 
 ### Ebola cases reach 12,000 in Congo as second-largest outbreak on record grows
 Published Nov 26, 2026 · Retrieved Nov 28, 2026
@@ -114,45 +126,55 @@ Published Nov 26, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.sky.com/video/drc-ebola-outbreak-continues-to-spread-13616829
 
-### Hong Kong Suspends Poultry Imports from Korea Due to H5N1 and H5N9 Avian Influenza Outbreaks
+### DR Congo Ebola outbreak tops 12,000 cases amid fighting
 Published Nov 26, 2026 · Retrieved Nov 28, 2026
-Photo source: reference image A CFS spokesman said that according to the Census and Statistics Department, Hong Kong imported about 80 tonnes of frozen poultry meat and about 11.48 million poultry eggs from Korea in the first nine months of this year. "The CFS has contacted the Korean authority over the issues and will closely monitor information issued by the WOAH and the relevant authorities on the avian influenza outbreaks. Guard against bogus claims that Hong Kong driving licences can be applied for through "direct issue" without supporting documents
-https://www.bastillepost.com/global/article/6399964-hong-kong-suspends-poultry-imports-from-korea-due-to-h5n1-and-h5n9-avian-influenza-outbreaks
+Limited detail was available from feed metadata alone.
+https://sana.sy/en/health/2362072/
+
+### Congo confirms 12,000 cases as Ebola outbreak worsens due to conflict
+Published Nov 26, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://www.thenews.com.pk/latest/1425226-congo-confirms-12000-cases-as-ebola-outbreak-worsens-due-to-conflict
+
+### It is the fastest-growing Ebola outbreak in history and nearly half the 12,021 people confirmed to have the virus have died, according to data from Congo’s Ministry of Health. It is also the deadliest of Congo’s 17 outbreaks and is on track to surpass the death toll from the West African outbreak that killed 11,000 people between 2014 and 2016. The outbreak declared in May is caused by the rare Bundibugyo virus, for which there is no approved vaccine or treatment. Response teams are battling armed conflict, poor roads and violence from residents fueled by mistrust and misinformation. Ebola spreads through direct contact with the blood or other bodily fluids of people who are sick or have died from the disease. Containing the disease requires quickly identifying and treating patients in isolation, monitoring people who may have been exposed and safely burying the dead. | via Associated Press
+Published Nov 26, 2026 · Retrieved Nov 28, 2026
+| via Associated Press Facebook
+https://www.facebook.com/PhilippineSTAR/photos/it-is-the-fastest-growing-ebola-outbreak-in-history-and-nearly-half-the-12021-pe/1712092487621290/
+
+### Ebola outbreak hits record scale in Congo as rebel fighting hampers containment
+Published Nov 26, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMiowFBVV95cUxPdlQtT2k0R2VaaV9SaGhkVmR4T3hBMWJDaXB4dFdWeGRadG55cGd6UjNCRHIzRXJUZnlGTlZNdWpDZ012dWswT1U3djNocmxubjI4RlRBdHBtUmdMTHA0T0RJZ3Y4aF9GWlVMZGU5cnJwNlkxSmhGbE0xY1lrdTFjNjhLbVlSSjBXY2lmODRtSGJ2REs3NmhYV0hSeGVLSy1KWXRR0gGoAUFVX3lxTE5lc09rdlFmWmJfMXp6Z2lFbVBZUW1nc3gzalp1bnl0NXluODJmQk5FTkR6VHJzTXRILVZ5emVIUVRPUkpncFl6Q0RCbDV1d2phT01KS3ptcDNFdzRtdm9QLUpqUnBvNjkweEVodExud25PTEZybUpUVHBKN3BocVE4R29DejQ2WDRfVVl0OVFKUmcwMDFZNXlRUjBuWGFhWEd3RGJzMC1qMg?oc=5
+
+### Ebola outbreak in DR Congo reaches 12,000 cases
+Published Nov 26, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWJuUVdWUUZtN0dya0dEOEx6QU0wb1VuelZBTjlKSzdTRFljNXlYTTdQQ1VDVUwzZzdHdUp1NG1aM3hLNDV1TlpURnhRQmRRSWNYcnhlTmdra3RkRFdXWnE0WGlkRlhIdUNRRExfeVQwLTAzM216M1BCOGV6RmZUYk5SMF8zYVNpc2U4eVpZZ245TjNHb3AzVQ?oc=5
 
 ### DR Congo Ebola cases surpass 12,000 as fighting disrupts response in east
 Published Nov 26, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://www.aljazeera.com/news/2026/11/26/dr-congo-ebola-cases-surpass-12000-as-fighting-disrupts-response-in-east
-
-### Zero-code deep learning platform for diagnosing tuberculosis and COVID-19 via chest X-ray findings.
-Published Nov 26, 2026 · Retrieved Nov 28, 2026
-Upon internal validation for 300 cases, the constructed model displayed a slight drop in performance, with the AUC and other metrics decreasing to 0.997 and 0.967, respectively. Orange data mining software was utilized for the implementation of a deep neural network for diagnostic purposes of 268 each for controls, TB, and COVID-19 cases, while extracting 100 cases from each class for further external validation. However, the AUC and accuracy dropped to 0.88 and 66% after external validation.
-https://pubmed.ncbi.nlm.nih.gov/43099781/
+https://news.google.com/rss/articles/CBMitAFBVV95cUxNVzFQakZZX0tuY3NBTmY5c2ZxUVMtalhoRWEzMkx1YjFFb0luaHJYSzRpSFF5RExpX3ZqTmd6TjZOb0UyaWt0UVcwLXhZYm42ZUZrZkV1MTZvM0hweGZHX1NvN0RyeE0tdm5DdFhDUHZKQWxyN3MzYUowUnJpNXNobEVfdnN1OFZKMW5Hd1VTMEVsMnROb0ZZVEkyRWx0VF9ac25pQjg0Sl9OdnFBSHBBY2JNbnjSAboBQVVfeXFMTnNqSlM3NkdSazIteU1tVDJBNDkwYTVEV3NsYU1ScEJHWWgyS25WWGdGcWk1YTdxaGp1QVJDeGJJS09ZNlpaemJXVnZRckM1Y3pmRlI3bUFoVjJWODdIT0h0cHVpcHVUcno5UnRPc1N3OTFGWlVKaFVpQ3lYZkpOWEgyZmNYeW5xM3lINkhaVXRRaExjWlBWWGFLRkVRUzUxWTQ0YTdkb1FNcXBGdl9KWTJQdF8yb1pOQ25R?oc=5
 
 ### Rebel clashes disrupt fight against Congo's deadliest Ebola outbreak
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://www.stuff.co.nz/world-news/361063823/rebel-clashes-disrupt-fight-against-congos-deadliest-ebola-outbreak
+https://news.google.com/rss/articles/CBMisgFBVV95cUxPZEVBdnl0ZXJPVXg4QlhUY2ozSG9mNUpUTU9vWFZhZGl1MDQtSkx5TV9Rc0JmdG1TUHNXVDJBd0hQb1RYdGNYQnlSZ0FlYkFLTG9RQzBMZE8tbmZ0cjdoYmt2UFdCZ2FYOXFmb0F6aVRUTkJtdkhJN0xGWi1nZ2ZyNkRCQkhUX3hyZzJJN3h4b2xZQVdxSG9ZcDlOemxKcFNhWEo4YXk1TVBzb05JLU9DOXdn?oc=5
 
 ### Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response - ABC News - Breaking News, Latest News and Videos
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://abcnews.com/International/wireStory/fighting-eastern-congo-forces-ebola-workers-evacuate-threatening-138449760
+https://news.google.com/rss/articles/CBMiugFBVV95cUxOU1dLZFhDbFhEaVhGWnVSNk00ZFMyd05tM0RpQktVZTNveUE0LUdkSk16UVRtMTBPSGtzcFB3VTV3ajQ5cG01bVR6ckZ4UHAwdmFzdWZwWlV3Wm1XMWhfb0pwcENPRk9faVFtbkJMQ05tSXp3ZjVWUzUwRlJuZ25yOFduR29kRmZ4NUc5azcyV0tYRWZCNWE3a1htRjV0cUt1bndGVERjTjU0cW42NnJpZl83ZTRnRjFHQkHSAb8BQVVfeXFMTlpuZVJZaTRRWFFmQVlIc3JPT3Z4bE1yUmE4WlZmeURRY2x4cEd6ekc3MU5xbnU1VWE0Uzd0UElibnJNdy1rY0VGUVVRelFuZHN5bDladWJRR2RxVHlNZW1YQ2QzQ3p4VXFrRXNSa3UxSC0taDFoOHpvVXJmN0NmWW9EU1NhY1h4NXliS2NEaDZLM21PT29vNFFNaENEQm5DZUhybk44dDRhNnlqbWRfMG5uTk41UUxES3VCMHFpN0E?oc=5
 
 ### Ebola burial teams struggle to keep pace with deaths in eastern Congo (Video)
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://www.socialnews.xyz/2026/11/25/ebola-burial-teams-struggle-to-keep-pace-with-deaths-in-eastern-congo-video/
+https://news.google.com/rss/articles/CBMitAFBVV95cUxOMS1NMXFpQnBOTXJnaUo2R0pvd25ETW5MQVFVRFZqRkRoYnhzbElRY2t3UTlhR3Jsenlxc1NUWWdMYU5sNDIwV2hJbDhydzRkeUFHSGJ0SjZpSU9HQVFELWFrdkZrS3FOejB2V2FwZDRuVS1WeXlzR0hmcnFibVVwUk5FcE40Z052Z2tZWEtxbVhQRms3LUx1d1BnWUItNDgxNWZVVzRQOGx0dXZDWFFaaTJQMHrSAbQBQVVfeXFMTjEtTTFxaUJwTk1yZ2lKNkdKb3duRE1uTEFRVURWakZEaGJ4c2xJUWNrd1E5YUdybHp5cXNTVFlnTGFObDQyMFdoSWw4cnc0ZHlBR0hidEo2aUlPR0FRRC1ha3ZGa0txTnowdldhcGQ0blUtVnl5c0dIZnJxYm1VcFJORXBONGdOdmdrWVhLcW1YUEZrNy1MdXdQZ1lCLTQ4MTVmVVc0UDhsdHV2Q1hRWmkyUDB6?oc=5
 
 ### Fighting in eastern Congo forces Ebola workers to evacuate, threatening outbreak response
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://www.thestar.com/news/world/africa/fighting-in-eastern-congo-forces-ebola-workers-to-evacuate-threatening-outbreak-response/article_09d83339-a854-5f76-9274-0b804ae6ec8e.html
-
-### Democratic Republic of the Congo, Kenya, Nigeria, Uganda | Ebola Bundibugyo virus disease outbreak and EU response - DG ECHO Daily Map | 25/11/2026
-Published Nov 25, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://reliefweb.int/map/democratic-republic-congo/democratic-republic-congo-kenya-nigeria-uganda-ebola-bundibugyo-virus-disease-outbreak-and-eu-response-dg-echo-daily-map-25112026
+https://news.google.com/rss/articles/CBMijAJBVV95cUxPVHI3cnl0U2pUQ0toSFNKa2Y1VVhneGFmOG9maVNSQmF0SlZBT0ItdXdDRWZtR29Oczk1UjBxdUswZnFpVXF3VzlxZnBTY3hPRlF0aDRNVHZnam9pUUJwaE9QUnVwenlzZmpMLWJnU05Ycl96alFfZUlqaUx6UEVqMk1DWENDWUJXa1c1cWVPR1lxNFpZV0FNekM4TVpqVDl4VzZrMTFobDVnSGY0RG9iOTRVeF8zclRUT25OQThtWnFCRkUyNXdpWm0zRElaMjY3NGxOM3VkMDI2SkpaT2xpbkJONEhnNHhkYjhvYWpVZEFhWWFfbGp3Mjd4WTBySlVreVM5UTN1UE1XeWtr?oc=5
 
 ### Florida dengue cases hit 669. See where the outbreak spreading
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
@@ -194,6 +216,11 @@ Published Nov 24, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMiowFBVV95cUxNNUV4WFFRSThobE8zSUd3UDU5TFN5VGdsVjZZVnQwc3NsMUI5YTk2Z0dtV1o3TEtMTU9yLUFtemdxLXh4NnRpeVFfMHlvNDU0ZjBucUxJXzB5bkNNaG9hbHkwd25PeU0tbFFfdlFPMHlBb1pIM1A3Nk9wamJsSFlYQjJYSnp6NjJ5VG4xaU93cGM3a3NvVEJnaUVOcDE0UGxTVmNN?oc=5
 
+### India develops first indigenous H5N1 vaccine to protect poultry from bird flu
+Published Nov 24, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://dailynews.lk/2026/11/25/world/1052734/india-develops-first-indigenous-h5n1-vaccine-to-protect-poultry-from-bird-flu/
+
 ### Wisconsin reports third measles-related death this year
 Published Nov 24, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
@@ -203,11 +230,6 @@ https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQUplbmt6ZkRzUWE1ZzhVWFU2T0d
 Published Nov 24, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMiogFBVV95cUxNUTkyOG4yQzIyQnFQZ1NXQV9hYThXeW9hczkyZW9uU1RFbEc4YmducHVqdWdBS0JKSzVoLWtJbFM4MDUtTzZ1Y0ZsZ1U4ZnppMGVtZjUyWUhvVzZ2Xy10a0VpSUdYQnBXTWtJcHNYMTE5djBsdVBiZ1JLM0hQbjFONWhaR2ozN1B6Zndsc1h3azRQNmxHZGZEWVhEbTJxNWViU2c?oc=5
-
-### Too young to be vaccinated for measles? How babies face growing threats from outbreaks
-Published Nov 24, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMioAFBVV95cUxNN0pUUUswZ0g3ekZtSDdTLThGOHdxY0dGQ1BaQWF1RUdLZ0ladWlKV2xya0YyVFRETEdyYnZZODMyUEVIbjhkZXFnU2N6dk1RNldSdUcwNXZCM0w0MngweDdsakdyM3hfSnVId1BVWTI4ME9QSDVxUXJTNklRbjJaZlNTaWtraW9HZi1yTEtWLV8tOGxzcU55aDl5SUNCbmgx?oc=5
 
 ### 9th measles death recorded in Pennsylvania as outbreak surpasses 1,600 cases in the state
 Published Nov 24, 2026 · Retrieved Nov 28, 2026
@@ -234,25 +256,30 @@ Published Nov 23, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWpZbHRDbEREckI4XzY3dDkwaEFsSjgyUmR1TWpyUHVKZDBvZnZWbnN2M0xuZGxFWE1aRzdXT3BOWlp5QUpUYy11VHowMzRaX3hLTW9iOTE0NW0tOHhmdkF2MUVoTWhrbzhYc1Vqc0FabmdjMVl3dFB4QkEzU3NQS3lVXzFxOFMxQzlIYlhTOG5YYVo1OUZ5a2F4aGtwbjQwdjNlcEZOU1VHYkxEY0s5SzZWeVFnMXZlTmRGSA?oc=5
 
-### WHO chief says fighting near Congo Ebola outbreak area disrupts response efforts
+### The current Ebola outbreak is growing faster than any outbreak of the disease ever. How can it be stopped?
 Published Nov 23, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMisgFBVV95cUxQdmo1S010Q1RXNERVdHY5bDdDbG8yR1FHUzJnQlB2SzRuWEFEY29ienVRb3pjRXE1ZTh0UG84d1AwdFRTdm1KSVUwMTJ0NWt4cnVkdjUyZ2dGZzVWejR4b1Y4Rjh0WDRWb3BoT0pTYmU2eHhUSTBUQTgtdHFFWTlSd0JxTFB0QVpFLWt4eEc2QXFnVFJvUFBHdGNicUVFSzJWWGN4UTlyQjNRd1BpRnptVHJR?oc=5
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxORzd1WnNWbkRqWnJZLWNybnhTOW1zLXdQZTF2ckN1c3lueXdQck1FWUVKa25FaUlEZkJpcFp3V3d0by03RGFaVlpWQVJUcGRYTmRmMVpkTXhMUEpiSU4zMW0zc1pIWWR3MWtkLTlwYVMtRnhnNWtnNS1VQTVhczhfbDRMQjZnbExJRDR3?oc=5
 
-### Alert for Kazakh tourists: Dengue cases surge in Vietnam’s Da Nang
+### Fighting near DRC Ebola outbreak area disrupts response efforts: WHO
 Published Nov 23, 2026 · Retrieved Nov 28, 2026
-More than 12,500 cases have been reported since the beginning of 2026, approximately 3.7 times higher than during the same period last year. According to the Da Nang Centre for Disease Control (CDC) , the city recorded 2,219 new dengue cases between November 16 and 22, marking a 15% increase compared to the previous week. The most affected area is Ngu Hanh Son, which has registered 1,363 cases since January, including 230 in the latest reporting week.
-https://qazinform.com/news/alert-for-kazakh-tourists-dengue-cases-surge-in-vietnams-da-nang-b04fb1
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMipAFBVV95cUxNQTlUdWJ6SW5vSncwOXNYSV9MaWdSOXFic0x2NTRtQ3ZuYWdiWWhMZWJYaFl1eUZZMXNEclZEcXBXYjQ5QkFjbDd6Sm9nUlphVHpkeE1IU2dBXy00RWJmU1JaYXVSUGtDWEdOenhFVWUxa0ZSeTEyalRINDdOeDNvdXNRblRsQVNQYU9CSW5fZWdLb3R6SURSYkgwalc5ZEwzSjU1aA?oc=5
 
 ### Persistent Profound Isolated T Cell Lymphopenia in a 74-Year-Old Man with Disseminated Mycobacterium bovis Infection.
 Published Nov 23, 2026 · Retrieved Nov 28, 2026
 CD4 count was 19 cells/µL (0.02 × 109/L) and CD8 count was 0.02 × 109/L at diagnosis. T cell depletion is a recognised phenomenon in tuberculosis, including in HIV-negative patients, and is thought to result from lymphocyte sequestration, chronic immune activation, and impaired lymphopoiesis (1, 2, 3). While these abnormalities are typically reversible with treatment, severe mycobacterial infection may also unmask an underlying immunodeficiency (1, 2, 4).
 https://pubmed.ncbi.nlm.nih.gov/43070540/
 
-### US measles cases near 6,000 mark as outbreak worsens
-Published Nov 20, 2026 · Retrieved Nov 28, 2026
+### WHO chief says fighting near Congo Ebola outbreak area disrupts response efforts
+Published Nov 22, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzdZTmQ1VkRrY0RYS1g1UWEyelc2UEplMlZSbGdpTFhGazZOV1MySEpXSjM2QnVZbFJuMVd6WUVZb2N2SU0wb3N3NGw0Qlh2NWJPYVRYcmFkLVZrZWtvYWNrNDIteXhDd3NhRVFtRjA1dDFFanY5TElGZjRncGdURzE2WHlrbWJqN3VURXNpSkFBYkplSi13ZmpNUWpjVGFBcEsw?oc=5
+https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVnZjcE50YXJiLWxXZE5OQldXSndtUVlUbnNJckNPY1lQM1ZpdlExMlNJX08zNFJQbnFYd3FKT3ZZbzBqY2s4a3c0RVg0M2dELVZrLUx5R0tobENIQWk2QUdNZG9YRl95STZFUlVOVTlVcThuRG90VndEZEZhaE5jbTRVYkN1SUxoYmlteUhlempZSVNGRjJNWjhZdXlSNzMtM1Q3VExpZmFqZHJKbVdjT3lpekdsb0dXQXg0NHdsUkZwdlNzQW9CaGVhblM2b0VHSWRZTGlFVUJBSnd3LXA2SXJoUlVmV1E?oc=5
+
+### Scientists intensify research into Bundibugyo Ebola strain amid Congo outbreak
+Published Nov 21, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uUHVTNU9UTG9zcjM1OC1Da0RhaXJaN0NFZjVoVmhtNnZORG42NE9pTF92dnRSNDFtT1hjajlhTmtZaUtHWndTZDd3?oc=5
 
 ### Multi-country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 27 (9 - 15 November 2026)
 Published Nov 20, 2026 · Retrieved Nov 28, 2026
@@ -263,11 +290,6 @@ https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaGpEVnJOajZ0bDR2dTNzdkpsSzJ
 Published Nov 20, 2026 · Retrieved Nov 28, 2026
 Evening briefing Weekdays Top stories, picked by editors Most read this week Sundays The 10 most-read stories You'll get both, from Medical Xpress. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply. Choose them in a free Science X account — sign up with the same address.
 https://medicalxpress.com/news/2026-11-south-korea-case-cholera-years.html
-
-### Pennsylvania confirms eighth measles-related death amid US outbreak
-Published Nov 19, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUWNYcFY0Y2ZRYXUzLU9Hc3Fuc214enY5NHF3SUx6THdGdFlwdF9aWGhGS1ZYVmpzaHEtRnZxUFpWZHQyVUl3SEJDckw1WWZQUXNPS0VnNE90Q3FieVFZazZ5SGxmV3JOeVB1amxURDUyQnQtcWdLbDVabW1XWWhLT0FHYVBtQVFBWkp6R3ItUlZiS285cWhhQzBDZFhLaGpSNDB4Q0N3UTBVVVlVa3hNZGU0bkZMRW1FOFNQbzVFeUF0VlItS3ZrUG5OOGZGWWZTVUE?oc=5
 
 ### Respiratory virus surveillance in the WHO African Region Epidemiological Week 45 November 2 to 8 2026
 Published Nov 18, 2026 · Retrieved Nov 28, 2026
@@ -284,25 +306,25 @@ Published Nov 18, 2026 · Retrieved Nov 28, 2026
 Analysis of the situation regarding antimicrobial resistance in Angola within the ‘One Health’ framework gamboo@who.int Wed, 18/11/2026 - 17:00 Antimicrobial resistance (AMR) poses a growing threat to public health in Angola, a situation exacerbated by various factors, notably unequal access to healthcare, limited access to water, basic sanitation and hygiene practices, low vaccination coverage, and the inappropriate use of antibiotics. This analysis, which adopts the ‘One Health’ approach, assesses the AMR situation across the human, animal and environmental health sectors, identifying key gaps and setting out strategic recommendations to strengthen prevention, surveillance, communication, governance and the responsible use of antimicrobials in the country. The report advocates a coordinated response across various sectors to protect lives, strengthen health systems and reduce the impact of AMR on Angola’s sustainable development.
 https://www.afro.who.int/pt/countries/angola/publication/analise-da-situacao-da-resistencia-aos-antimicrobianos-em-angola-no-contexto-uma-so-saude
 
-### Mpumalanga Measles Cases Reach 702 Since January
-Published Nov 18, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMihgFBVV95cUxPR2ZnNlpIR1RNa1daMHNPYnl2cDdJcndtYTk4VTc2dmFxUFcyUWF5UmRlTE8wOVVUT0VxeXJMUlJfLU5OY1RoUHpqN0gzbUNyWF9Fd3F1V0djZll4VnBYMjBxV1Q0bjhCRDhKRzFlZEhyR3VaLWhwSzNxYnFLbHZOZHA0Rk0tdw?oc=5
-
-### US loses measles-free status amid worst outbreak in 35 years
-Published Nov 18, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMinAFBVV95cUxORlNVOXF5UjktaEJ0R2tUUlBIVllBZEZmUHJmY3d4blBiYlYwYjQ1N2d3UVY5dExhdUpIcWE5UklBSE96T2ptcDFjUDVRTzg0SHJmeXFpV2ZycnZBUXZiY2VsMDdTb0JRbThOS3pSWlJsRjBuQngxYVJYYnJLa1cwcnF4ejFYRnV5a3hWVkN2bWYwMWlybWxnRk5kSzI?oc=5
-
 ### 2026 Ebola virus outbreak: Facts, FAQs, and how to help
 Published Nov 18, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWd0UU50WnV2LVdYQjM4eWhNcXRQU3RaLVJ1SnU1dkpsX3VJQlpfSk5TNjd3ZlRmQThWWm1vNXJWZ08xYVNjeDY3eFBmRTBTYUhnaThKMFVkakh1UHB3aVVrbDJucFNJUFYyYWVINEFiX2c5Mzc2X0dqMkE1SXBDZzM1dzJ0dw?oc=5
 
+### Ebola Cases Double in DR Congo, Türk Warns on EU-Rwanda Plan
+Published Nov 18, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWHdxWlBMdVE2U1J3bEVwbzJUQmxqYjJfeHRQNks5VGpESVQyWk1tMk9SaG5maUZ6SHNpd05WeWt4Mkxnb2dCTE5OUWI3Z3BmVmZhakFQTmZSQXdfN3pRdG9TanJXRDA0ZVZNQ0xBRE5ZNzczeU4xWUw5clF1RExOOWZQVzllZ1hnZGFz?oc=5
+
 ### Ebola disease: Multi-country outbreak 2026
 Published Nov 17, 2026 · Retrieved Nov 28, 2026
 Since May 2026, an Ebola virus disease outbreak caused by Bundibugyo virus has been ongoing in the Democratic Republic of the Congo (DRC).
 https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026
+
+### Congo's Ebola outbreak is spreading and killing at a record pace
+Published Nov 17, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxNREhJd1hzbElVYXpJZDBCZDlyeDBwNHVuVEdKcE9IbEtheHlKY2FSWEpMN2M2amFJSTZYaG9HRTVjSldKNUZxNXhLTTc2VDZ2UUVtaUZCb2FCMmtwUXViYVdmbzExZDViaDZ3Ulo2eE5ZZm81WXZUNmtEZ29LWVVKM2FvaldVWG93RTdhNGJVSHBIQW9NZWItTVRvanpvQ0pVRmxaazhmTGU?oc=5
 
 ### At Least 5,500 Killed in the Ebola Outbreak: What to Know
 Published Nov 17, 2026 · Retrieved Nov 28, 2026
@@ -329,65 +351,115 @@ Published Nov 16, 2026 · Retrieved Nov 28, 2026
 The July 2026 meeting of the RITAG for the WHO African Region was held against the backdrop of the ongoing Bundibugyo virus outbreak in the Democratic Republic of the Congo (DRC) and Uganda, and the release in mid-July of the WHO and UNICEF Estimates of National Immunization Coverage (WUENIC) for 2025. The meeting included updates on global and regional immunization progress; key vaccine-preventable diseases (polio, measles, yellow fever and meningitis); the Bundibugyo virus outbreak; and vaccine manufacturing in Africa. It was attended by RITAG members, the technical secretariat from the WHO Regional Office for Africa, colleagues from Africa CDC, and the Chair of the Ethiopian National Immunization Technical Advisory Group (NITAG).
 https://www.afro.who.int/publications/report-regional-immunization-technical-advisory-group-meeting-addis-ababa-july-2026
 
-### UNICEF: Children make up 35% of Ebola deaths in DR Congo outbreak
+### DRC Ebola outbreak still 'out of control' six months on, Africa CDC warns
 Published Nov 16, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMikAFBVV95cUxQVW1takkzV1p6RG9GbUVieTBQcDRGemhyTG96TXpCS2lDdG85d0xDRWJnLU02RGxDX0VVbXlXOWdGV3JIdWQwXzN2ZzM4Y1VfYW5CWjJBcXN5SURuOTFzRTVxNlJoUkY2UVlQTEc3OEJTZTFwMDFKVVdwU1N5TXI0QzVlQ0FKeHRZNTg0MGxSZTE?oc=5
+https://news.google.com/rss/articles/CBMicEFVX3lxTE83QnVNWW4tSHpJNXM4SEpmSlJvNUtkRmpSM2ZhX19oUkk4WHQ0czFsNDBPV2FyYVpZVnlZVnRDSk1FeUt3N0lxMGNNZXE5UnlNR05NM1hDYUllMUhLX1YxdHVVLWtCa1ZycXRDcWlyNXA?oc=5
 
-### Ebola outbreak remains out of control in Congo 6 months into response
+### 6 months of the Ebola outbreak in the Congo: War, hunger, disease and profit
+Published Nov 16, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzQWZCS1FYVjU3ZnNJQzZkd2d3bWoyVUIwOV9MMTgwVWtfaHFST1p5WFQzZWhfMDU2b093Y1pvZW9nejZvRmRPeW0wTnJMOEY0SzVLU2hBQWFfQUFzT09VMFVleGJOUVVr?oc=5
+
+### Africa CDC chief warns DRC's Ebola outbreak remains out of control after six months
+Published Nov 16, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMikgFBVV95cUxPREN5U0swcTVvb0dlVmJzZnlPaGk0UEp6WURvTjZ6T2JHZkJ2eXBVcXQtWGlhNDlGbk82X1NUVW1OMUdJMHBJMGlSR3NBSlloNHRWdmJvU0RNb0NzSm9xODJYLWJDV1cxd2h2Sm9HSVdsb2tTTHJ3WkVPaHRhM2hqS19EYTN4Vi1EWWtld2N2QXJZdw?oc=5
+
+### Africa CDC Ebola Outbreak Still Not Under Control After 6 Months
+Published Nov 16, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMikgFBVV95cUxPZkN5UWk1N1lCOWQ0TWRleU4tUEQ2Rk1kcDRGaDI2Y0RXVTBBRkZlNGlmeE9Oa201RUx2OC13bmlvdUgxMzFVc2V2WVgxY0M2WHJBbWRfWnRobU9EbGRlQVFocHdzOS1YdWI3MHpMcjRPLUdpUS13amRvUy1EM2xlT0ZFc0tHZWJPMzJvaTRWeXlVZw?oc=5
+
+### Africa CDC says Congo’s Ebola outbreak remains out of control
+Published Nov 16, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMingFBVV95cUxPWFMyanh5ZUpMOTVDNjZJdThaRWg1Y2JHWHZhWE9JNE1ZZ18xbHEyNXQ0YUVhaGpaTWpJanBfRnR5c1dZc2xWQzc0dV9YTEZOTTB6cmV3cFdYeHIxZy1VQWxLUGlWQnVTZnBNaVgtdUVqOHRCMDlSX0diQjVlel9uNmIweWhJLXg0SmRPRVFoS2FrZnd6cU1RekNjaEt1UQ?oc=5
+
+### Congo Ebola Outbreak Still Surging out of Control 6 Months On
+Published Nov 16, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVnhWNzJLdnBnMWxROV9lVGhSeFliU1NFaDJIeWMya1lIRUtWUFA3NlBneUthNlBiTHd1ZTI2dDV6eGhIN3F3OElkVjRqVkJQZm1qWkFiWUhOZFJub2ZvQVJuRVItRmF4X1pNOHhYckJWdlc5ZXdtMFR5MnZxOFZnOGFNVjdiUjdOQ2F1MkZkUFMyS2VqZmFISUV3OXJDbnFIXzlfNFp4X2Rwdw?oc=5
+
+### African Union Warns DRC Ebola Could Cause a Large Continental Outbreak
 Published Nov 15, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMipwFBVV95cUxNZjdfMnFpTDlROXp5T2MwaVB5d1hCZHdRWDhrNnozRVZrVXJOcHBnSFJHdVkyVlZVVldTMnNGOFBQMXVPTEdWYktVVGgzRGFRWl9RXzQ0Ymh4U3VrNTd1UEJUZTRTdGF0T2cwdWtvLW5fTkRoRkJHbHJUVDZ1WUg3czJQeVlDZ0pGbXUxRHZPRmkzSTYzd3JDLVVfdHFkUUJDUHNNNGZmRdIBrAFBVV95cUxOVzJqSWxEdFVlLW5aemZVZGlfSklmNUJKWERlOHY2dm13V3N1Qkk4aGpJbXN3NGlrQnE2NkhWNXFDczhZd01KaEQwNVBYU3hBYVJ1Z2I4OGVub2hSVmpMQkN1TkpmNW93MXZFX0V6V2ZNMjJIZlV2MmFnMlpZOFJObERJbGRrLXdGVURhSUlPT21oc2VsUnhGZFNBQ3JiWG9XVGxrZHpIZDg2UlIw?oc=5
+https://news.google.com/rss/articles/CBMipAFBVV95cUxNdzIwNWRFXzMyYzlVQldZS3g5bVNDNERhVGtadS1JVFNSYkhiSzExVXRVNWdIWEcxNHVKUlNjcUo5MFRLMVAwZVNJZFpLT2gtd2tVckJHR1Q1OFlXSlpWbEhTekxESFEyUnAyUlVCSEFsOHRjbWJSVDg2dDJxM1l0NWFvX2ZONGhzUy1zQWVyQWptLVg2Z1hFZ3RWazVYQk82TDhSdA?oc=5
 
-### Nigeria: the 62 contacts of the confirmed Ebola case have completed their monitoring without showing signs of infection
+### UNOCHA reports Measles outbreak in Wau, more children at risk
 Published Nov 15, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUnRqWkR6YkZwb0ItN2hYdWZCMEp3RFFYMkFDdnF1NkFPU1RHOXFEZ0N5UTVKNWl6RDM5WUF2MDAxeHBKSVExQmJxZEZjTFR4ekd3UG1XVWhZVFRGRGp5X0t4RVRPeWRORDFkZHY3dmFFRnZoLVVnT2dPaGdWQVFYSFgtejc3Q2tmS1NYYUloX0oxSU5oSlNZOTdLSG5POE1hTEV6UEZIcU9sTUItSDl3QmRWZjQ3M3NOeEJqNU5LampBZWFRVXdrTDdrcDlkRTVTUTNWN2dmOTBBR0FzUHc?oc=5
+https://news.google.com/rss/articles/CBMie0FVX3lxTFA4TVhJd2hSSURfcUNZUk5RRTk4ZUhMUklMcE83aW00LUM4elRtLTh2VnVMeWFMTW9rMlg3UmtibnZ0TWtyQTdfZ0I3OXUyMTFrWWVBQTd1b1BCOXpsejFVblMxMEZjZGRfaUFrQk5lcUdyS0E1Sk83RnFDNNIBgAFBVV95cUxNZHZvTTlwZGlPZ09JX2k0MXQ3WEFsR2tWVFM2LTlWVjFxd0dod3hVcDhXa0xhSEc4RjNOTEdWQ2MzelNELXB2RzBxV2ZYbFBNLTdjdEFJNXFuNkVZWWVMYWlLNFdDMS04b0plLU8wWEJ5aFRTdFZKQWFGZk9uN3RwbQ?oc=5
 
-### Six embassies warn South Sudan of high Ebola outbreak risk
+### Africa CDC says Ebola outbreak still out of control six months since it was declared
 Published Nov 15, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmVvejlyVG5kdGhwSkw3QVRwM2RGSFQ1SVFmRFIyZHNTQXI0R0VCTFhjZEJucUZHSzNZcXh4ZEU3Y2dzRl9hUnlWeF9CSk4zOGdRbm04Q3ZtQlUzekNURkN1bjVja0RjZlJkd0F4bWdnb0R4Z09PLUZmVlhKeEI5OWVZT3IzeEp5UnI0Vzg0cWkxS2J5alREMmdCSnlGOXVOaGhuRmRuTUJJWG9rUDBB?oc=5
+https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU25FZUdud21zOGRwcHdZRTZESUh4dUY0ajFFSTBhSXQwUWo5SXFVNGtXb0ZBcF9HUnZJeklFQXd0c0h4MUtWandzSVhzeldqZXFEdGZ3d0poQU5KV1dtTWZWUzdCQk1tQW56ZTAwT0cwZklldnZ6Q3dHVHFDQWJmNjhQaHFYOGZOa1lnU1Y2dGNwVGRZaFBrTTlESzk0a1B6Z0JQU0swOTZCanZBanVRS0hnTFhrQlRsSHRRbXhfTlFRaXB4aUhGS2VDV09VVDFvZThlOUFQLTJiaDJx?oc=5
 
 ### Six months on, accessing hard-to-reach communities key to halting Ebola outbreak - WHO | Regional Office for Africa
 Published Nov 15, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUTRNWmRiRXF0RkVDOC0tZjF2ek5CSlFvaktDd2NFNm9YYVRFazNQYW5za2U0UUw3bG5LQkFWTTdkWDBxSWwxOEVhM1R0Nnl0X283azZKa05qRGJpeDF3aWNjd05RSjJuMDJENG93dERJYW52LU9WbVU1TXIzdGN1VGRlblNJVnlWTGpHRlpuRmpVYjlsWndmOEIyLW5xaWJwallxdHBFbWpGQzk0bmU4UTB6aFZOVFlLSVB0WF9LUGxqWDFtdTA2WURRbEs4aHkxazhOYlN3?oc=5
 
+### Ebola outbreak in the DRC
+Published Nov 15, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMirwFBVV95cUxNbTFIaTdnck5uOVQ5TFlCbmEyT3VIb0JwUXVxdVBnRWc3NERjRjdzN0xVY0FxeVI3UHdDNUd4SzlQbkIyZEtNeUZNVXFUUlBsV0VacFhaXzRlc19WZW1FM2NucTZTa3R0eDNPM2xBbGVadlRNVjNLYWZ6UEdRRXp4bThreU1LTmd3SUlrS09ldkhKZU5UZzZSQWM5Qkh2cVR4cWM1REQ5UUplcVJFZjU0?oc=5
+
+### Nigeria: the 62 contacts of the confirmed Ebola case have completed their monitoring without showing signs of infection
+Published Nov 15, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUnRqWkR6YkZwb0ItN2hYdWZCMEp3RFFYMkFDdnF1NkFPU1RHOXFEZ0N5UTVKNWl6RDM5WUF2MDAxeHBKSVExQmJxZEZjTFR4ekd3UG1XVWhZVFRGRGp5X0t4RVRPeWRORDFkZHY3dmFFRnZoLVVnT2dPaGdWQVFYSFgtejc3Q2tmS1NYYUloX0oxSU5oSlNZOTdLSG5POE1hTEV6UEZIcU9sTUItSDl3QmRWZjQ3M3NOeEJqNU5LampBZWFRVXdrTDdrcDlkRTVTUTNWN2dmOTBBR0FzUHc?oc=5
+
+### Africa CDC Chief Draws Ebola Response Lessons from Rwanda, Uganda as DRC Outbreak Persists
+Published Nov 15, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMivgFBVV95cUxOYU12VjhKVzhubEpHc1dPUXMzazIyRjhyYkdnU21leXVVblp1Z1ZJX3RYcHQ5YzdfbWZVNjB3ZHVUbmZXRFVBTDhCU3BEakRnSGpnU1RtX01DaXU1MnEyUzRyb3RiTndMaUswWFVIa2YxTnVvVDE1T3BnSl9Ga2VibUYydDlkejEzU3pVUnRUd1UtUElKTnhhd1VmaEZUWWgyVDdKSlNsMFhiYjJjdFV0X2xEaEFFTlVObGl6Rm9B?oc=5
+
+### Six embassies warn South Sudan of high Ebola outbreak risk
+Published Nov 15, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMirwFBVV95cUxOdmVvejlyVG5kdGhwSkw3QVRwM2RGSFQ1SVFmRFIyZHNTQXI0R0VCTFhjZEJucUZHSzNZcXh4ZEU3Y2dzRl9hUnlWeF9CSk4zOGdRbm04Q3ZtQlUzekNURkN1bjVja0RjZlJkd0F4bWdnb0R4Z09PLUZmVlhKeEI5OWVZT3IzeEp5UnI0Vzg0cWkxS2J5alREMmdCSnlGOXVOaGhuRmRuTUJJWG9rUDBB?oc=5
+
 ### Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 Published Sep 4, 2026 · Retrieved Nov 28, 2026
 To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
 https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/
 
-### Canada extends Ebola travel rules for 90 days as outbreak rages on
-Published Nov 27, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://www.thecanadianpressnews.ca/health/canada-extends-ebola-travel-rules-for-90-days-as-outbreak-rages-on/article_eebcd013-3224-5742-9308-5631e6d28272.html
-
 ### Government of Canada extends temporary border measures in response to Ebola disease outbreak
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSDQ0bUY2OG51V3hMd0w0d0tRV1pnaExRMGZxTmxKeG41SG1WODNPeVZvbVB2WWU1RUtaWU9aNXh4UUtfZ2xWcEVmX3BhMTVDM0VXaVl0TjNzblVEZktuTzBYWUlyaTIzWHl5UV92bUR1X2JsXzRLY3BoTnhpbTBGaWgwV054b3RhTjBxbVVKTHg1ck95aFluOGNhWXV2Tmd4UzlLMFZKZEprUC1uVG5Gekl0SmUyMGFJSjZzSWRDeTI1T2NMcFF3TUtoS1dyenlvUUduVnIyWmFpOXJJR1VSSmNRdWZpM19jQjZCY2pIYWM?oc=5
+https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/government-canada-extends-temporary-border-measures-response-ebola-disease-outbreak.html
 
-### Measles cases surpass 1,000 in Pennsylvania amid the state's largest outbreak in decades - ABC News - Breaking News, Latest News and Videos
+### Canada extends Ebola travel rules for 90 days as outbreak rages on
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMisAFBVV95cUxNWWZnWjVwU3ZKQ19SWkFOWTVrb2FIMUhadkN5bHBIc0JxUWV1c09mTDBiVElxRFE1WEhITHRVZWNqZlFxM2Rxb2FoWGFZeTk2Q0lKT1Q2dDYxdkREVGR3Tmk3d3Vzd0lWWER0M2FSSGxDVWNmRW41WHdEajBycklPSjhRMUl5dEhEc0tTc1RTTVVtdy1lODhMdEgyZm12SXJoeFNBYXI1RF9xX3hPQnZfWtIBtgFBVV95cUxQWWpCTk1xMHhwU2JrQVVmNGlod1R6cmVIdTd0ZzlMVUIyT2hGUmE4RXF1UllUS1FfQ0RxYlppUEk0MTVidmdQQ2J2LVZJMG9mUTJ2YlR5dEM0Z0xiQkxYTTdSVGE4Q2R6VjZ3dDQzSFBQT0RMblBfZVd0bXhkNVlzWG41LS1fdWRPY290STN3MWpDNzhWa3NpcUVSMGNfeWVXRGpNNElyTC1tZTJnX0c5Q3hhUGdYdw?oc=5
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaDMtaWdpYm9LTlB0RnEwNkF6QzVMcFQ1Sl9VMEZKY3RpY0xrdkZySEFpRmdJZ0Y4SjBUN1lpckJFZWV6WWpWcFBHeGlCQkpJOXBJNEQwMl9aaVM1ZWV1Mk9HLUM5cUtOUGlOdHNHUUt3NEVkZnZQSElRdDdkZFFhOXZBMFhDVU9LVTh4amZibmxhWVJHVzc2RFMyVDg3NzljV2xTT0cydXNzQQ?oc=5
 
-### Pennsylvania Asks CDC for Help With Measles Outbreak
-Published Nov 25, 2026 · Retrieved Nov 28, 2026
+### CHP Reports New Dengue and Chikungunya Cases; Public Urged to Prevent Mosquito Bites and Breeding
+Published Nov 27, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDhTdU52dXY3RmNsaV91elNCWHZVOW5iWkYxMTB3UUs0eU5DNFJYbTNqT1BpR3JEYU94T0pLSWpodTg1WFZkR3RhQk4zUVRJSWhSNHNJTkVfUUxXclp2VHRhaGt4Wjlad0s1dlktaFVQYWlzb2gxWk1tSTlCY3FYNGN2ODFGZw?oc=5
+https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcW9ycWJYQWV1dDRUSjZ3bFZaaXR3Vk5naHBnZFVUcm4tS2FEVGVScF9HY3NFUGg4Y1VJVndQOXp0UHQ4ZzJuYm8yV3M5T0gwZ19ZRVI1TlpVQ2N1aTFQODhWOElSVU90ODlBX0dTWW9STGU2SGdpZzM4Z19KLVFSMlh5LWJOQlhHM0ZyNG5XTjdvM1c1c3J3amNpOEYzVzZvM2tjVE9kT1NvNGlLSDRZTWJTek9JakZvam1yTURkaENjNnZLTVA1UDFMZ05vSjU2NG15RTB2RWpkQ0F4NFkzOXBn?oc=5
 
 ### How Many Measles Cases Are in the U.S.? A 35-Year High Costs the Nation Its Elimination Status
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMikgFBVV95cUxQaGdtejlVNzBVQ3VILW9pM2hjWWdOVWR4SlYwU1VGOHYxMVNzNEZieHhXUV9fZ1JEMS1LWEtYV0Z4RmFORF9yQUtEd1FIOUhqQTZ3Y2tTdVotZDBWRi1wUkNTYXFLOGJEZHFrY2VIeTJVWkIwZWNGUl9GQWxmdzhHLVlmQk1SQ181MHRsaXNCVS1wZw?oc=5
 
+### Pennsylvania Asks CDC for Help With Measles Outbreak
+Published Nov 25, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDhTdU52dXY3RmNsaV91elNCWHZVOW5iWkYxMTB3UUs0eU5DNFJYbTNqT1BpR3JEYU94T0pLSWpodTg1WFZkR3RhQk4zUVRJSWhSNHNJTkVfUUxXclp2VHRhaGt4Wjlad0s1dlktaFVQYWlzb2gxWk1tSTlCY3FYNGN2ODFGZw?oc=5
+
 ### Commissioners discuss construction plans, measles outbreak
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMikAFBVV95cUxONWRvSy1QYVRIdUR3VlE2MUxrTnQ1RnY5Y3NVcXR0SWkxLXZLTGxGVy1JQTZFbHZZNFJOa1hIYWxjRGxJb1dVSndsU01wWjUzVXJMckZUSXE5UkcwaktuaGdmQ0VOWGQzeTNTWHc3VHFQWEFzYkdzckF5RnpSNktxdU8wYUZselVhYXlkU2M2RkQ?oc=5
+
+### Wisconsin reports 3rd measles-related death amid worsening outbreak
+Published Nov 25, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMikAFBVV95cUxQbm9Zc09jT052V2xjdlJROWdhY25zaXdlX212RlI1SEFIUXVvWl9XZWFzdnN2WGlaVHFPb3g5YTJjMURNUl9XZGxUTlhSbEpPVGQ2X1lNdHo0aVlfN2VvbjdXSVROYl9pQnhOdFYwUjBPMEc5NGZZSUdfZm5vQ2hZbHlKczkxdjh2QUpWUHZ3SVDSAZYBQVVfeXFMTVRsLVBMZ3JvUmlNYnBOengtbXJ5YmN2cFlfMl9RQ2RyQk5qREFfYjI0OFM1Tm1BTnItTHNqT3hrRlQ3Wmg4ZW5xSi00cHJkNkVvYW5pM0tmN0RkRzZoOVRySVhESFNzYzVmTFJHbmFsemxNbmVJN3p1N1lBOC1DUkJ6MGFWOXV3UzRlV184aTVKbzlENDdR?oc=5
 
 ### 3rd measles death reported in Wisconsin amid growing outbreak
 Published Nov 24, 2026 · Retrieved Nov 28, 2026
@@ -399,10 +471,15 @@ Published Nov 24, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMivAFBVV95cUxQSXM0N3hMVHhTdGpBSlhBTm5TRHB5SnpIS1FvU21SamkzVHY4OEgyaWs1MmE3aGZXVjVXZnBDaElCQVdNUWtXSXRRNUg2VHg5eHhRdGJvMlRkWFAzandsRXR2SVFtcm05YVN0cngyMXRvUThYZURRdkFsUVB2Z19uVDlZMmVpZVdraWlkeTllU3RBWWVqY0tZeFdSQmtvV2Mya1ZqSlhFLWsyV2xoMnhnTGNKU2p3cFJweVRzTw?oc=5
 
-### Mexico reports 12 active measles cases, 90% of population vaccinated
+### Measles in Wisconsin: 3rd death reported in ongoing outbreak
 Published Nov 24, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3lpbGFxS2VRUUVORXV2VEJPY0U5djRDWVJ0dDU2RDA5THVkWERicUd0OEZCYVlfTWY0czRfTnpTOEFYOGJNLVVOU3pUeFd2X1JaZkRJVDBDbzZjT1h4UEV6cHhOTUtXSkNjMVJjc2hQaFJvYlljWXJjQkFjUjlCWk5oVFNLZmhIa2R1X0hVc2FJYmpPY1Fr?oc=5
+https://news.google.com/rss/articles/CBMiigFBVV95cUxPSVlIM1VaMzNVVUF4TzFuZFpDNnpxRUx5ZG1nOU96OV9WMnBlRGo2b3VIZjU3eERQRU00TFdoTnN1REdVZ2F2dzQyNHdpSXJ5V0M3U0kwSzlmaXlhMGtDc3huRVpXaWx6Z3hVQVliUjkzM2dMUzFWMG1YMlVGcFRTdHhrclFicFVzVUE?oc=5
+
+### Measles Outbreak in Orleans County Grows to 13 Cases
+Published Nov 24, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMingFBVV95cUxQUmREYmM4X05FLXR2SUFfYlVERHZVcTdEVkJEbXNueGpLazAtdE9YaWpmRzJMU09kQnY2M3RvNy00Q2xlQkdaV2xVdEJLYTRleHlXUVktVGU4M0JEWGNEVGdzSzJ0UlRneGpSY01raTY1Yy01ZTE2RUV1bUFxcERhUENWYzhBZWRIZmUteUhJZmU5cGctekNxX1BrYjJsQQ?oc=5
 
 ### Vermont health officials dealing with measles outbreak, now 13 cases in total
 Published Nov 24, 2026 · Retrieved Nov 28, 2026
@@ -424,25 +501,15 @@ Published Nov 23, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMiggJBVV95cUxQQWFpSFlLWXpvUXI2b0p2dFp0WXlpLW9iOGpNcTkwVFA2eXZQdnNncXZfcXNXOHVocnZBMm53YXdFZmROTW55ZWF3bHY3WGMydVpiZTd6dTV0bE1NR2ZXS1k1NHZzV2tJWTJfd29kby1tNzN6Wk4wS1lMeEUzYVpBM3Y5Z0FkUnJyd1RyU0ozU21zZHpYRVhVdVo1NUtmMjh2ZVBhWDFaaThMODByaUFDQ2NLWExCeEJtQ1djWU1hLW5zOFFtNTBvNkxNeVBobUNfWXpKS0RhZUFYSFRWcTNFNUhDQXhUZkxXRlJUY2VHMTFpU0NHdl9WQnFpOGJYYkZnbEE?oc=5
 
-### The current Ebola outbreak is growing faster than any outbreak of the disease ever. How can it be stopped?
-Published Nov 23, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiiwFBVV95cUxORzd1WnNWbkRqWnJZLWNybnhTOW1zLXdQZTF2ckN1c3lueXdQck1FWUVKa25FaUlEZkJpcFp3V3d0by03RGFaVlpWQVJUcGRYTmRmMVpkTXhMUEpiSU4zMW0zc1pIWWR3MWtkLTlwYVMtRnhnNWtnNS1VQTVhczhfbDRMQjZnbExJRDR3?oc=5
-
-### Health officials respond to growing measles outbreak as Seneca County leads NY in cases
-Published Nov 21, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ09fMEtLcUN4WVRBc1J1YU1tV0tvNmVlMExoMVppNTdQM0M5YUF4SndPX0RONmYtRFJXbldzaHI4NTBTMllhczB4em5TU1MxeVhsc2FwU3hkVy1FRFZtMU9DV0ppUEM3d2p6VE9nVUNDR21mZzd1NUcySWhGT3pTZ010WGg1QjNmNkFMNGhuMjcxckRzTm5DRF8wbmlnRzlrZV9tRmlTeGVCUTA5dlVwV25pSmptQTU3?oc=5
-
 ### Wisconsin measles cases pass 800 as outbreak surges statewide
 Published Nov 20, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbWQ0MUlCS3lCbTNTNzU0bzVmeDltQjFGWU9ETnNuMmZia0hOYzRweUxOc0dMRVJjNW1HdTNGOGRfcjNQT19saERKcHVpeGRvOG0xeUVuZURhY0ZfWUtqdW9JLXNsSGx3YmpVN243UkdIVUFxVmdZYXlGTDRJb001ZHZLVGZIZmpZbDVHSV91WTZ3X1JPQVBEMGkyN3JWcm1YRmc5NEFXa2xFdDRUWnY4a0VvMzRtUnFEbzQxUnFxbzJDaXpmeEo1NA?oc=5
 
-### Why the current Ebola outbreak is proving so difficult to contain
+### Health officials respond to growing measles outbreak as Seneca County leads NY in cases
 Published Nov 20, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMisgFBVV95cUxNNkZ5SG1pUjc2SkhwVWVBb0dKU0k2dWFBVTc0UEtjWk1pQzRHb0NMdXM2alMzVmRma0FEVXhjejRiUU1uTkc4YjA0QlhzWVFLSE4tVjQ1YlN6UHhQLXlhQ0JoS3FuTE55TmlBV3NxTjF0ZXBpdWN6WmNLT3J1WDM3SU82cERFdmllVWg4ZUJHY3AxSE1oa0h2UVptYlppZy1ZR0txakhveU96cGFyMl9YZTF3?oc=5
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ09fMEtLcUN4WVRBc1J1YU1tV0tvNmVlMExoMVppNTdQM0M5YUF4SndPX0RONmYtRFJXbldzaHI4NTBTMllhczB4em5TU1MxeVhsc2FwU3hkVy1FRFZtMU9DV0ppUEM3d2p6VE9nVUNDR21mZzd1NUcySWhGT3pTZ010WGg1QjNmNkFMNGhuMjcxckRzTm5DRF8wbmlnRzlrZV9tRmlTeGVCUTA5dlVwV25pSmptQTU3?oc=5
 
 ### Seneca County at center of New York measles outbreak as cases climb to 83
 Published Nov 19, 2026 · Retrieved Nov 28, 2026
@@ -469,60 +536,45 @@ Published Nov 17, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMifEFVX3lxTFBwVi15UDd6MFNHT0ZEMTlucl90ODFnUnBMTTFxNTAtekFlSXk2aHRnc1pyelQ1clFKekZjRTFjVktVaTc4LU1PRnFUNE53TURsSFhxaW9ORXR5SkdGd3R6Y0NObE5MZ3VzVUd1N2xwc0pfd1hLbWN3X214Tk8?oc=5
 
+### India unlikely to meet 2026 measles elimination target: WHO
+Published Nov 28, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone. It looks like nothing was found at this location. Maybe try another link or a search?
+https://www.daijiworld.com/news/newsDisplay?newsID\=1336502
+
 ### Bundibugyo Virus Disease Remains a Global Health Emergency
 Published Nov 26, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbjM5YnM5OUVJeFN3MHNWRTNzTVVXajA0MzVsTmNrNG9ROFJjUVNIUEV3RUxaM0xHWjBXQmNqV1FSWUFvMVNBNW4xbGVtTkZtdmtFTUZNTnFraENMTjBQWWtCN2lSdkktMUlxLUM5eDU0YkdENld5NmVtRXJYR3lsSi1BbWNyRTFTZU1NM1l1VVN4aGs3UWJhQzBOenpweUVONTRpVmZwaDVnVy1NYWdDdWRtaVJEb0VaWUpSSWlRWkFTZw?oc=5
-
-### Bangladesh Measles Outbreak Worsens, Death Toll Reaches 1,361; Why India Is On Alert
-Published Nov 25, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://www.oneindia.com/international/bangladesh-measles-outbreak-worsens-death-toll-reaches-1-361-why-india-is-on-alert-8269311.html
 
 ### Opinion: African Ebola outbreak affects the world
 Published Nov 19, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMipwFBVV95cUxOQkFuVWFwa0N3cnkzYnZfTWRkVVZ5Wjg0TGR3TVdMWXZOTXFhaFY0UGdNc2RCWkl6eUp0c1RKa0pHZTZ6eWZTaExkUmpwX3VLbUl4b0d1WGJUbkhwSXNnSkpxbHE0NjdyUDJscDlDaTFNTG9xdWQ4TVcteVNmM0NiZGh6NDZlY0tVYThqM3VxMUtuYzBqNlRqOGV0VWZhTHU1NVhydXRXOA?oc=5
 
-### Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status
+### The perfect storm behind Congo’s deadliest Ebola outbreak
 Published Nov 28, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://www.globalissues.org/news/2026/11/27/44712
+https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak
 
 ### India's Measles Vaccination Coverage Reaches 98%, But 2026 Elimination Goal Out Of Reach, Says WHO
 Published Nov 28, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://www.ndtv.com/health/indias-measles-vaccination-coverage-reaches-98-but-2026-elimination-goal-out-of-reach-says-who-12388311
 
-### Congo Ebola Outbreak Tops 12000 Cases Amid Eastern Violence
-Published Nov 28, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://cwibc.co.id/en/congo-ebola-outbreak-eastern-violence
-
 ### Indiana measles outbreak reaches 269 cases, spreads to more than a quarter of counties
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://nwitimes.com/exclusive/get-healthy/take-care/medical-report/article_537db9a9-b468-4d6a-862b-684b4d9802e7.html
 
-### Canada Extends Visa Curbs Despite End of Uganda’s Ebola Outbreak
+### Measles deaths hit historic low, but US, Mexico and Bolivia lose elimination status
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://chimpreports.com/canada-extends-visa-curbs-despite-end-of-ugandas-ebola-outbreak/
-
-### WHO: Ebola remains international health emergency in DR Congo
-Published Nov 27, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://www.saba.ye/en/news3844940.htm
+https://news.un.org/en/story/2026/11/1168894
 
 ### Historic low in measles deaths, but immunization gaps threaten progress
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://www.who.int/news/item/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress
-
-### Race to contain outbreak: mRNA Ebola vaccine trial launched in Uganda
-Published Nov 27, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://today.rtl.lu/news/world/mrna-ebola-vaccine-trial-launched-in-uganda-817422023
 
 ### Global Measles Vaccine Coverage Remains Fragile, Even as Global Deaths Hit Historic Low
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
@@ -533,11 +585,6 @@ https://healthpolicy-watch.news/measles-vaccine-coverage-is-fragile-even-as-glob
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://www.latintimes.com/drc-ebola-outbreak-12000-cases-deaths-conflicta-601918
-
-### Canada extends immigration restrictions affecting 3 African countries over Ebola outbreak
-Published Nov 27, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1Axd0l4SUFNM0tUdjlMOVFrTFBYX0JOU2d5UzBHTnZod25zTkRweUJvb0hHbDNtdjF2aXVpaWRmbXJHMzNNMmNtMUtIMTVFRTl4X1g5TU5GSl9XdEllZGdRQU9vSGw1TFFWOTNlcG4yM0xLSzdtRE1XaFVpNHdCZ0lSaEx0NGJ3d1ZveDZJbjdPZDFLWkp4NjF0YTVPZC1VM0tfOERnVjQ3WUlpdXc3Q1hZMDNycFJZMnVJZm1Bbw?oc=5
 
 ### Wastewater sequencing enables scalable measles surveillance
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
@@ -554,45 +601,75 @@ Published Nov 26, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNzN5NWh1M285QTZJaG4yZWQyTlF0QVZMVXRRQnctUGpOQnJ0X3k0NHctcWxpaTYtSnBKVUJqN1hINnJHTXQ0eVloOXk0SGpvRGpVYmM2R0twVGc2am1iMFdseGE0ODliOF9fR0xhcHhBVTBLRGZjSTRMMjBZWWRGc015RFlNVVVnaDg0dFJ0ZnBqb3lnNlRYRGhCaDVDV0x3aFlMRk1TS3lfRzA?oc=5
 
-### Congo's Ebola outbreak passes 12,000 confirmed cases and 5,904 deaths
+### Congo's Ebola Cases Exceed 12,000 as Responders Struggle to Contain Outbreak
 Published Nov 26, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkRoaEQ2aVdDSHJwNF8yM3kzeVlOZUQ2R1Z0eE9zMnBXU2NUckw3R3JSNWUzN0pZaVYwYnFBcXBUTkN5cUthR2lIcGNKNHc3OFExd2dEZ010dFhJQ3NMQmNJRGxhN0JUbHZ3NXZpYW5rWG1rXzNfc1ZwMURpZWJuODhVT2dpeWVSSWM3SVhPajQ?oc=5
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkJWMW15Mk1BX3BEcFF1ZC1SMGF2NFlvQk5SUVliQzZSQXB1YXhWM2Z5UWUwZUhtOElCazFmbmd6TC00LWVmT2RqRjY2MEpDUDJKZFp1cWhyVWVFYWxLdWdqVGx1eHZ1cDU5T2R6bE1MWDg4alZuQkcxOGNhU1RwSzBPY3RiRmtPV29fMjVScmtzNGh2NDNjMTFpZDNCdUZoZC1YNzg1eGRJWVk5a2oyUVd6bzZqbXhiOW5DUHNfNjRDZEFsczAwRQ?oc=5
 
-### DR Congo Ebola outbreak tops 12,000 cases amid fighting
-Published Nov 26, 2026 · Retrieved Nov 28, 2026
+### Bangladesh Measles Outbreak Worsens, Death Toll Reaches 1,361; Why India Is On Alert
+Published Nov 25, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZR0Vwd3hvRE9aZGhYOUk0SUY1MC1UR1pKMnI2cjdtbVptMUN4TXNKOHhhT19vYUZFRmgyZUh3aWphRGEtazRfbTZn?oc=5
-
-### Congo confirms 12,000 cases as Ebola outbreak worsens due to conflict
-Published Nov 26, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMirwFBVV95cUxQMXd0ajlZVkt3eVJrMGF5OEZXZy0zMXI5RHNzZmIzWGV0dzNka0Qwbm5kWHNOZFV3ZHpubVdSYnlLay02ZDFieXgwb201NGdFSjJYWWVNQnN3VkZKeUY2eXo5LUl0cVctMmthMmNyTWZ5UjBvNXlIRUdoVWt2WWJUb1J2M1hFNUdScTdhMUZKalRLcFNELUluM0VNUFhxdmI1ZW1yZUpETUVvUXVxczVJ0gGrAUFVX3lxTE5LTGpsX0pzLXRrTnMzQWs3dHQ0WXpBMjVYdnpIS3daUHIydUtxT0pnOU5QWWNIbGotVFo1YVlSVzFSRF93b1N5ekFqTkxPRWZDRXRyZXBpcHV6dmZWRVdodEVmbVA0VEUxWGY0YzJvNmpzZEdlQU56M3V5aU5sOEdEcEJMYjVKbmk0MzRESGhoR3Nua3d2bm5xckd5TEg0U3ZjWDBpa3NlRkdfMA?oc=5
+https://news.google.com/rss/articles/CBMizwFBVV95cUxOYzl1U1Z6WkVRVldxTHdKZTZUdG9pWno2RU14TjZaTUpxaUVGMktIUlRRMko4amplWWxTdWJsX0taM2NPeDFsUlVnR2c3SDVzSVJUbDloNWR2bm4xeUpIaGw0M21Xd2prMDFUTWRtRjhKUW16MVM3N3BOYl9nNmVhM25jSEtJS25NcXdYYUZpeHVYRUphZVNiOEdJY2tWNnc4dkJmTkl2Vm8wQ3pVVDhFNFJCQ2UyWmtkemhsTTRzd0lqd1luempUajhDblhfTVU?oc=5
 
 ### First case of measles confirmed in Taylor County
 Published Nov 24, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMilAFBVV95cUxOU0dkQzAwVzFiaHNfcmhxVVB6XzBPRzZKWXFuUVBIbGxIbmViU255R29PaEhUZVVtR2x3cGxsRUp4LU1CeUZrNEtYUVJGT3BsQTlsZ2VTbkN5cWh1eGdfTEdQRzJic0sxWlZGcE5PbTE3R1JkbHBGeVZZeFRUWndlc2VkUVVWRmhiMklqM0QySzJ4RnZh0gGUAUFVX3lxTE5TR2RDMDBXMWJoc19yaHFVUHpfME9HNkpZcW5RUEhsbEhuZWJTbnlHb09oSFRlVW1HbHdwbGxFSngtTUJ5Rms0S1hRUkZPcGxBOWxnZVNuQ3lxaHV4Z19MR1BHMmJzSzFaVkZwTk9tMTdHUmRscEZ5Vll4VFRad2VzZWRRVVZGaGIySWozRDJLMnhGdmE?oc=5
 
+### Taiwan extends border controls on DR Congo over Ebola outbreak
+Published Nov 24, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MUlFsSjVVVUdQM3F2dGN0V1FIbW1zVmY4UGVCcEFJS2c5MEVieHMxdDhtVjRzcHpGWUZsUE1jUk1lTVJqeHl6NkNadVZ3cHJGb3EwdlZ3?oc=5
+
 ### Berrien County health officials give measles prevention tips after confirmed case
 Published Nov 24, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMijgNBVV95cUxNSlVTZTVyQ2xlS0hheWVfbG42dUR1bTJEMW1fblRoZDM5Y0I0cHpadFZWZFpPUTRQa3cyR0dIYm14VWZveERRaEhDU3R6aFJvZVdSTHJmenNVV1dOa01nelliSUpjYTVfdDRkOVlIRVZJWTNhUWlYaFR1dmkyX3UyMENraTRObE13YWdpTy1Bd1Y0Q25NN2txZzI5cHN3VGdHZDA5d2h0VXVLYkJZWE1MRVR5N1RzOTd5azNtMWxSMnR0bURPMHZIZjY4RTBSZHFETmc2c0lWTThtQ2tLWk9nakUyUGJtUE1CRlpwMHNPUWltNGgwaWF4NU13alUxbHNsM0EzOTJRY2NXSFdOSlNOWGVJd2pBYk9oUmtVUDdNQjBCVndFem94eTNBam1uR2Y4RWlldWo4a0VqZzlWUDFpSmVFcmJ6dTFSR1ZYa1MxdGRFV0traEZtbVctZWw2VElzOFVXTmhRTkd3ZmlYWjg1RjY5RHhrUnRnTzVDSjlPT3FuMGVsbUgyNEJSU3pZQQ?oc=5
 
-### 47 vs 0: Dengue death data exposes surveillance gap in Telangana
-Published Nov 23, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbUd1TWVuaGxxMExBOW5pSjNpV29oRnk0a1dFcDFkS250ZTZCSUtGV0M2MzMzWGhSaHlqdHdySWt3T3VxTXNLRG1sdF81bVlYNE9sOEdpSUZDQWljWTJsMHl6UDNDS1FpZy1MTUhPd3BKb3hsM2hyajZVTWk3aTM5bmFRT2pkcDhlWEJicnNoc2dSYnV3ZjVkT0lJb285WlBOakdBSGxzTzRyYXhpZGVNUVdwQ3czcy1ZcDRGbWFPenFCN1ItTENSSzMzWmxpTUxTMHJ3Rjktd9IB3AFBVV95cUxOaG9HSFRKUU8wdnEwNUU5WjYtcEdYSVYxa2VTazQ1UFJQX3pwcXY5Zkl4ZTVJakpNYXVJMld3amsyS1hhYXBNcW4tSHdRMWdmcWppY0NvUEpsM2JpRms5eGszeERJal9uTUxTTkxuUEVoc0YxakdaNWlFOWg5QlNMMVZuQmRJemVXRU95bE54MHBUN0dTUWVja2xNV0VOOUs5WEVTUlpkS1hqR2xRUWo1ZDh0QlBBZlp4dWI4RF90NUhaVjVId3lLeTZwQXV3Q2RUeFBZR0Q3anRaTDY5?oc=5
-
 ### Bangladesh dengue outbreak claims two more lives, 2026 death toll rises to 518
 Published Nov 22, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://www.thehawk.in/news/world/south-asia/bangladesh-dengue-outbreak-claims-two-more-lives-2026-death-toll-rises-to-518
+https://news.google.com/rss/articles/CBMivwFBVV95cUxPcjdCMGFXN0lnR3k3YXJPRnRVYi1GYW4wZlJ1TVM2S0RkSnM2cmMyeV9EeWxvMFg1Z0piaXNmaHhrWGdtUXc5MXFQRlplR0hFWGRud2lyTnZKUVdPaEFNbDBBMDNoOG1VdlFPSTQyRXZpY21MRUhCcjJBbXlra1MzamdSRXVkc2V6NDF0MTd5ZDdieFBTRnlxWlFDaWRNb1FOMExBNnBrcmkxNzJHTV9rY1BzUFpiSTlnc09ONXVZaw?oc=5
 
-### Diphtheria, Whooping Cough and Measles Cases Rise Across Pakistan; Alert Issued
-Published Nov 21, 2026 · Retrieved Nov 28, 2026
+### Africa CDC says Ebola outbreak in DR Congo ‘still not under control’
+Published Nov 15, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMioAFBVV95cUxNU0pwcHc1M0JwaDVPcmpqcnhIVXlhWjZacnBuZVlvNlJTUFJkWjBJSjJqdzVZNTRkb2ZleVduWE1Qb01McUF2ZDc2dV9YMnhwRkN5T1g0VTY5a0RxQ2lib2o4b2pXU0x0Mm5vV0F3S084NVlCdFZUV19MaHFNeXFnUVBicG0xOWtsMXNvdHRvUEYzZ2l4ZFJCQm9DTVM5ZkZT?oc=5
+https://news.google.com/rss/articles/CBMirAFBVV95cUxONWdWQ1pwSURBT2NIcjhsRkpvZmNMbHlHeDM1STlUamVyMURWWkRDMWJ0Q1AtMGY4cHcxaldOSkROYzYyMjFVUXNfTEhpMnE3WDhkLWk5MUd6MFBJMDRwbWx3NDhGM1I4Y3A2VmhENkREYW5IcVZ0d0puMWZpVEZCdnVldHBuV2s3ZXRNNmNpQTVCNjl5eUlQcVczOEl6RURrdFZkd0JyQ1Judmtw0gGyAUFVX3lxTE1pelhfM2hCR3BubDlDcDVRYWhINlRJczFRWTVLbkpFWW50UTVBZWlISG5IZEVjZ2xSOWV6ZDc2MHBoVDVxRWt1d3E3SlFzVnBudWpaWGpIZVkyalRtWmJxakZIZWpmNFRfaV9hbTBoLUxPRDlRQzFGSWJuMWFzMkpGMGoyMVZHLTlHOVlodE84T01PeElJdVNfX0NMVGR6OG9fNm93UVB4S3lHZkFpamRFZ0E?oc=5
+
+### WHO: Measles Deaths at Record Low, Gaps Persist
+Published Nov 28, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://casrai.org/news/who-global-measles-report-72000-deaths-2025-elimination-status-2026
+
+### Virginia reports young child is the state’s first measles death in 2026
+Published Nov 28, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://www.whec.com/ap-top-news/virginia-reports-young-child-is-the-states-first-measles-death-in-2026/
+
+### Measles Cases Continue to Increase in Delaware & Maryland - WGMD
+Published Nov 28, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://www.wgmd.com/measles-cases-continue-to-increase-in-delaware-maryland/
+
+### Measles, dengue cases surge in Cumilla; fatalities remain low
+Published Nov 28, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://dailycountrytodaybd.com/story/measles,-dengue-cases-surge-in-cumilla;-fatalities-remain-low
+
+### Minnesota Measles Cases Climb to 228 as Wisconsin Confirms Third Death in Regional Outbreak | MinneapoliMedia
+Published Nov 28, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://minneapolimedia.town.news/g/coon-rapids-mn/n/399438/minneapolimedia-news-minnesota-measles-cases-climb-228-wisconsin-confirms
+
+### Private Clinics and Female Sex Linked to Tuberculosis Diagnostic Delays in Indonesia
+Published Nov 28, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://bioengineer.org/private-clinics-and-female-sex-linked-to-tuberculosis-diagnostic-delays-in-indonesia/
+
+### Context-specific measles serial intervals in a postelimination United States outbreak
+Published Nov 28, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://www.nature.com/articles/s44528-026-00034-1
 
 ### Measles outbreak accelerates in Ohio; 1 week total nearly matches all of last year
 Published Nov 28, 2026 · Retrieved Nov 28, 2026
@@ -614,11 +691,6 @@ Published Nov 28, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://www.medicaldaily.com/monroe-county-early-mmr-infants-pregnancy-measles-tests-481811
 
-### Measles cases continue slow climb going into holiday weekend
-Published Nov 28, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://www.indianagazette.com/news/local/measles-cases-continue-slow-climb-going-into-holiday-weekend/article_1f023203-6213-451d-b69a-32f73e4d37a4.html
-
 ### California Confirmed 60 Measles Cases This Year, More Than the Past Two Years Combined
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
@@ -638,16 +710,6 @@ https://www.mprnews.org/story/2026/11/27/measles-cases-continue-increase-minneso
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://www.kare11.com/article/news/health/mn-wi-report-new-measles-cases/89-791a4d11-3a2f-4e2f-aac2-18c9dfbf723a
-
-### Vaccinations urged as measles cases at 30-year high
-Published Nov 27, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://www.polkio.com/news/vaccinations-urged-as-measles-cases-at-30-year-high/article_63cda19b-eb16-4c36-9bba-1d23bcfc0691.html
-
-### Confirmed Measles (Rubeola) Case in Kanabec County
-Published Nov 27, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://www.moraminn.com/news/confirmed-measles-rubeola-case-in-kanabec-county/article_a3346cf4-ba90-41ae-9c88-80813f858338.html
 
 ### America deserves answers and accountability for the measles outbreak
 Published Nov 27, 2026 · Retrieved Nov 28, 2026
@@ -684,6 +746,11 @@ Published Nov 27, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMipAFBVV95cUxNMnMtSGJTY0JVTGdORUZTTWdxVl8xbUZfUVBIUy0xNHkwNjFXdnJtYV9MVnB0Z0M5bTNIdTVmeGFlV0RBQllzc2Z2SEhlY01Fdi1oZlFOc0YyOFRfb0NBVllPV21yc2VhaXpwaWZwYkNFVEFoSXlaREJUV2xCSXdjTEJ2R0tCQTFsM1pkbVJzT2VCdHEzeDQ0V0ZjX2hQYUVOaGU5b9IBqgFBVV95cUxNZm1lZ0YxYTM4Z0cxbUxlbDFRbjloUnNBcENWTjJ4TGxlLU1JY3pTa0NtaGZZdU10WkQ3X3phYWtwQVJpQ3JtVHlTY2I2VjJucXJFVGN6NVNldnNjZEhWOTlJMEZtOWUxekk5ODhTYlZGTXAtTkFOVHJyNFYwN2hLYzdrRDczQkpqWTBhTWlObFh3SXpwSlNickM3YkxnQVA0aVE5UzkzWXZjZw?oc=5
 
+### Measles-related death recorded in Lafayette County
+Published Nov 27, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkUxQmZzYnlibDNLLUJfdkpxdDBfSlRSOE1sZE1za3N3LW1XOExQZkxhNi11Qk5IWVVuM3p3bm9pNm9yM1FhNV9BRXkxamFaUllLazk2MDJGRHEtYUJMM0tncmNfanRBQnd1aGw0RWxhcUhxcENOZFBYN28wZ1d2NDNhNGU4WUkxbTQyRUljMkgzWFU?oc=5
+
 ### Puducherry govt. intensifies dengue surveillance, preventive measures amid rising cases
 Published Nov 26, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
@@ -699,11 +766,6 @@ Published Nov 26, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMifEFVX3lxTE55eUgxUjdGbWk5LXhRWmNkblZIUzRBeWR3QS1PUGxTTlgwdGpMbXlucWhmS1NLNlNwanhSMGFtbzJST3RHaks3cGp5ZzdRaGtzSUdTTDlPQlhJM1Q0NTh1dlpfVTR5TnFfa0lhR0FjNmJUcmI0ZHBYMUZJMHA?oc=5
 
-### Measles outbreaks raise serious health concerns for expectant mothers and newborns
-Published Nov 26, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiygFBVV95cUxQemZsbUpobl9xcnFkS3g4dDhPRjRmYXRGdHVVWkJWYjhHT1Q5MjVqR04tQVA5ejlPdW9mdGREbHB4c1hfeDBMRjg0YndkdDViRHpQMlVmSXF5VjUzdEdoS0piOTFNV2FCX0lGaXhxbEFHT1MzODdsX1BGSjBHYXJpdWxNLThLYXZKZkNjbjc4VHlRZVlNdHRCN045cGl1a0dRSVFiM3pJS3Q2MWdUY1ZhakVIU3BmQkdPTm55SklDUFBSdkRpRFBaUGx3?oc=5
-
 ### Dengue fever cases surge in Danang
 Published Nov 26, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
@@ -718,11 +780,6 @@ https://news.google.com/rss/articles/CBMixAFBVV95cUxNeGc1eVJ3RU5kZXFiT3lNX3BJNGd
 Published Nov 26, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMi8wFBVV95cUxPb0JmRTJ3M2JXanZQNTQ4b1Nva3lQVTlZY29xWlhGbUdxdlRHYzNwTVRtWFhDUTNZV3k1ZmhUTV9TYm96WVRlb0t2Q0FxQjR3WmVURzdmY2tGc0J4RlE1WUw2U2NiMTB1cXZGejA1Q3dsQVI4ZFpkd3dQT1FzbTFkLVZ0djR2LTRKVWc3N1M1Y08wZ3JzVDRkN0FNV1RuZWJGemY1TkttR1VuUkg1azI1S3N2OEx4ZjN2YzlnYS1LVDA3T2hKRnFfQThuWHU1bTRveEZCYlhsQVRDS3BZM2gycXRwd3lSdWFfNjdwbWJ1MW9OemPSAb8BQVVfeXFMUEtkcWxTVmxRaXpxZGk2aTlFWDRqTlhOQXpUdGNEejA3ZHlPa0t5MnpTajZuQkRlUC1jbHRkTml1a19MbVJVTlMwaDl2R1JBaS1OUlZxSTYxQkNoTzBBZVZ6cEtPSnl1M2VfWFFidmJZUmVQOFNrU19KTUtRX1Y2Y3FqZlBRMHBuQWlUSmVaUmpwbm5KUmlMaU41b3VYTmZyVU9qdFJEdjhpRG1CbHNHOVNFNGpmOVMzLU9mcGloeDA?oc=5
-
-### Wisconsin reports 14 cases of measles in pregnancy, 1 baby born with it
-Published Nov 25, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMizwFBVV95cUxONHVSamtzakZxdTR3VHZkUnVjQ2xHZEFJcW9VVUtMbTMxcDZvRV9ZcmpTRmJMZVlKemc4UWpnNGJYVXhhT3VqUW1mZkVtSWl2c0NIdG90b3ZpYkpZREJCSTdpY0k4NHV2QURRVG05UHhVY2Zyd0RDOWw1OGdQbnpBUDdHMGhBNWtfMVBKZ0oxbXhIVUQ3SFBHd3h1OEtPc2FBSlI0RWlZSEluRjVMaXExa3RQNENGS3lpWnBCUUhMWGdCalhXRm93S05vY292N2s?oc=5
 
 ### Vermont reports 1st measles outbreak in decades
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
@@ -743,11 +800,6 @@ https://news.google.com/rss/articles/CBMitAFBVV95cUxNN0J1VFdJZ1h6RW5nbFNITXAtZnJ
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://www.muslimnetwork.tv/meningitis-outbreak-shows-deadly-toll-of-israels-genocide/
-
-### City measles cases remain low, but sparse childhood vaccination in some areas poses risk
-Published Nov 25, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY3NzRy1WSEFmM1BpLW5qNnlJRUxsM0toUnpURm5mVkxEN1JhV0phRkNadThQSmlkTEt2VlVuWFo4VlVtNXFqbGJMZE1ranVtZEY2ell4SlJ1Zllib0xsU2hJTEpFb1RIZjdkTHNWVUFIMThndlAxWVk4XzVRQjYtczFDYzNydU50X1lJ?oc=5
 
 ### Measles deaths announced in Pennsylvania, Wisconsin
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
@@ -773,11 +825,6 @@ https://news.google.com/rss/articles/CBMirAFBVV95cUxOUkJuam84bjl6eVNVZzNaM1czMjI
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMihgFBVV95cUxQYlpnYVRGTHRvUEM1MWlVOTk1cS1jM2p4SUFOVkVJYjlrNW5KVWJWNGo4elA4Q2k3OW5FWEJaWllPZW9nRmpxYnMzYU1kZkU5eFRYbkRhSVVla2ZzZHZHdEgydjA3WmxJNUlVb1htQXU0dUJQUzY2TWJWNkZqeFp6VF8yT28xdw?oc=5
-
-### Michigan Confirms Three New Measles Cases
-Published Nov 25, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0hHY19FX2Z2V0FvX1gyTUx0X09Ha2ExU3NOUXg3WnJ4VjU5UGdNNF9LMVRqeEY4NkVfOGwwSzdXTEFNbS1meW9YYkIyVml0alFiWVhtLVpOSVNQaDNvdWVyVmFSelI1bVRsT3Fzckl0Yld0STROaXM4SVRpVHVXc2poVTc1LVFNelZHWFdibmE1b2JOQVpOZA?oc=5
 
 ### Measles in Wisconsin: 431 cases this year, and where Racine County stands on MMR coverage
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
@@ -819,30 +866,10 @@ Published Nov 25, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMiYkFVX3lxTE9kU2puTzAxZ3ktbE1vNzU0RU9xZTlMYzIyb3JRaENuSnJJdnllQUJDeWs3TElwZmJmYU84dkFsc1ZKaEw0N2dTUHFVSlktVE91ejM0TG10YkRVellCcXo2X3VR?oc=5
 
-### Taiwan extends DRC border measures amid Ebola outbreak
-Published Nov 25, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fOHRVN0wzdXltb0tHdFVLZjNLakRtR3ktZVd4UlptSjNPcVlEaTY4T3VWMnVNRk9NeG9IcHI0UmQwOGI4U1Z0Yk1jQ0VNMHc5bkdIZWdFSG4?oc=5
-
-### Wisconsin reports 3rd measles-related death amid worsening outbreak
-Published Nov 25, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMikAFBVV95cUxQbm9Zc09jT052V2xjdlJROWdhY25zaXdlX212RlI1SEFIUXVvWl9XZWFzdnN2WGlaVHFPb3g5YTJjMURNUl9XZGxUTlhSbEpPVGQ2X1lNdHo0aVlfN2VvbjdXSVROYl9pQnhOdFYwUjBPMEc5NGZZSUdfZm5vQ2hZbHlKczkxdjh2QUpWUHZ3SVDSAZYBQVVfeXFMTVRsLVBMZ3JvUmlNYnBOengtbXJ5YmN2cFlfMl9RQ2RyQk5qREFfYjI0OFM1Tm1BTnItTHNqT3hrRlQ3Wmg4ZW5xSi00cHJkNkVvYW5pM0tmN0RkRzZoOVRySVhESFNzYzVmTFJHbmFsemxNbmVJN3p1N1lBOC1DUkJ6MGFWOXV3UzRlV184aTVKbzlENDdR?oc=5
-
 ### California has recorded 60 measles cases in 2026—but officials say the pace has slowed since late summer
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMikAFBVV95cUxPWU1seGZ0cnhaOS1rZmU5eFl3MWhXaDhmLXZwaHZpZjFHamVIYTJ5c3E3ZHhROFY4czR6YkxPYWZZOE02TEJWck9KYnB6dzhTZDEwdlVfR2FXc3VpZGlJcnNWclRaUHlEZkFfeWY4MmFSVjZidWZ2MC1FZjRrQlBKMlR4bjBtZk1VNjBfdEpRMzU?oc=5
-
-### Bundibugyo Virus Disease Commonly Presents Without Haemorrhage in Outbreak Settings Review Finds
-Published Nov 25, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMivgFBVV95cUxPNFVyZkw1dTZqam1RWk9OdllQZUEzajByTm1zTXRZWjk4Zm05SHhZOExtQ0tpR2R6TjhtTHkyMUpKQWNaZkJlVUNtdWJpMlZmaVI1dGhUUkp1VW45VXRvcjBEcWVXNFRqRzhvdy05bmJNdUNSbFhxdFNIeXZCcFlFZGN2X3BEUnF1eGRrS201TU9pOVlyRzdlam1pOW1QbkRzOUFRNG1FTjFZRE9DS0VIcF9US0ZPWGZOQjhYUzFn?oc=5
-
-### US Measles Cases Are at Their Highest in 35 Years. Doctors Share What You Should Know
-Published Nov 25, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMisAFBVV95cUxNM2JiNkR2VzBrNUhQQmowempSTTRuX0h3ems3dXpRbHkxRGR0cGludmN5X3ZCemtKNDB0R2IwZW5nTEpwb3dEVEQzRGRRX1lGWTJMalV5Uy1xWU9SdzB4b0I3RmRYbFkybE4ySENYdTdQNlYwUzBjcDNlLUptdXpydXVWVTVDeDBXYnk4SnFVa2JvR2hDTHdYdFdzSVpIYWYza1dmV2ZUbUVkRXNqc1BzZw?oc=5
 
 ### Adult dies from measles in Wisconsin outbreak
 Published Nov 25, 2026 · Retrieved Nov 28, 2026
@@ -853,11 +880,6 @@ https://news.google.com/rss/articles/CBMijAFBVV95cUxNWEpnS283T2ZxR3ZzcG9wNkd3UW5
 Published Nov 24, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMisgFBVV95cUxQS2RzTURZWXlOczZvTGo3Y2dYVXJ3cWtvbFJqMHY4SUQxYWs5ZEVnd3JlejVuQ2QtQXM1a21MVEI4LS1wU0h2X1VQaHluc3NIOEo1RUdaa3JTa1g4SWdhTVFVbGt2WjRTRXlxUEVjd0R6TFhUa3UyNWtKOUpRUXZldVZfV29wQmppNWV1bzkzMElYQk5FTURHZVotVF9MOHZVaDk1N1hhdEw3VVZ5MXNVYjRn?oc=5
-
-### Measles in Wisconsin: 3rd death reported in ongoing outbreak
-Published Nov 24, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiigFBVV95cUxPSVlIM1VaMzNVVUF4TzFuZFpDNnpxRUx5ZG1nOU96OV9WMnBlRGo2b3VIZjU3eERQRU00TFdoTnN1REdVZ2F2dzQyNHdpSXJ5V0M3U0kwSzlmaXlhMGtDc3huRVpXaWx6Z3hVQVliUjkzM2dMUzFWMG1YMlVGcFRTdHhrclFicFVzVUE?oc=5
 
 ### Wisconsin DHS reports third death connected to 'ongoing measles outbreak' in the state
 Published Nov 24, 2026 · Retrieved Nov 28, 2026
@@ -883,11 +905,6 @@ https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYmZPYS13eW9qRVU2TVdWN255OWQ
 Published Nov 24, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMimwFBVV95cUxNX3JuYlduRUlsVDZxd0J3NlF3YkNRS0JhLUxZUjlmc3ZJdUV3bzV1WnpDN2pJYVhGYXVxX04tUzQ3WnpkNGJIaWdlVjRjMk9EaXVzV2tzMFVrOTBYOWRvWmM3bXRNSERKVnJRQVRyZkZPXzFTWFp2MnhaRFJMcWkwd19HWVRBMEVqenJ0eFpqNVVmVGt5a3ROY1F0d9IBrwFBVV95cUxPdlRWZGt5RHBRVmV0a2RoTHBYb2tLR1lLYUk1bHJ5UGhWbTJCT0JXNjU5dWVXMWNLc0lDWDV4V2ZHbVBuTlA4ZEc3di1aOWxyMnY4b19mQjVuY1NldkMwQksxek5XekJ4ZVBlY29Bc3VOamo1Y1RnelowdE9RVHlrd0x6aTFtLTRfdlIwMlUyUTRqblIxSnVTWmtKVmQzcW43UTFCcUpWX2pSM3g3U0U0?oc=5
-
-### Measles Outbreak in Orleans County Grows to 13 Cases
-Published Nov 24, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMingFBVV95cUxQUmREYmM4X05FLXR2SUFfYlVERHZVcTdEVkJEbXNueGpLazAtdE9YaWpmRzJMU09kQnY2M3RvNy00Q2xlQkdaV2xVdEJLYTRleHlXUVktVGU4M0JEWGNEVGdzSzJ0UlRneGpSY01raTY1Yy01ZTE2RUV1bUFxcERhUENWYzhBZWRIZmUteUhJZmU5cGctekNxX1BrYjJsQQ?oc=5
 
 ### Vermont is experiencing its first measles outbreak in decades
 Published Nov 24, 2026 · Retrieved Nov 28, 2026
@@ -924,11 +941,6 @@ Published Nov 22, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMirgFBVV95cUxOLVh4aDJvTE1UejhZRVI0WW5SYnpwWlIxZllVVGZnWGQxS1Z0RHRPWTFhaW1fdUZXelZxakVUdm9WbmVQT19kQWQ5aVEybzA2ZTVZekcyZ2RFZkhpZ3pQdERHYTBHYkYyOWRhaVJZQ0haVHZzWTBveExsVmRlcl9JcFY3WHJzOUp4S1FaMXFlN0JMX09hTU1hQlR2SDhQRFlaRTBJd2g3LS1FOXBSbVE?oc=5
 
-### Bacteria-powered mosquitoes cut dengue, chikungunya cases by 69% | Daily Sabah
-Published Nov 22, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1ZaeFJ1cVZaYV9lZjN1eXU4bGdRVWM5Mk51MTVXMTNNWGtqWUZQZURPNTZETXRvYTI1RDJqbWpmOEZvdnhVSnJ1V0dfNWdZN3JFZGdfTXVsTXMyZ09qTlJWbDNSQk56eDdhT0l0UG1CQlhsamxhNWlDUkVkd3g2VnVPNDdiT05DUnNqNzRpNjB0bWd4QTFNN0Y2ODVWYWFSNjJZcNIBqgFBVV95cUxNdXVjTmN4VjR1WmdjQV9zOTQ2MlMyQ09leTNXVU5mLVNxbzl5dlFGUzJTR05aTXpsdkNuZk9EcTMzaGZDanU2V2xsVC1sUzBkdEZ5R1ZKbGtNVFp6RFhpd215by1WRFBoUU8ydnM0RnlXNmYtWHczWEF5WHdEZ3BfSENYODQwWXRaYVI3TjNuako1OHB0eXdzUXZRcURUcjJndXFVcEZfUDBSdw?oc=5
-
 ### Specially bred mosquitoes help fend off dengue in ‘exciting’ study as Florida grapples with outbreak
 Published Nov 21, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
@@ -959,17 +971,22 @@ Published Nov 18, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0t4LU9FUjBSd3BBb2xLSUFma0YtRkVyVW5tYmpxbWdOWU9xVzRpOXRyaTM3V0lVWlVXXzhnQXhsUEhfNnUzZzBHb0psZUR6T3REdjFjRFdVWEhmSEdRUV93cmNuOW9XWEg5Uks1R0dEb01qckJjekcxM2Q3TUdRY3F2ZE9faUd6LXpWUUc1WThKOGpaVHZkaURDeW1tN2Y4WUsteTVwUlhMekU3V1VuVUQzb25IVUlxYmc?oc=5
 
-### Measles outbreak confirmed in southwest Michigan
-Published Nov 17, 2026 · Retrieved Nov 28, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMingFBVV95cUxQYmlfYzN2SmdFTHlaQkNvT0dLWlRqNFBhT3pfNUtVbHhvQ1l4VjJ4X0pKTlV4TjNrSjNuSW1sYWRfNHNrM3FuM2VLeGlHZU5aS3RON2xMX3RRNTNYa25wMEFmWk1sQ2dqYjI3ZnVDSGoxaXptMXBoQ1NZdVZXSGxZYzMyeFRjVVkyaFdkVm50SnZmWl9uVTMtYnJRMF92UQ?oc=5
-
 ### PAHO urges countries to step up efforts to stop measles outbreaks and move towards elimination in the Americas
 Published Nov 17, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEdGZ3lDalUxZnFVT1FYR3ZXSUp4Uk51b2x5QlJkNHdBVDB3RlBOcElEX0ZpdzdvU0Z6dTVueXdCRG1NdDRGTHdVV0xNdUhsajFaQmdYMUFHS1BBcjVRNTZDUExGYkxJR3Jkc2pwb1g3OVpGc05QaUhxMEJJZ2xjZk8zXzJZenRIWlV5bV9jRVZJRTRQOU9LMlFDYmMyYUJXNjRWY2s4VjBXMWx1YXNwMTRrdw?oc=5
 
+### Measles outbreak confirmed in southwest Michigan
+Published Nov 17, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMingFBVV95cUxQYmlfYzN2SmdFTHlaQkNvT0dLWlRqNFBhT3pfNUtVbHhvQ1l4VjJ4X0pKTlV4TjNrSjNuSW1sYWRfNHNrM3FuM2VLeGlHZU5aS3RON2xMX3RRNTNYa25wMEFmWk1sQ2dqYjI3ZnVDSGoxaXptMXBoQ1NZdVZXSGxZYzMyeFRjVVkyaFdkVm50SnZmWl9uVTMtYnJRMF92UQ?oc=5
+
 ### As Ohio battles one of its largest measles outbreaks in years, health officials urge vaccinations
 Published Nov 16, 2026 · Retrieved Nov 28, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSy16TGNOM3NWNzRkSW9ZNnFnVGw1SjNJZ19aMUx5ZjlCWGRUR0tSNUY1RmZIaW5xSjBoX0o5X0ZmWWlUQkEzUl9aT1FrekNRT1RISlg2eWdTX3BYbTB0WTZrLUVhdWVuRzg4MUlYUmtHSjNVM0RUUk5FcUo2ZDlHeWx4LW5IRGRYSEpqeHUzOGszY2RnY0tETXJoYk1LU0VPcTBGenNDLVNNWWVMbXZOUUo3TVJiVkxRejNscVF6WW0wVkNjcE15X2NwOG5RTndCWFZ0a2p0ZDQwX1E?oc=5
+
+### Syria launches vaccination campaign to stop polio outbreak in Deir ez-Zor
+Published Nov 15, 2026 · Retrieved Nov 28, 2026
+Limited detail was available from feed metadata alone.
+https://www.emro.who.int/syria/news/syria-launches-vaccination-campaign-to-stop-polio-outbreak-in-deir-ez-zor.html
