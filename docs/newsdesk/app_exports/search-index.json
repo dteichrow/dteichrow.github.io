@@ -687,7 +687,7 @@
     "section": "Newsdesk",
     "summary": "Monitoring: News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....",
     "url": "/stories/story_0cc2d5322bc76f8f-measles-transmission-and-vaccination.html",
-    "keywords": "new_official_source confirmed_case severity_or_death new_geography North America United States"
+    "keywords": "new_official_source suspected_case confirmed_case severity_or_death new_geography North America United States"
   },
   {
     "title": "Ebola virus disease",
@@ -708,7 +708,7 @@
     "section": "Newsdesk",
     "summary": "Monitoring: WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)",
     "url": "/stories/story_9ccdd822481fa2b6-polio-and-wastewater-surveillance.html",
-    "keywords": "new_official_source transmission_change policy_or_travel laboratory_or_genomic Africa Democratic Republic of the Congo / Uganda"
+    "keywords": "new_official_source transmission_change policy_or_travel new_geography laboratory_or_genomic Africa Democratic Republic of the Congo / Uganda"
   },
   {
     "title": "Tuberculosis and antimicrobial resistance",
