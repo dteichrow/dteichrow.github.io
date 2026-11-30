@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:31:44",
+  "generated_at": "2026-11-29T14:54:59",
   "count": 74,
   "posts": [
     {
@@ -7,9 +7,9 @@
       "title": "Disease and Survival in Early Plymouth (Happy Thanksgiving)",
       "date": "2026-11-26",
       "canonical_url": "https://theedgeofepidemiology.substack.com/p/disease-and-survival-in-early-plymouth",
-      "excerpt": "It’s March 16th, 1621, and you and your fellow English settlers at Plymouth are meeting to discuss the military rules of the new colony when you notice someone walking along the houses toward the meeting. As a group, you go over and see what they want. You’re stunned to hear the visitor, a Native American from the area, ask for beer in imperfect English. Instead, you give him “strong water” and some food. The surviving account notes them having given him a biscuit, butter, cheese, pudding, and some duck. His name was Samoset. He’d learned English through his contact with the fishing crews off ",
+      "excerpt": "It’s March 16th, 1621, and you and your fellow English settlers at Plymouth are meeting to discuss the military rules of the new colony when you notice someone walking along the houses toward the meeting.",
       "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/47c15775-ddc3-4372-a68c-b1458ccab316_1824x1368.png",
-      "wordcount": 2487,
+      "wordcount": 2160,
       "editorial_summary": "",
       "image_caption": "",
       "related_posts": [],
@@ -29,7 +29,14 @@
       "search_excerpt": "It’s March 16th, 1621, and you and your fellow English settlers at Plymouth are meeting to discuss the military rules of the new colony when you notice someone walking along the houses toward the meeting. As a group, you go over and see what they want. You’re stunned to hear the ",
       "hero_mode": "cover",
       "notes": "",
-      "upstream_tags": []
+      "upstream_tags": [
+        "american history",
+        "History",
+        "thanksgiving",
+        "epidemiology",
+        "colonial era"
+      ],
+      "substack_id": 226663088
     },
     {
       "slug": "who-counted-plague-deaths-in-late",
