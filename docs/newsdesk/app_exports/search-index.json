@@ -687,7 +687,7 @@
     "section": "Newsdesk",
     "summary": "Monitoring: News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....",
     "url": "/stories/story_0cc2d5322bc76f8f-measles-transmission-and-vaccination.html",
-    "keywords": "new_official_source suspected_case confirmed_case severity_or_death new_geography laboratory_or_genomic North America United States"
+    "keywords": "new_official_source suspected_case confirmed_case severity_or_death new_geography North America United States"
   },
   {
     "title": "Dengue and arboviruses",
@@ -701,12 +701,26 @@
     "section": "Newsdesk",
     "summary": "Monitoring: WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)",
     "url": "/stories/story_9ccdd822481fa2b6-polio-and-wastewater-surveillance.html",
-    "keywords": "new_official_source transmission_change policy_or_travel laboratory_or_genomic North America Canada"
+    "keywords": "new_official_source transmission_change healthcare_transmission laboratory_or_genomic Multi-region Nigeria / United States"
+  },
+  {
+    "title": "Historical epidemiology and ancient pathogens",
+    "section": "Newsdesk",
+    "summary": "Monitoring: [Bioarchaeological research on human teeth].",
+    "url": "/stories/story_b461b8ac8c062700-historical-epidemiology-and-ancient-pathogens.html",
+    "keywords": "laboratory_or_genomic Cross-region / unassigned "
+  },
+  {
+    "title": "Occupational and environmental epidemiology",
+    "section": "Newsdesk",
+    "summary": "Monitoring: Outbreak of Shiga Toxin-Producing Escherichia coli O157:H7 Infections Associated with Untreated Recreational Water",
+    "url": "/stories/story_17a354bcafcca4ce-occupational-and-environmental-epidemiology.html",
+    "keywords": "new_official_source laboratory_or_genomic North America United States"
   },
   {
     "title": "COVID-19 and SARS-CoV-2",
     "section": "Newsdesk",
-    "summary": "Monitoring: Zero-code deep learning platform for diagnosing tuberculosis and COVID-19 via chest X-ray findings.",
+    "summary": "Monitoring: Forty-five years of stricto sensu education in Tropical Medicine at the Oswaldo Cruz Institute: evolving research themes across a changing epidemiological landscapeFIRST REVIEW ROUND",
     "url": "/stories/story_afd8f5934e291e02-covid-19-and-sars-cov-2.html",
     "keywords": "Latin America and Caribbean "
   },
