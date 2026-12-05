@@ -687,14 +687,14 @@
     "section": "Newsdesk",
     "summary": "Monitoring: News Release July 29, 2026 DSHS alerts clinicians, public about Montgomery County measles outbreak The Texas Department of State Health Services issued a health alert after four cases of measles were .....",
     "url": "/stories/story_0cc2d5322bc76f8f-measles-transmission-and-vaccination.html",
-    "keywords": "new_official_source suspected_case confirmed_case severity_or_death new_geography North America United States"
+    "keywords": "new_official_source confirmed_case severity_or_death policy_or_travel new_geography North America United States"
   },
   {
     "title": "Ebola virus disease",
     "section": "Newsdesk",
     "summary": "Monitoring: Ebola disease: Multi-country outbreak 2026",
     "url": "/stories/story_56666e9c6c86e976-ebola-virus-disease.html",
-    "keywords": "new_official_source confirmed_case severity_or_death policy_or_travel healthcare_transmission laboratory_or_genomic Africa Democratic Republic of the Congo"
+    "keywords": "new_official_source confirmed_case severity_or_death policy_or_travel healthcare_transmission Africa Democratic Republic of the Congo"
   },
   {
     "title": "Dengue and arboviruses",
@@ -708,14 +708,14 @@
     "section": "Newsdesk",
     "summary": "Monitoring: WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)",
     "url": "/stories/story_9ccdd822481fa2b6-polio-and-wastewater-surveillance.html",
-    "keywords": "new_official_source transmission_change laboratory_or_genomic Middle East "
+    "keywords": "new_official_source transmission_change laboratory_or_genomic Multi-region "
   },
   {
     "title": "Historical epidemiology and ancient pathogens",
     "section": "Newsdesk",
     "summary": "Monitoring: [Bioarchaeological research on human teeth].",
     "url": "/stories/story_b461b8ac8c062700-historical-epidemiology-and-ancient-pathogens.html",
-    "keywords": "laboratory_or_genomic Cross-region / unassigned "
+    "keywords": "new_official_source laboratory_or_genomic Africa Democratic Republic of the Congo"
   },
   {
     "title": "Occupational and environmental epidemiology",
