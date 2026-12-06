@@ -1,4 +1,49 @@
 posts:
+- slug: the-ordinary-deaths-of-victorian
+  title: The Ordinary Deaths of Victorian-Era Londoners
+  date: '2026-12-06'
+  canonical_url: https://theedgeofepidemiology.substack.com/p/the-ordinary-deaths-of-victorian
+  excerpt: Before the Broad Street pump was closed by John Snow in September of 1854,
+    one of the individuals who died of cholera was a 59-year-old widow who hadn’t
+    been near the area in months. However, as her son explained to Snow, she had a
+    particular affinity for the water from that pump, with a cart making a daily trip
+    out to West End, Hampstead, bringing her a large bottle regularly. She drank from
+    one of those bottles on Thursday, August 31st, and the following day. By Friday
+    evening, symptoms had set in, and she was dead by the following Saturday. Her
+    niece also ended up being a victim of the same
+  cover_image: https://substack-post-media.s3.amazonaws.com/public/images/aefa4809-debd-4941-be52-5bea5d589b59_1673x2048.png
+  source_mode: substack_reader
+  wordcount: 2799
+  editorial_summary: ''
+  image_caption: ''
+  related_posts: []
+  status: summary_only
+  dek: ''
+  topics: []
+  series: []
+  seo_title: ''
+  seo_description: ''
+  primary_keyword: ''
+  topic_cluster: ''
+  indexing_strategy: noindex_stub
+  related_atlases: []
+  related_reference_slugs: []
+  related_story_ids: []
+  search_excerpt: Before the Broad Street pump was closed by John Snow in September
+    of 1854, one of the individuals who died of cholera was a 59-year-old widow who
+    hadn’t been near the area in months. However, as her son explained to Snow, she
+    had a particular affinity for the water from that pump
+  local_body_path: ''
+  body_synced_at: ''
+  body_source_url: ''
+  body_source_mode: ''
+  body_source_file: ''
+  body_wordcount: null
+  hero_mode: cover
+  notes: ''
+  first_seen_at: '2026-12-06T23:28:07+00:00'
+  last_synced_at: '2026-12-06T23:28:07+00:00'
+  upstream_tags: []
 - slug: disease-and-survival-in-early-plymouth
   title: Disease and Survival in Early Plymouth (Happy Thanksgiving)
   date: '2026-11-26'
