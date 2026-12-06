@@ -104,7 +104,7 @@ posts:
     had ended up extending through the rest of August.
   cover_image: https://substack-post-media.s3.amazonaws.com/public/images/360ac880-b6ab-41d8-9694-459595c22920_2048x1265.png
   source_mode: substack_archive_api
-  wordcount: 2193
+  wordcount: 2202
   editorial_summary: Horace stayed out of Rome as summer turned deadly. His letter
     opens a question that the city’s surviving records only partly answer. What killed
     ordinary Romans?
@@ -135,11 +135,12 @@ posts:
   hero_mode: cover
   notes: ''
   first_seen_at: '2026-10-28T18:56:10+00:00'
-  last_synced_at: '2026-11-13T22:43:01+00:00'
+  last_synced_at: '2026-12-06T17:16:34+00:00'
   upstream_tags:
   - science
   - History
   - Ancient Rome
+  - Ordinary Deaths
   - paleopathology
   substack_id: 222505560
 - slug: an-epidemic-of-advice-during-the

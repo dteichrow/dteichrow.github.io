@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:19:38",
+  "generated_at": "2026-12-06T02:53:13",
   "count": 74,
   "posts": [
     {
@@ -78,7 +78,7 @@
       "canonical_url": "https://theedgeofepidemiology.substack.com/p/the-ordinary-deaths-of-the-romans",
       "excerpt": "In a first-century BCE letter written in verse to his wealthy Roman patron Maecenas, the poet Horace explained why his planned five days away in the country had ended up extending through the rest of August.",
       "cover_image": "https://substack-post-media.s3.amazonaws.com/public/images/360ac880-b6ab-41d8-9694-459595c22920_2048x1265.png",
-      "wordcount": 2193,
+      "wordcount": 2202,
       "editorial_summary": "Horace stayed out of Rome as summer turned deadly. His letter opens a question that the city’s surviving records only partly answer. What killed ordinary Romans?",
       "image_caption": "",
       "related_posts": [],
@@ -100,6 +100,7 @@
         "science",
         "History",
         "Ancient Rome",
+        "Ordinary Deaths",
         "paleopathology"
       ],
       "substack_id": 222505560
