@@ -1,19 +1,13 @@
 posts:
 - slug: the-ordinary-deaths-of-victorian
-  title: The Ordinary Deaths of Victorian-Era Londoners
+  title: 'The Ordinary Deaths of Victorian-Era Londoners '
   date: '2026-12-06'
   canonical_url: https://theedgeofepidemiology.substack.com/p/the-ordinary-deaths-of-victorian
-  excerpt: Before the Broad Street pump was closed by John Snow in September of 1854,
-    one of the individuals who died of cholera was a 59-year-old widow who hadn’t
-    been near the area in months. However, as her son explained to Snow, she had a
-    particular affinity for the water from that pump, with a cart making a daily trip
-    out to West End, Hampstead, bringing her a large bottle regularly. She drank from
-    one of those bottles on Thursday, August 31st, and the following day. By Friday
-    evening, symptoms had set in, and she was dead by the following Saturday. Her
-    niece also ended up being a victim of the same
-  cover_image: https://substack-post-media.s3.amazonaws.com/public/images/aefa4809-debd-4941-be52-5bea5d589b59_1673x2048.png
-  source_mode: substack_reader
-  wordcount: 2799
+  excerpt: What killed Londoners from 1861 to 1870, the decade of the city’s last
+    great cholera epidemic
+  cover_image: https://substack-post-media.s3.amazonaws.com/public/images/ea627ab3-beeb-4d18-8b0f-65e08971405a_1920x1038.png
+  source_mode: substack_archive_api
+  wordcount: 2270
   editorial_summary: ''
   image_caption: ''
   related_posts: []
@@ -42,8 +36,15 @@ posts:
   hero_mode: cover
   notes: ''
   first_seen_at: '2026-12-06T23:28:07+00:00'
-  last_synced_at: '2026-12-06T23:28:07+00:00'
-  upstream_tags: []
+  last_synced_at: '2026-12-08T08:19:42+00:00'
+  upstream_tags:
+  - cholera
+  - History
+  - tuberculosis
+  - epidemiology
+  - Victorian Era
+  - London
+  substack_id: 228132591
 - slug: disease-and-survival-in-early-plymouth
   title: Disease and Survival in Early Plymouth (Happy Thanksgiving)
   date: '2026-11-26'
