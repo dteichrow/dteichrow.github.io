@@ -58,6 +58,15 @@ Browser verification covers 390, 768, and 1440 pixel viewports, all six exhibit 
 
 ## Actual publishing triggers and gate
 
+Substack sync downloads eligible public covers for the 12 newest essays, creates
+WebP thumbnails capped at 768 pixels and 80 KiB, and stages them with the
+generated site. A failed or unsupported download leaves an essay card readable
+without an image. The home and archive cards only reference local thumbnails or
+curated art, so a new essay cannot introduce a large external cover into either
+page's critical rendering path. The Pages build uses the staged cache without
+contacting Substack for cover images. To refresh locally, run
+`python -m src.essay_cover_cache` before rebuilding the site.
+
 - `substack_sync`: hourly at minute **27 UTC**, manual dispatch, and selected source pushes. It preserves the existing archive when discovery fails. Curated editorial summaries, captions and relationships survive synchronization.
 - `deploy_pages`: minutes **23 and 53 UTC** and manual dispatch. It does **not** run on push or `repository_dispatch`. An upstream dispatch alone is not a deployment guarantee.
 - `quality_gate`: pull requests and main-branch changes to source, assets, data, tests and validation configuration.

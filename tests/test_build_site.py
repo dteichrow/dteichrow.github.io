@@ -731,8 +731,7 @@ atlases:
     assert 'aria-label="Tracked topics"' in home_text
     assert "flagship-preview" in home_text
     assert "essay-card" in home_text
-    assert "essay-card-featured" in home_text
-    assert "https://images.example/cover.jpg" in home_text
+    assert "https://images.example/cover.jpg" not in home_text
     assert "The Pathogen Dispatch" in home_text
     assert "All essays" in home_text
     assert "All exhibits" in home_text
@@ -760,8 +759,7 @@ atlases:
         '<main class="page"'
     )
     essays_text = (docs_dir / "essays" / "index.html").read_text()
-    assert "essay-card-featured" in essays_text
-    assert "https://images.example/cover.jpg" in essays_text
+    assert "https://images.example/cover.jpg" not in essays_text
     about_text = (docs_dir / "about" / "index.html").read_text()
     about_soup = BeautifulSoup(about_text, "html.parser")
     assert about_soup.select_one("h1").get_text(strip=True) == "Devin Teichrow"

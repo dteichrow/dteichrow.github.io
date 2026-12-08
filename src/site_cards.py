@@ -5,6 +5,7 @@ import html
 import re
 from typing import Any
 from .common import format_display_date, link_for
+from .essay_cover_cache import cached_cover_tag
 from .site_images import ESSAY_COVERS, ESSAY_ILLUSTRATIONS, essay_cover_tag, render_exhibit_image
 
 from .site_content import (
@@ -95,31 +96,29 @@ def render_post_card(
         sentence = re.search(r"^(.+[.!?])\s", preview)
         summary = sentence.group(1) if sentence else preview.rstrip(" ,;:") + "…"
     illustration = ESSAY_ILLUSTRATIONS.get(slug)
-    feature_image = (
-        link_for(base_url, illustration["asset"])
-        if illustration
-        else post.get("cover_image") or ""
-    )
-    cover = ESSAY_COVERS.get(slug) if not illustration else None
-    has_media = cover or feature_image
-    feature_class = " essay-card-featured" if featured and has_media else ""
-    image_class = " essay-card-has-media" if has_media else ""
-    image_dimensions = ' width="1632" height="544"' if illustration else ""
-    loading = "eager" if eager and illustration else "lazy"
-    cover_tag = (
-        essay_cover_tag(
-            cover, base_url,
+    cover = ESSAY_COVERS.get(slug)
+    if illustration:
+        src = html.escape(link_for(base_url, illustration["asset"]))
+        loading = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
+        cover_tag = (
+            f'<img src="{src}" alt="" {loading} decoding="async" width="1632" height="544">'
+        )
+    elif cover:
+        cover_tag = essay_cover_tag(
+            cover,
+            base_url,
             sizes="(max-width: 760px) calc(100vw - 44px), " + ("62vw" if featured else "30vw"),
             eager=eager,
         )
-        if cover
-        else f'<img src="{html.escape(feature_image)}" alt="" loading="{loading}" decoding="async"{image_dimensions} />'
-    )
+    else:
+        cover_tag = cached_cover_tag(post, base_url, eager=eager)
+    feature_class = " essay-card-featured" if featured and cover_tag else ""
+    image_class = " essay-card-has-media" if cover_tag else ""
     media = (
         f'<a class="essay-card-media" href="{html.escape(href)}" aria-hidden="true" tabindex="-1">'
         f"{cover_tag}"
         "</a>"
-        if has_media
+        if cover_tag
         else ""
     )
     illustration_class = " essay-card-illustrated" if illustration else ""
