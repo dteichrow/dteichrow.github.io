@@ -2,6 +2,7 @@
 
 import html
 from .common import format_display_date, link_for, normalize_post_types
+from .essay_cover_cache import cached_cover_tag
 from .site_shell import base_html
 from .site_cv import render_cv_actions
 from .site_images import ESSAY_COVERS, essay_cover_tag, render_exhibit_image
@@ -150,15 +151,18 @@ def render_post_page(post, atlases, posts, base_url, body_html):
         if (a := atlases.get(key))
     )
     cover = post.get("cover_image", "")
+    cover_tag = cached_cover_tag(post, base_url)
+    if not cover_tag and cover:
+        cover_tag = f'<img src="{html.escape(cover)}" alt="" loading="lazy">'
     media = (
-        f'<figure class="reading-cover"><img src="{html.escape(cover)}" alt="" loading="lazy">'
+        f'<figure class="reading-cover">{cover_tag}'
         + (
             f"<figcaption>{html.escape(post['image_caption'])}</figcaption>"
             if post.get("image_caption")
             else ""
         )
         + "</figure>"
-        if cover
+        if cover_tag
         else ""
     )
     local_cover = ESSAY_COVERS.get(post.get("slug", ""))
