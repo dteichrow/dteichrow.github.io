@@ -1,4 +1,5 @@
 import io
+import random
 from urllib.parse import quote
 
 import pytest
@@ -38,6 +39,17 @@ def test_new_cover_is_small_local_and_reused(monkeypatch, tmp_path):
     assert image["fetchpriority"] == "high"
     assert (image["width"], image["height"]) == ("768", "432")
     assert (tmp_path / essay_cover_cache.asset_path(url)).stat().st_size <= 80 * 1024
+
+
+def test_detailed_cover_can_shrink_to_fit_byte_budget():
+    side = 768
+    image = Image.frombytes("L", (side, side), random.Random(1).randbytes(side * side))
+    source = io.BytesIO()
+    image.save(source, "PNG")
+    optimized = essay_cover_cache.encode_thumbnail(source.getvalue())
+    assert len(optimized) <= 80 * 1024
+    with Image.open(io.BytesIO(optimized)) as thumbnail:
+        assert thumbnail.width < side
 
 
 def test_failed_cover_fetch_keeps_essay_link_available_without_remote_image(monkeypatch, tmp_path):

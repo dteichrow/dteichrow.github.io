@@ -89,13 +89,14 @@ def encode_thumbnail(data: bytes) -> bytes:
         if original.width * original.height > 24_000_000:
             raise ValueError("cover dimensions exceed budget")
         image = ImageOps.exif_transpose(original)
-        image.thumbnail((THUMBNAIL_SIZE, THUMBNAIL_SIZE), Image.Resampling.LANCZOS)
         image = image.convert("RGBA" if image.has_transparency_data else "RGB")
-        for quality in (78, 68, 58, 48):
-            output = io.BytesIO()
-            image.save(output, "WEBP", quality=quality, method=4)
-            if output.tell() <= MAX_THUMBNAIL_BYTES:
-                return output.getvalue()
+        for size in (THUMBNAIL_SIZE, 576, 432):
+            image.thumbnail((size, size), Image.Resampling.LANCZOS)
+            for quality in (78, 68, 58, 48):
+                output = io.BytesIO()
+                image.save(output, "WEBP", quality=quality, method=4)
+                if output.tell() <= MAX_THUMBNAIL_BYTES:
+                    return output.getvalue()
     raise ValueError("cover thumbnail exceeds budget")
 
 
