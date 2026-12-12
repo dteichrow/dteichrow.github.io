@@ -1,5 +1,5 @@
 # The Pathogen Dispatch
-Collection: 2026-12-10T20:22:43
+Collection: 2026-12-11T13:25:09
 
 ## Ebola virus disease
 Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly External Situation Report 29, Data as of 29 November 2026
@@ -7,42 +7,89 @@ Monitoring: Ebola Virus Disease Outbreak in DRC | Kenya | Nigeria - Weekly Exter
 ## Dengue and arboviruses
 Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 
-## Polio and wastewater surveillance
-Monitoring: WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)
-
 ## Occupational and environmental epidemiology
 Monitoring: Severe Pertussis
-
-## Historical epidemiology and ancient pathogens
-Monitoring: Ancient evolution of human pathogens.
 
 ## Tuberculosis and antimicrobial resistance
 Monitoring: Health Systems and Services Cluster: 2025 highlights
 
-### Congo's Ebola cases exceed 13,000 as insecurity hampers the response
-Published Dec 10, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://www.reuters.com/business/healthcare-pharmaceuticals/congos-ebola-cases-exceed-13000-insecurity-hampers-response-2026-12-10/
+## Historical epidemiology and ancient pathogens
+Monitoring: Ancient evolution of human pathogens.
 
-### UNICEF Seeks Ebola Vaccines as Congo Outbreak Worsens
-Published Dec 10, 2026 · Retrieved Dec 11, 2026
+### DR Congo: Ebola cases top 13,000 as fighting hampers response
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://www.tovima.com/world/unicef-seeks-ebola-vaccines-as-congo-outbreak-worsens/
+https://news.un.org/en/story/2026/12/1168991
+
+### Florida’s record-setting dengue outbreak may be winding down after over 700 cases
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak
+
+### Congo’s Ebola cases exceed 13,000 as insecurity hampers the response
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://www.cnbcafrica.com/2026/congos-ebola-cases-exceed-13000-as-insecurity-hampers-the-response
+
+### Congo’s historic Ebola outbreak tops 13,000 confirmed cases
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://nypost.com/2026/12/11/world-news/congos-historic-ebola-outbreak-tops-13000-confirmed-cases/
+
+### Ebola outbreak in Congo tops 13,000 confirmed cases - ABC News - Breaking News, Latest News and Videos
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://abcnews.com/Health/wireStory/ebola-outbreak-congo-tops-13000-confirmed-cases-138843888
+
+### Ebola outbreak in Congo worsens as cases top 13,000
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://www.euronews.com/2026/12/11/ebola-outbreak-in-congo-worsens-as-cases-top-13000
+
+### Ebola outbreak in Congo tops 13,000 confirmed cases
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://kdhnews.com/living/health/ebola-outbreak-in-congo-tops-13-000-confirmed-cases/article_3278ea01-14e0-5be8-b43c-291f3c3d221f.html
+
+### DR Congo Ebola Outbreak Exceeds 13,000 Cases as Death Toll Rises
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://allafrica.com/view/group/main/main/id/00099141.html
+
+### Congo-Kinshasa: DR Congo's Worst Ebola Outbreak Surpasses 13,000 Confirmed Cases
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://allafrica.com/stories/202612110323.html
+
+### Ebola cases in Democratic Republic of Congo surpass 13,000
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://www.turkiyetoday.com/lifestyle/ebola-cases-in-democratic-republic-of-congo-surpass-13000-3234310
+
+### Confirmed Ebola cases in DR Congo top 13,000: authorities
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://iol.co.za/news/africa/2026-12-11-confirmed-ebola-cases-in-dr-congo-top-13000-authorities/
+
+### Nipah vaccine race: Oxford, Serum Institute of India and Moderna lead the hunt for a jab
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://www.indiatoday.in/health/story/nipah-vaccine-trials-telangana-outbreak-priority-groups-3059029-2026-12-11
+
+### Is Florida's dengue outbreak over? Case rise slower after records set
+Published Dec 10, 2026 · Retrieved Dec 11, 2026
+Case rise slower after records set Sarasota Herald-Tribune
+https://www.heraldtribune.com/story/news/2026/12/10/florida-dengue-cases-reach-record-new-infections-slow/93179484007/
 
 ### Severe Pertussis
 Published Dec 10, 2026 · Retrieved Dec 11, 2026
 This report describes the percentage of patients with pertussis who were hospitalized.
 https://tools.cdc.gov/api/embed/downloader/download.asp?m=342778&c=767036
 
-### India's Nipah outbreak focuses attention on vaccine options
-Published Dec 10, 2026 · Retrieved Dec 11, 2026
-As the number of deaths attributed to the outbreak of Nipah virus in India reaches five, with almost 700 cases suspected, public health measures are being stepped up to contain the threat. Limited detail was available from feed metadata alone.
-https://pharmaphorum.com/news/indias-nipah-outbreak-focuses-attention-vaccine-options
-
-### WHO Urges Six-Month Humanitarian Truce To Contain Ebola Outbreak In DR Congo
+### South Sudan urges vigilance after Ebola outbreaks in DRC, Uganda
 Published Dec 10, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://www.arise.tv/who-urges-six-month-humanitarian-truce-to-contain-ebola-outbreak-in-dr-congo/
+https://eyeradio.org/south-sudan-urges-vigilance-after-ebola-outbreaks-in-drc-uganda/
 
 ### WHO calls for six-month truce to contain DR Congo Ebola outbreak
 Published Dec 10, 2026 · Retrieved Dec 11, 2026
@@ -59,20 +106,20 @@ Published Dec 10, 2026 · Retrieved Dec 11, 2026
 Advances in ancient pathogen genomics are now revealing not just the presence of past pathogens and disease outbreaks but also coinfections and diverse pathogen lineages-some extinct-with different geographical distributions than their modern relatives. Ancient DNA is unearthing the hidden narratives of culturally consequential infectious agents, and future research promises to provide even greater insights, as we take advantage of the palaeoproteome and ancient RNA. Archaeoscience is proving to be a powerful tool for revealing the biological and social dimensions of infectious disease as we prepare for future pandemic threats.
 https://pubmed.ncbi.nlm.nih.gov/43165683/
 
+### Reconstructed 35-year record shows dengue cases grew faster than estimated
+Published Dec 9, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://bioengineer.org/reconstructed-35-year-record-shows-dengue-cases-grew-faster-than-estimated/
+
 ### Dengue cases surge in Andes as El Niño threatens broader region
 Published Dec 9, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://www.reuters.com/business/environment/dengue-cases-surge-andes-el-nio-threatens-broader-region-2026-12-09/
 
-### WHO Warns Fighting in the Congo Could Reverse Progress Against Ebola Outbreak
+### DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos
 Published Dec 9, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://www.democracynow.org/2026/12/9/headlines/who_warns_renewed_fighting_in_the_congo_could_reverse_progress_against_ebola_outbreak
-
-### Ebola vaccine trial bolsters Democratic Republic of the Congo outbreak response - WHO | Regional Office for Africa
-Published Dec 9, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDdDeEZ2dlRIUTNUakQwUHJ5TmU0cnE2RHo0Z0ZfeFpHRDdWSnZnQWF5d0djLVdFUW5sSUZTUDBBMEV3eTE5R0lYemxlVlByV0t4UU45SXNYVU9XSV93NEs4RWJvazhyS3lULVJFNzEtR2pWaEFkYnN4dVlBTkF1RUw2Yl9yR0dfaEJNazRYX1JRWjV5RzJLNVdoUVpXT0Q1dFVnZ1FGTVBSdXNUR015Tk5MSnVWMFdaZUNRRk9SZ2xrYXB4RGlCckN3X0hubzBXcHMtVU96Ti0?oc=5
+https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id\=138719658
 
 ### Australia's Suspected Ebola Case Tests Negative, but Malaria Is Confirmed
 Published Dec 9, 2026 · Retrieved Dec 11, 2026
@@ -84,10 +131,25 @@ Published Dec 9, 2026 · Retrieved Dec 11, 2026
 To date, 181 compounds have been identified, including flavonoids, terpenoids, steroids, phenylpropanoids, phenolic acids and other aromatic compounds, and aliphatic compounds. Related literature was searched across multiple bibliographic databases and publisher platforms using Gleditsiae Spina and its source plant as search terms, with the search conducted through November 2026. However, the available evidence is derived predominantly from in vitro experiments and crude extract studies, while in vivo validation of individual compounds and investigations into structure-activity relationships remain limited.
 https://pubmed.ncbi.nlm.nih.gov/43160453/
 
+### Good Enough Fathering: Fathers' Wartime Experiences and Perceptions of Parenthood.
+Published Dec 9, 2026 · Retrieved Dec 11, 2026
+Data were collected approximately five months after the October 7 attacks and the outbreak of the Israel-Gaza war (2023-2025). Thematic analysis revealed three themes characterizing fathers' parenting experience: (1) The dilemmas of raising children on the border; (2) Fathers' protective role; and (3) Everyday fathering practices under continuous threat. In-depth semi-structured interviews were conducted with 35 fathers of young children residing within 10 km of the Gaza border.
+https://pubmed.ncbi.nlm.nih.gov/43169089/
+
 ### Burial failures in Congo Ebola outbreak deepen community distrust
 Published Dec 8, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://dosyahaber.com/post/burial-failures-in-congo-ebola-outbreak-deepen-community-distrust-17537384600139
+
+### Congo schools conduct Ebola checks and teach awareness to keep children safe during outbreak
+Published Dec 8, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://www.idahostatejournal.com/news/congo-schools-conduct-ebola-checks-and-awareness-programs-to-keep-children-safe-during-outbreak/article_1cac8b42-b145-5fa0-87ad-632058217ebe.html
+
+### Third Ebola vaccine enters trial as DR Congo battles outbreak
+Published Dec 8, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://eastleighvoice.co.ke/democratic-republic-of-congo/432973/third-ebola-vaccine-enters-trial-as-dr-congo-battles-outbreak
 
 ### Surveillance Summaries: Pertussis Surveillance
 Published Dec 8, 2026 · Retrieved Dec 11, 2026
@@ -99,45 +161,30 @@ Published Dec 8, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://www.breakingnews.ie/world/dr-congo-ebola-outbreak-on-track-to-surpass-deadliest-in-history-says-who-1939228.html
 
+### UNICEF seeks Ebola vaccine supplies as outbreak in Congo worsens
+Published Dec 8, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://www.reuters.com/business/healthcare-pharmaceuticals/unicef-seeks-ebola-vaccine-supplies-outbreak-congo-worsens-2026-12-08/
+
 ### A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right
 Published Dec 8, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo
 
-### Nigeria ends Ebola outbreak after stopping further transmission - WHO | Regional Office for Africa
+### Ebola Outbreak Nears 12,700 Cases as DRC Confirmed Deaths Reach 6289
 Published Dec 8, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission
+https://www.contagionlive.com/view/ebola-outbreak-nears-12-700-cases-as-drc-confirmed-deaths-reach-6289
 
 ### Health Systems and Services Cluster: 2025 highlights
 Published Dec 8, 2026 · Retrieved Dec 11, 2026
 Areas covered Maternal, newborn, child, adolescent and healthy ageing Health workforce Governance and strategic planning Health financing Medicines, blood and health products Antimicrobial resistance Data, digital health and information Research and innovation Partnerships HSS 2025 KEY HIGHLIGHTS.pdf (19.1 MB) Related Health Topics Universal Health Coverage Results delivered with governments, donors, UN agencies, civil society, academia and media. Focus on equity, quality, financial protection and resilience.
 https://www.afro.who.int/publications/health-systems-and-services-cluster-2025-highlights
 
-### Congo schools conduct Ebola checks and awareness programs to keep children safe during outbreak
-Published Dec 8, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://kdhnews.com/news/world/congo-schools-conduct-ebola-checks-and-awareness-programs-to-keep-children-safe-during-outbreak/article_d3d5a62c-68b9-5a35-ac9b-ebe799b21ce9.html
-
-### Nigeria Declared Ebola-Free After No New Cases Since October
-Published Dec 8, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://allafrica.com/stories/202612080005.html
-
-### DRC Ebola outbreak at risk of becoming 'nearly impossible' to contain, WHO chief warns - ABC News - Breaking News, Latest News and Videos
+### Ebola's deadly journey: From 1976 outbreaks to Kenya's first case
 Published Dec 7, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://abcnews.com/Health/drc-ebola-outbreak-risk-becoming-impossible-chief-warns/story?id\=138719658
-
-### Ebola deaths hit highest weekly toll in months
-Published Dec 7, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://www.cidrap.umn.edu/ebola/ebola-deaths-hit-highest-weekly-toll-months
-
-### South Sudan urges vigilance after Ebola outbreaks in DRC, Uganda
-Published Dec 7, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://eyeradio.org/south-sudan-urges-vigilance-after-ebola-outbreaks-in-drc-uganda/
+https://www.standardmedia.co.ke/health/health-science/article/2001559937/ebolas-deadly-journey-from-1976-outbreaks-to-kenyas-first-ca
 
 ### Nigeria officially Ebola-free after 42 days with no new cases
 Published Dec 7, 2026 · Retrieved Dec 11, 2026
@@ -154,20 +201,20 @@ Published Dec 7, 2026 · Retrieved Dec 11, 2026
 Limited usable detail remained after boilerplate cleanup.
 https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/
 
+### Nigeria declared Ebola-free, with no new cases since October
+Published Dec 7, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://www.rfi.fr/en/africa/20261207-nigeria-declared-ebola-free-after-no-new-cases-since-october
+
 ### Health minister declares Nigeria Ebola-free after 42 days with no new case - Africa - World
 Published Dec 7, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://english.ahram.org.eg/NewsContentP/2/585294/World/Health-minister-declares-Nigeria-Ebolafree-after--.aspx
 
-### Measles genomes recovered from sewage: what whole-genome wastewater sequencing adds to outbreak tracking
+### What we know about NSW's possible Ebola case and what happens if it's confirmed
 Published Dec 7, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://www.envirotech-online.com/news/wastewater-analysis/155/international-environmental-technology/measles-sewage-whole-genome-wastewater-sequencing-outbreak-tracking-epidemiology/68864
-
-### Pakistan’s Final 2026 Polio Campaign to Reach More Than 45 Million Children
-Published Dec 7, 2026 · Retrieved Dec 11, 2026
-More Auto Health Education Kashmir Weather Agriculture News Feature Infotainment Blog Viral Science Lifestyle Pakistan Today Scholarships Sponsored Content History Everyday Awareness UrduPoint.com Home 52 min ago Aurat Foundation calls for action on women’s rights and equality 1 hour ago Pakistan warns of response to attacks by terrorists based in Afghanistan 6 hours ago UN warns of worsening humanitarian crisis in Afghanistan 7 hours ago Pakistan envoy warns UNSC of consequences over attacks from Afghan soil 9 hours ago UK Suspends Visit Visas for Eritrean Nationals Limited detail was available from feed metadata alone.
-https://www.urdupoint.com/en/health/nationwide-polio-campaign-to-target-over-45-m-2305906.html
+https://www.sbs.com.au/news/article/suspected-ebola-case-nsw-what-we-know/cjldzqmlb
 
 ### [Tuberculosis treatment efficacy: an epistemological examination of its definition, evolution, and evidence base].
 Published Dec 7, 2026 · Retrieved Dec 11, 2026
@@ -192,72 +239,57 @@ https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026
 ### Uganda confirms Ebola outbreak after Congolese man dies in Kampala
 Published Dec 4, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://eyeradio.org/uganda-confirms-ebola-outbreak-after-congolese-man-dies-in-kampala/
+https://news.google.com/rss/articles/CBMikgFBVV95cUxQUEtnRDFTLWFaQ2VUcDIyVktaYS1pNXlVam9jWWxTNjVTdUE5V1RRNG1jQVBpZjJjM1llYmNvUTFhZ2VKTVoxb241WUpFUnY5aW1INDJ1OUc0UXRXRUN5ODU1UjNHdUFpcHJMeF9TaVpEMlRWMkRGX3BVWURsd2JTZHAzdzMyYmhBUFJXal9yLTcxUdIBlwFBVV95cUxQbzVqMl95SzE2djBpbzE0TnZtdXktbnZ1amladkEzaWJvcDVLR0YwWDVvTThXTkJWRTlwX3NIQzFETURHLVJ4NTVrSTJkdU0zbWFVWmE1NWZ1blpkSTBTOE9zaktuQ2tiaDdrTzRTZkVZejZVSXI0d1pUWmZOanUtd2dRX3UxNVpVd0FfTDFqelFNWU8wWFQ4?oc=5
+
+### Pakistan Reviews Proposed National Measles-Rubella Campaign Plan
+Published Dec 4, 2026 · Retrieved Dec 11, 2026
+Asma Shirazi 5 min ago PMML urges government to expand affordable healthcare access 5 min ago Multan Police Arrest Man, Recover 2kg Hashish 5 min ago Qasim Noon urges young researchers to promote Kashmir cause through research and digital diplomacy 5 min ago Punjab cardiac hospitals treated more than 17,000 patients in three months, minister says Limited detail was available from feed metadata alone.
+https://www.urdupoint.com/en/health/fdi-reviews-plan-for-national-measles-rubella-2304345.html
 
 ### Kuwait restricts entry for travellers from three African nations over Ebola concerns
 Published Dec 4, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone. × മലയാളത്തിൽ ടൈപ്പ് ചെയ്യാൻ Trending Keywords Kerala India World SIGN IN MY ACCOUNT SIGNED IN AS Change Password History Saved Items Log Out KERALA NEWS KERALA NEWS THIRUVANANTHAPURAM KOLLAM PATHANAMTHITTA ALAPPUZHA KOTTAYAM IDUKKI ERNAKULAM THRISSUR PALAKKAD MALAPPURAM KOZHIKODE WAYANAD KANNUR KASARAGOD ENTERTAINMENT ENTERTAINMENT ENTERTAINMENT NEWS MOVIE REVIEW INTERVIEWS MUSIC ART AND CULTURE GOSSIP SPORTS SPORTS CRICKET FOOTBALL TENNIS OTHER SPORTS VANTAGE POINT COLUMNS COLUMNS ALIEN ON A SHOESTRING Nomadic Insights KERALASPORA VANTAGE POINT Tilt Shift Economix Global Indian
 https://www.onmanorama.com/travel/travel-news/2026/12/04/kuwait-entry-restrictions-travelers-drc-south-sudan-uganda-ebola.html
 
-### Osseous Hydatid Cyst of the Proximal Tibia Mimicking a Bone Tumor: A Case Report.
-Published Dec 4, 2026 · Retrieved Dec 11, 2026
-Following surgery, albendazole 400 mg twice daily (800 mg/day) was prescribed with meals for a planned six months, alongside periodic liver function tests and complete blood counts. Every effort was made to protect the patient's identity and confidentiality.clusion:Careful surgical management, appropriate antihelminthic therapy, and prolonged clinical and radiological follow-up are essential because osseous echinococcosis is infiltrative and carries a substantial risk of local recurrence. A 47-year-old woman presented with activity-related pain and mild swelling of the proximal left leg, without trauma, fever, or constitutional symptoms.
-https://pubmed.ncbi.nlm.nih.gov/43157489/
-
 ### Symptomatic dengue cases have risen nearly 13-fold worldwide since 1990, study finds
 Published Dec 3, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://www.cidrap.umn.edu/dengue/symptomatic-dengue-cases-have-risen-nearly-13-fold-worldwide-1990-study-finds
+https://news.google.com/rss/articles/CBMisAFBVV95cUxPdVlDbV84R1h6b2FZY0N2OWJhZ1p3WHJfcUlHQWhrNmlFS3o3cjc2Q2liaHA3bkZDZi13TnJKalg1eElJMFFkbEQ3TFF2YmROU3FhUzFsSEt0QU1MV2F0SGRMdi1fQ0hvNnVtdHBweWo0UVp2U3FZanRyY2xxOVd1MG8xNEdRLUU0NXl0WGhkLVluLW1TekFlbTVsM1NqMHdYeUJZdnQ1NHVMdmNUSUtrVA?oc=5
 
 ### Oxfam report shows neglect and missing aid gave Ebola outbreak a head start
 Published Dec 2, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://www.cidrap.umn.edu/ebola/oxfam-report-shows-neglect-and-missing-aid-gave-ebola-outbreak-head-start
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZWRodnFBOXVmOVM0MnR2dTlJQWpsU1RTdVNsUTNQS0xlQ0tXWDBQbWNYVVpXbWF3dTRZU2s2cTh2UklRLXlWVWdlZWZsT2d3TjNKRnZHdVJCX1RpWTVYUTlSVGt0ajZpdTBEUWdLMVJOQWZkMTMxOWIyRVdCRzVrWXdRbEp6eV90aDczME9feXM5MVIzMmw5SHJSMDdDN01xQlE4R0o3WDZ6dw?oc=5
 
 ### Aid cuts, neglected infrastructure worsened Congo Ebola outbreak, Oxfam says
 Published Dec 2, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSzh1ejdrX1FsdG1xaEFYRjgzaC1kN2RsMS1DV0lsRXA4bC1DSmxNUUlVZVJjc0pkc0hIZW9hMy1DQ2pmMV9oTlBHZjY1bk95Q3hWcUlXSWticWFWM2pQNkM2M3ZjTEExaC1WNHAwT1RPZ0NKbkdONC1aRmZoa0VzWWt1cE05NHdNWVhySGl6Y2hhMUc4QmdibFZRV2M3Nkh5QklzQ0kzcTRJUXMtTXpuQzNpR1VKZ1k0TlBVT3Q2Vy1wbW15U0pYLUZaOVJIbGFFZmEzQURuTW8xbmpBSTF3?oc=5
 
-### Ebola death toll in Congo exceeds 6,000 as health workers endure attacks
-Published Nov 30, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXFkWjdUY1ZzTW1kcWh6MFFndTBiR0w5WWFWbm9IVFctcVFXQnVJQVB2Tmxaa0RxWjdFVXllMW1HLS1iVG1KbnNmWXBEcm1yeVhYX01zemJIa2xhWGhoN3laQjAxcmxIM1hMUGFoRG1VZ0hVYlVOenM2TmY4dkN4TzZMUUR3RGdSa3FvbzA5REZONnNqYjdtbXRheDRNdV84VlNmYkFkd1ozWjg?oc=5
-
 ### Women are on the front lines of the Ebola outbreak in the Democratic Republic of the Congo
 Published Nov 30, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeFZLa3RtZWs3QmY1RzZ3dGpObTNsUHQ4cS1nV2hMc3Y2NHJudGR3LUNKRy1JLWVWYWxISlBBWmdLeFJYNWtVN1k2bU1KN3owc2VCckVSNWNrYVkzSlR1WldkMUc0WlBLblZKTG85VnRmeXdwa2xYbnFXMnNNdDIzNncxbWYzSVlyclN1cTdYQjdZRUFoZlpMcDQ1SVpEU0NmTmdJM3Fyb3RhN1ZmYmNQaXlyMndDSjgwUy1UWE5lc2Q3WGF1V2w3Z2RzeGpaLUVuRXVXRTRJNzljTW9tMEtmNnNCVHNkV2M?oc=5
-
-### Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record
-Published Nov 30, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2ZyMVR4RmNwaFBoaDFUSmdvaFNFTUdmMFFQWGpDcVR6bTd2RTdXNnJwNHF1RWdQcnRjdzUycGQ5MERmTjBKUlNickdwUTdjSHFiLUdnajNlaWx5Z25TMnJRdExwWGcwRkFJM292UUZmbUViS2NVMEFGSl9zYVdtRm1VU29NVWdkX2JYaUx0RDU0N25zZUdFSWNxVQ?oc=5
 
 ### Multi-Country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 28 (16 - 22 November 2026)
 Published Nov 30, 2026 · Retrieved Dec 11, 2026
 28 (16 - 22 November 2026) ReliefWeb
 https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVEdLNURLRXR6N3Vjc3RZNDFSdDFWcV9adW5FVmMwbTUtR084dTNqNk5QTHNEUVNyWFNzeGY0bXM5cDh0NnpaNUlnMUVJTmRkOWZPLXZaTVJ6aFpOTFVGMnZGZExPZjNLUnliQi1hZjJYeHZNV2hGemNBbjBiM21PMW9abHJ2SENsZWxkS3FFcEFBYmZ6ekRST2FXX1I2eGItOExlV25wSkpkV0tNSVBEajIybmdYQ0taRkZIZEN6Tk9CblZjRUhfUzA1ZnNpNExHbjROLUc3YXptZks2b3EtWVJpdmFvdw?oc=5
 
-### Ebola deaths in DR Congo top 6,000: health authorities | World News
+### Congo Ebola deaths pass 6,000, attacks on health workers disrupt response
 Published Nov 30, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUERFc1d3Tnl0c1ZINDVwRXRMd2JfODhnUnJsLVRvQUpjcGVTTEJWMTYyNkZ0TW11cjRSa211bG1rdTRfWDFSU2dJUkRiOUoxWGhpZU1kZDM5S0hoR1VLam54M0FIUldrTGpCNzFPSG5pcnpzYzJxVlZiTFpxYVdlSlA4RWI0QjRual9GZUI0ZFhmX1M1TWxiQnBTSDdkQXZfWUFMRVVaZnVrc0lscThCdm5nUEU5el9EdW1kVHR1V3BKZEdiakVsM3pyRGNzNUt3NVRWOG16QTEydw?oc=5
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGdiMktNbXhIUWZlZTlTQUNTSlhzdU1vS2hWSV9xd3lFRGtGclB1VVBpekpPaG1EYkpZc1lxRXl5aXZkZmh2ZVotVTh1S2ZvTmVyOFpUS3NSVHFfdWZDbkVoUTV1Tkp2RnlGOHA5MG1NOWliRWhtWXZuTVJQZHdwMV9VRXBDdlhZajRJT29vaWg1ejZWY2FXa0o3dVVwbVBkYU5sTXhQSHZTVE1vTDRwaWlNNHUzOTlEeHY0Zno4RVJxdzM2ZmgwdNIByAFBVV95cUxNTVRVYlB5SGpoRjVUUXludWZrbWhpM3JvZXF5blNjMzVUZFFXWUwzN3ZuN0EwUkp1alc4bnZZUDc2SjAyNWRwODRBTVNSY3pzYlFjM1NPb0YzZjhzUndJQUVBYlNTb3BSMkZOVlRSRmpyOVpTbWU2ZGNyeUQ5VnV6M3J2TWtPZ1kzYl9raThsT3A1c3RQODJUNEpsT2Fnemd0UTRpLW9uY3U4TU45WlROWkV4bkRoZmg1UjFyX1R4Vm83TnFETUJtdA?oc=5
 
-### Ebola deaths in DR Congo top 6,000, say health authorities
+### Ebola deaths in Congo exceed 6,000, government data show
 Published Nov 30, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3loTWVkU2Q1UnNLOG5pUGMzdjVya2dpLWlfdFdzRU1nLUs2MzBRNEtENXRqTGhNZnFzaklKVTFMcHlmQ01BWTNVU2VkWC1IbWJFRHNzT2FiN2hOb0EwNUZ2MktCWGlWUW96elBSZzlBR0gtX29aUVNyZDJpanA3WEdweEFyanZNLV96Wnl6OA?oc=5
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbFlzdzRKUVN3NE0zYlJSbVNBc19aWE5ZbUt4QXp0OUQyYktTeHdWbnZDampXT2ZHT003RVlaRW1OYVFsNU9JVU9jTUxrNFVOdnZoRVlpUk5DcVlmcXo2bGtMbDR4ek9xd3J3Vk5qUjA3TERnMmtLbWxGd3dLN0JBaWI1djdnSHZpblIyUm1IcXoxT05WTThyd0M2bmxseFZKa0J2VVRzVDZnUQ?oc=5
 
 ### Ebola deaths in DRC exceed 6 000
 Published Nov 29, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMijAFBVV95cUxQNkJYQ2drbzF1M1E2aWkxNFctYWotYS1UUTJGUHRNcEprdGNTZkpaV2U4Y2Eta2NvbzJmT1oyb01YSVNnLVQwdmxWNkp3QmxCOEZtR1VpUEdfMXRLbzJPWHNqZm0xWWgtS1FUSF9vaHdrTng2N1l3TmszajZwbnhDbTBTdnVOU3p1aDhkYQ?oc=5
-
-### The Stop Transmission of Polio (STOP) program contributes to sustain Polio eradication in South Sudan - WHO | Regional Office for Africa
-Published Nov 29, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtS2tiZGFKWkNpaVg2d29Ca0dINEhuajFKdlh2TklYaGtMbGlrRlRVUUpaOE9XYzVXRzQ3Y2dJcjdvVTdEWVZjdHdrZHJtWDJHU092eThCUW5paTNvWllBdHpRSGk?oc=5
 
 ### Ebola deaths surpass 6,000 in DR Congo’s worst outbreak
 Published Nov 29, 2026 · Retrieved Dec 11, 2026
@@ -269,15 +301,20 @@ Published Nov 29, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcXY1N21XYmZxQ3pSQVZYNHd1cEo1dXY4WS1oMXduSF83TWZsQUg2WVE4UFN0WjlqcWZCeGVINmx0aU42d3JzMXA1dnBWTmJJQWhPa0xMLU1VTGJfYUtPM3ZZTFpsVy1Ub213ME9Xa0ZDUXZmWkVwajVzZmpCNjRMSW9obFZMMGlWWmtWSXo5TXhNa3ZJbjdvSTFxX0tDempFaUUzWjl4a1JyeDJSMk9YSC1mS3I1UkRK0gG3AUFVX3lxTFAya1RyV2Z6bkFNYVc3REtpRHpkZjlwTHBsaXprZktPbjhFUWlidzV4SThzSHRLcjhaZm1GTi1HNWVKb3BlbFRBU3dJT1I3Z3lqYm5jbTJUZjl6eW1Ndml4NkN2ZHItSVFhMFVHZ2RDOWt5bTMwM05Sd2lkWUVEbWpUZG94STZVRlRPV29INzd1U3pvOGZFcUxzQWJjRTVtZFZtNlpHdE5SbXNwYVZ3bWFLRnQ2N1ctSQ?oc=5
 
-### Ebola deaths in Congo exceed 6,000, govt data show
+### Ebola deaths in DRC exceed 6,000: government data
 Published Nov 29, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjdxY0FfdGt4SW5rdS0tTlZHcWNhMXZfUEh4dWlXNWR1R0ZKQzVHTVlSbkdoWXhCMndvbjJWalUxVXhQVm5RVWZuRmtMclVwN1VhS3NNSUhMdEowd3RBeFZDa1YwN2hsYkhGejUyNjJsM1drX09NdHlsZnVtQlROb3lhXzFjTDF0MXlHazV0X1VqSmRMQ1ZkU1E2OUJrbDNFUXNFZm9mRUVDLUhOTFRoX0FPYnlZQQ?oc=5
+https://news.google.com/rss/articles/CBMipAFBVV95cUxPZDVHNHhTN1M5REVvYmhnTzR3QWRTcHdRUXZXZS1iMjdtdUxMQW9kOW1rdXdBTm1PMVBpem1VYTRQeGRrVXJIYnd2RHhzNFYyTE53TllveUEyMGktbEpfSENscjBaeXRHcHd3MVAxVUxwNThRV1RJN2s4S0c1YTNjamRtUlp0V0Vjd0lONXN2ajdyNkgxSTMzanlfc0ZxeGt5bHJ6ZQ?oc=5
 
 ### Congo's Ebola deaths pass 6,000 as confirmed cases top 12,000
 Published Nov 29, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkRoaEQ2aVdDSHJwNF8yM3kzeVlOZUQ2R1Z0eE9zMnBXU2NUckw3R3JSNWUzN0pZaVYwYnFBcXBUTkN5cUthR2lIcGNKNHc3OFExd2dEZ010dFhJQ3NMQmNJRGxhN0JUbHZ3NXZpYW5rWG1rXzNfc1ZwMURpZWJuODhVT2dpeWVSSWM3SVhPajQ?oc=5
+
+### Ebola deaths in DR Congo top 6,000, say health authorities
+Published Nov 29, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3loTWVkU2Q1UnNLOG5pUGMzdjVya2dpLWlfdFdzRU1nLUs2MzBRNEtENXRqTGhNZnFzaklKVTFMcHlmQ01BWTNVU2VkWC1IbWJFRHNzT2FiN2hOb0EwNUZ2MktCWGlWUW96elBSZzlBR0gtX29aUVNyZDJpanA3WEdweEFyanZNLV96Wnl6OA?oc=5
 
 ### The perfect storm behind Congo’s deadliest Ebola outbreak
 Published Nov 28, 2026 · Retrieved Dec 11, 2026
@@ -289,80 +326,25 @@ Published Nov 28, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS25PYkNaTVJtek02V29jSmxIZWVjX0NXM2pWazg1dmhrTHlxMG1sVTdhS1FlWHdNNFdSWXdJQ0lpMU9vSFB1N3FhTVlkTWFHckFSUm9WdWpKVzRkMnpGRTVOdzhENm9OUzBUU1gwNDE1M1R3OXpzcDY4WUt6YTR4OGdwUXNaUHFZ?oc=5
 
-### Congo's Ebola Outbreak Surpasses 12,000 Cases — 49% Fatality Rate Makes It the Second Deadliest Ever
-Published Nov 27, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGFOMEhMeWFRektZU1V6UUN0V052VVJIdXpGTGdTVUpNVE1nVm1qNVNhSXZreFpYeDBPTGs1S2haNXNkRWdBOV9kYnBvekREU2tHMFVTT0UwTmFacUZta2VwekFPRXBNQkpzSU9BWjg5NVdxQlMzRUphYzJSNy1HY0NBbzNOdHF0?oc=5
-
-### WHO AFRO Polio Eradication Programme Bulletin (Q2, 2026)
-Published Nov 27, 2026 · Retrieved Dec 11, 2026
-Download the bulletin to explore the work happening across the Region, the role of partnerships and country leadership, and how continued investments are helping reach more children, close immunity gaps and strengthen health systems.
-https://www.afro.who.int/publications/who-afro-polio-eradication-programme-bulletin-q2-2026
-
-### Canada extends Ebola travel rules for 90 days as outbreak rages on
-Published Nov 27, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaDMtaWdpYm9LTlB0RnEwNkF6QzVMcFQ1Sl9VMEZKY3RpY0xrdkZySEFpRmdJZ0Y4SjBUN1lpckJFZWV6WWpWcFBHeGlCQkpJOXBJNEQwMl9aaVM1ZWV1Mk9HLUM5cUtOUGlOdHNHUUt3NEVkZnZQSElRdDdkZFFhOXZBMFhDVU9LVTh4amZibmxhWVJHVzc2RFMyVDg3NzljV2xTT0cydXNzQQ?oc=5
-
-### South Korea Raises Ebola Alert and Tightens Quarantine as DR Congo and Uganda Outbreaks Spread
-Published Nov 27, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HUGFHNHJPRFBvNGRiLU1kd2hjNEQ1VlBST1NCYzBLcmJ0VVBXaENxSzVoemlfQUgxbTh6c1FuejJrSzNKU1U1NW1oSGpwZXBCSFBHX1lB?oc=5
-
-### Canada Extends Immigration Restrictions On Three African Countries Over Ebola Outbreak
-Published Nov 27, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMivwFBVV95cUxPcm9PUnpmSENyaXZhRjZValdTR21naDRtdXdwZnVfZnUyaGYzYkdPSjRIcEc4eURLM2lveHRpOGlEUlo5Q3BnQUpnaUljclU3UjM4WkJPd29PN3NybWRSS2N0SXVfUjhBNjJhYmh2R2VGN091M3Ewenh3Z0hJSmpwaEJJbWRaTjVfbnNmcm9XNXRsQjlLQ2sxb0NjbHI2ODhSeWctaHRXa2doQUhOZS1jYi1uYW5IVVB4U090VmN5cw?oc=5
-
-### Canada Extends Visa Curbs Despite End of Uganda’s Ebola Outbreak
-Published Nov 27, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMikwFBVV95cUxOTXZGZkluVWpIODZzYjF1Q1JjczdKbFJLOWp4WjZic2xaR1VJRkxFZzBkMzBScFZ1VGJyYjdHeVJrWUhUVDA3N3FwX3Q1a2hLMm1peWR6VkJISUJlWDFlbjIwcnU2MVB2WnBXVUFWek5GanBFUzdDZWxTZWI1MlBVMmdITTBXMVBGOENTdEE0YXlKUkU?oc=5
-
-### Ebola outbreak fuels violence against women, girls in Congo
-Published Nov 27, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFJLRWEzVlNBb2thYkJnbHMyNzBkLXNOcmFIeTV5TDhBanlmQnR4UjNDT3A1bkdYTkFTTUl4NlJQdE9pcnJBbUV0VWI4NmNyaDBoM0s2UU9xUzBQV1RGUTM5bEhsdXBrb3RuU1NKM0ZOOHY0THEwcERQMHo3aXlKcExCYzZwOFcwY3dNN3psUG1id25ncmYyTjg2ZnI4UjRuQmFMNTNBRzZOcmRnMW9iaklCTjY2cTVxVS04?oc=5
-
-### Nahid Rana tests positive for dengue, South Africa T20Is in doubt
-Published Nov 27, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMikAFBVV95cUxONEozVVFQd295bmdabllxQm1hS3cyUUsxdkQtRjQ5bHF2Z2NOcVJvdFlzYmRaT0NRckhiVmNGSng5N2ZfV01CQkpmOUd4WVdOQTVwMFlTcUFxMF9DaFM4bURyZGNYWDlvNUxrdnAyWG83SHpOckJjY1plREp1cjJkeDE2WU1jbnp1OXRfSmRBUVk?oc=5
-
-### After months of opposition and deadly protests, East African nation ordered to halt Trump's 50-bed Ebola quarantine project for Americans
-Published Nov 27, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdFVHaklYUVNibnp0R2Y5Ul9mNTdvVm9sLTNLcTM3cTdKck10cER3RjhkMlZuVTRkRXMwLW5Rd0R2a2wydEQyd2stbmdUaU9FYWx5ZjN6TTQxWjFIalNKckd4VW53alNlM1RmUWFFQzg1Tnc1bHJxRGpYSDBnQjhIejNYaUlQZDFaNk9jZ040VGFpMEw0dG5XeXMxNlZzN0pubDZmLW9zRUxzNWJSWXRKZTJ6QktOV2k0eF8xNXVnbWQya2FhNThwUjYzWk92UUZU?oc=5
-
 ### Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend
 Published Sep 4, 2026 · Retrieved Dec 11, 2026
 To date, 59 locally acquired dengue infections have been reported to the Florida Department of Health in Hillsborough County . Ladapo joined local officials in Hillsborough County to urge Floridians to take precautions against mosquito-borne illnesses as families prepare to spend more time outdoors over Labor Day weekend. Hillsborough County is currently experiencing an unusual increase in locally acquired dengue infections .
 https://www.floridahealth.gov/2026/09/04/florida-surgeon-general-reminds-floridians-to-take-precautions-against-dengue-ahead-of-labor-day-weekend/
 
-### Is Florida's dengue outbreak over? Case rise slower after records set
+### Pinellas County confirms locally acquired West Nile virus case amid dengue outbreak
 Published Dec 10, 2026 · Retrieved Dec 11, 2026
-Case rise slower after records set Sarasota Herald-Tribune
-https://www.heraldtribune.com/story/news/2026/12/10/florida-dengue-cases-reach-record-new-infections-slow/93179484007/
+Limited detail was available from feed metadata alone.
+https://www.tampabay28.com/news/region-pinellas/pinellas-county-confirms-locally-acquired-west-nile-virus-case-amid-dengue-outbreak
 
 ### Kogi trains Rapid Response Team on safe burial of Ebola, VHF victims
 Published Dec 9, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://kogistate.gov.ng/kogi-trains-rapid-response-team-on-safe-burial-of-ebola-vhf-victims/
 
-### Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns
+### Ebola deaths top 6,000 in DRC as millions struggle against acute hunger
 Published Dec 8, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns
-
-### UNICEF issues emergency tender to secure Bundibugyo virus vaccines amid deadly Ebola outbreak
-Published Dec 8, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://www.unicef.org/press-releases/unicef-issues-emergency-tender-secure-bundibugyo-virus-vaccines-amid-deadly-ebola
-
-### Ebola Outbreak Nears 12,700 Cases as DRC Confirmed Deaths Reach 6289
-Published Dec 8, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://www.contagionlive.com/view/ebola-outbreak-nears-12-700-cases-as-drc-confirmed-deaths-reach-6289
+https://www.care.org/news-and-stories/ebola-deaths-top-6000-in-drc-hunger/
 
 ### Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus
 Published Dec 8, 2026 · Retrieved Dec 11, 2026
@@ -377,82 +359,57 @@ https://disasterphilanthropy.org/blog/new-cdp-grant-strengthens-community-led-eb
 ### How to avoid dengue as Florida outbreak rises to 693 cases
 Published Dec 4, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://www.heraldtribune.com/story/news/2026/12/04/florida-dengue-cases-reach-693-as-outbreak-slows-in-2026/93069636007/
+https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUpxWHZpNnZpUW5nZXhGMUdfbjlOaFUwc1p5Q1N5NUh3cldfMV9IaURmczZfN0lUVmZsX1hUNVFGb0lZMjUycFJjYzFQOHBBd0ZobWoxSENGclRMWk1tZXpRb1lSMUx1d1I4dGtlSEFNRkdZX0djbkt6SmxNdnJrQUtzSXN0MWZkRy1zZlVKNm9lVmlxYzc5bC1QTXBoY0dMblNUNTFxQXhvWjAwdjl4UmN3cndNd1BCVW0tZlV3?oc=5
 
-### New funding for response to Bundibugyo Ebola outbreak
-Published Dec 3, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://sciencebusiness.net/news/new-funding-response-bundibugyo-ebola-outbreak
+### Ethiopian Ministry of Health Responded Successfully to Meningitis-type C Outbreak in Gambella Refugee Camp - WHO | Regional Office for Africa
+Published Nov 29, 2026 · Retrieved Dec 11, 2026
+02 Dez 2026 | Comunicado de imprensa Colocar os direitos humanos no centro para acabar com a SIDA em Angola 02 Dez 2026 | Comunicado de imprensa Moçambique lança Estratégia Nacional de Prevenção e Controlo de Infecções para reforçar a segurança dos pacientes e a resiliência do sistema de saúde 02 Dez 2026 | Notícias dos departamentos Destaque Eswatini Essuatíni atinge marco importante no caminho para eliminar a transmissão vertical do VIH 01 Dez 2026 | Comunicado de imprensa Centro Media Media Centre Feature Stories News Releases Programmes and Clusters News Photo Stories Statements and commentaries Audio Photo galleries Manchetes Missão conjunta da OMS e do Ministério da Saúde ao Príncipe termina com a definição de prioridades estratégicas para o sistema de saúde da Região Autónoma do Príncipe em 2027 11 Dez 2026 | Comunicado de imprensa Construir confiança antes da próxima emergência: lições de Angola 11 Dez 2026 | Reportagem OMS e Ministério da Saúde promovem diálogo multissetorial para fortalecer a cadeia de abastecimento de medicamentos e produtos de saúde em São Tomé e Príncipe 07 Dez 2026 | Comunicado de imprensa Moçambique lança Estratégia Nacional de Prevenção e Controlo de Infecções para reforçar a segurança dos pacientes e a resiliência do sistema de saúde 02 Dez 2026 | Notícias dos departamentos Essuatíni atinge marco importante no caminho para eliminar a transmissão vertical do VIH 01 Dez 2026 | Comunicado de imprensa OMS em África About WHO in the African region » About Us Contact us Governance Leadership Organizational structure Programmes and clusters Regional Director for Africa Accountability » Financial reports General Programme of Work Construir uma África mais saudável, juntos: Um Manifesto para a Transformação Ethiopia successfully responded to the Meningitis C outbreak in Gambella, one of the nine national regional states of Ethiopia located in the western part of the country. During the mass campaign, from the total estimated target group of 109,866 people that composed of refugees from Tierkidi Camp (39,522); Kule Camp (35,102); Akula Settlement (1,260) and a host community of Itang Woreda (33,982); a total of 89,038 (81% of the target population) people were vaccinated. The outbreak has begun in October 2015 and it has come to an end after 6 - 7 weeks (October 18-Dec, 2015).
+https://www.afro.who.int/pt/node/1056?form\=FUNKUKTZPCK
 
 ### Dengue outbreak strains hospitals in Bangladesh amid unusual weather | #AJ shorts
 Published Dec 9, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://www.modernghana.com/videonews/0/1/768567/
+https://www.modernghana.com/videonews/aljazeera/7/768567
 
-### Prevalence and clinical impact of hypocalcemia in pediatric COVID-19 patients: A cross-sectional study in Iran.
-Published Dec 7, 2026 · Retrieved Dec 11, 2026
-This cross-sectional study analyzed medical records of 1,259 pediatric patients hospitalized with COVID-19 at Children's Medical Center Hospital in Tehran, from March 2020 to March 2021. Patients with hypocalcemia experienced longer hospital stays ( p < 0.001) and higher requirements for oxygen therapy ( p < 0.001) compared to normocalcemic patients. Hypocalcemia was observed in 190 patients (15.1%), with no significant differences in incidence based on sex or age.
-https://pubmed.ncbi.nlm.nih.gov/43156876/
-
-### 1,200 Dengue Cases Recorded During Historic FL Outbreak: Health Officials
-Published Dec 10, 2026 · Retrieved Dec 11, 2026
+### Ebola vaccine trial bolsters Democratic Republic of the Congo outbreak response - WHO | Regional Office for Africa
+Published Dec 9, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://patch.com/florida/southtampa/1-200-dengue-cases-recorded-during-historic-fl-outbreak-health-officials
+https://www.afro.who.int/countries/democratic-republic-of-congo/news/ebola-vaccine-trial-bolsters-democratic-republic-congo-outbreak-response
 
-### Nigeria declares Bundibugyo Ebola outbreak over after 42 days without a new case
+### Nigeria ends Ebola outbreak after stopping further transmission - WHO | Regional Office for Africa
 Published Dec 8, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
-https://casrai.org/news/nigeria-declares-bundibugyo-ebola-outbreak-over-42-days-2026
+https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission
 
 ### Bangladesh dengue outbreak update, Dengue Shock Syndrome emerges as major threat
 Published Nov 28, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://news.google.com/rss/articles/CBMif0FVX3lxTE9wWXU2X3NZRjF2SkJKV1l6VDZuVEI2bDFFbDdKVkYtMkl1WUdPZ3d0MUNrMnMwZW9fTFVLS0RmYTljVVBsVjJuTEtBblp1eEhMTWJhNXBuODJWXzlfNHY2MnRPcGx3cFdEUDJwZGhjSzBjc25MVmlhN3ljWFA1LUE?oc=5
 
+### Florida's dengue outbreak is waning, but experts worry the disease could be taking root
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://www.bozemandailychronicle.com/wire/news/floridas-dengue-outbreak-is-waning-but-experts-worry-the-disease-could-be-taking-root/article_b4473e02-6ce0-5e83-85f5-ff6e2996e5f7.html
+
+### Dengue Outbreak
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://www.guardonline.com/news/world/dengue-outbreak/image_a6b0b804-b020-5dab-8781-569951b56184.html
+
+### MisOr steps up dengue surveillance
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://tribune.net.ph/2026/12/11/misor-steps-up-dengue-surveillance
+
+### Florida’s record dengue outbreak is easing, but the threat remains
+Published Dec 11, 2026 · Retrieved Dec 11, 2026
+Limited detail was available from feed metadata alone.
+https://suncoastsearchlight.org/florida-dengue-outbreak-cases-decline/
+
 ### Dengue cases top 700 in Florida
 Published Dec 10, 2026 · Retrieved Dec 11, 2026
 Limited detail was available from feed metadata alone.
 https://outbreaknewstoday.substack.com/p/dengue-cases-top-700-in-florida
-
-### Hillsborough County scales back mosquito spraying strategy as dengue cases slow
-Published Dec 10, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://www.wtsp.com/article/news/health/hillsborough-county-mosquito-spraying-strategy-dengue-cases-slow/67-7569e537-e621-495e-b7eb-f53ed04d5358
-
-### Dengue cases surpass 700 in Florida: See latest county-by-county numbers
-Published Dec 10, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://www.wtsp.com/article/news/health/dengue-cases-surpass-700-across-tampa-bay-latest-county-numbers/67-5b6a2f07-b2e0-449a-96b5-1e72e68464b3
-
-### Measles cases have not been found in Eau Claire wastewater samples
-Published Dec 10, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://www.yahoo.com/news/us/articles/measles-cases-not-found-eau-144749747.html
-
-### Dengue Cases Double Every 8 Years
-Published Dec 10, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://www.forbes.com/sites/johndrake/2026/12/10/dengue-cases-double-every-eight-years/
-
-### No measles found in Eau Claire wastewater despite cases within the county
-Published Dec 10, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://www.weau.com/2026/12/10/no-measles-found-eau-claire-wastewater-despite-cases-within-county/
-
-### Cases of dengue increase by 40 percent in Andean countries, including Peru
-Published Dec 10, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru
-
-### Reconstructed 35-year record shows dengue cases grew faster than estimated
-Published Dec 9, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://bioengineer.org/reconstructed-35-year-record-shows-dengue-cases-grew-faster-than-estimated/
-
-### Pinellas County confirms locally acquired West Nile virus case amid dengue outbreak
-Published Dec 9, 2026 · Retrieved Dec 11, 2026
-Limited detail was available from feed metadata alone.
-https://www.tampabay28.com/news/region-pinellas/pinellas-county-confirms-locally-acquired-west-nile-virus-case-amid-dengue-outbreak
 
 ### How El Niño helped fuel the worst US dengue outbreak in decades
 Published Dec 8, 2026 · Retrieved Dec 11, 2026
