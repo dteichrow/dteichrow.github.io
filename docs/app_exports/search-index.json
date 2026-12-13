@@ -702,7 +702,7 @@
     "section": "Newsdesk",
     "summary": "Monitoring: Florida Surgeon General Reminds Floridians to Take Steps Against Dengue Ahead of Labor Day Weekend",
     "url": "/stories/story_ccfeaff28d46baf6-dengue-and-arboviruses.html",
-    "keywords": "new_official_source North America United States"
+    "keywords": "new_official_source severity_or_death North America United States"
   },
   {
     "title": "Occupational and environmental epidemiology",
@@ -712,18 +712,18 @@
     "keywords": "new_official_source severity_or_death new_geography Cross-region / unassigned "
   },
   {
+    "title": "Historical epidemiology and ancient pathogens",
+    "section": "Newsdesk",
+    "summary": "Monitoring: The Historical and Cultural Burden of Vitiligo.",
+    "url": "/stories/story_b461b8ac8c062700-historical-epidemiology-and-ancient-pathogens.html",
+    "keywords": "severity_or_death laboratory_or_genomic North America United States"
+  },
+  {
     "title": "Tuberculosis and antimicrobial resistance",
     "section": "Newsdesk",
     "summary": "Monitoring: Health Systems and Services Cluster: 2025 highlights",
     "url": "/stories/story_8b3f807bbfd61cab-tuberculosis-and-antimicrobial-resistance.html",
     "keywords": "new_official_source Cross-region / unassigned "
-  },
-  {
-    "title": "Historical epidemiology and ancient pathogens",
-    "section": "Newsdesk",
-    "summary": "Monitoring: Ancient evolution of human pathogens.",
-    "url": "/stories/story_b461b8ac8c062700-historical-epidemiology-and-ancient-pathogens.html",
-    "keywords": "laboratory_or_genomic Cross-region / unassigned "
   },
   {
     "title": "Ebola virus disease",
