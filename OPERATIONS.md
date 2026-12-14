@@ -60,7 +60,9 @@ Browser verification covers 390, 768, and 1440 pixel viewports, all six exhibit 
 
 Substack sync downloads eligible public covers for the 12 newest essays, creates
 WebP thumbnails capped at 768 pixels and 80 KiB, and stages them with the essay
-manifest and mirrored bodies. An unchanged body keeps its sync timestamp. A failed or unsupported download leaves an essay card readable
+manifest and mirrored bodies. An unchanged body keeps its sync timestamp. A response that
+falls short of its reported length cannot replace a longer mirrored body or
+turn an unverified fragment into a full-text mirror. A failed or unsupported download leaves an essay card readable
 without an image. The home and archive cards only reference local thumbnails or
 curated art, so a new essay cannot introduce a large external cover into either
 page's critical rendering path. The Pages build uses the staged cache without

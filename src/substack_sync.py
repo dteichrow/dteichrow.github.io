@@ -991,15 +991,15 @@ def sync_post_bodies(
             appears_truncated = expected_wordcount is not None and wordcount < int(
                 expected_wordcount * 0.7
             )
-            if (
-                record.get("body_source_mode") == "local_source_file"
-                and appears_truncated
-                and existing_wordcount > int(wordcount * 1.1)
-            ):
-                kept_local += 1
-                updated_posts.append(record)
-                continue
             body_path = target_body_dir / f"{slug}.html"
+            if appears_truncated:
+                if existing_wordcount > wordcount and body_path.is_file():
+                    kept_local += 1
+                    updated_posts.append(record)
+                    continue
+                raise ValueError(
+                    f"Fetched only {wordcount} words of the expected {expected_wordcount}"
+                )
             previous = record.copy()
             body_changed = (
                 not body_path.is_file() or body_path.read_text() != sanitized_body_html

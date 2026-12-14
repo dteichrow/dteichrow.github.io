@@ -577,6 +577,18 @@ posts:
     assert "<h2>Revised heading</h2>" in body_path.read_text()
     assert "2026-05-12T00:00:00+00:00" in manifest_path.read_text()
 
+    saved_revision = manifest_path.read_text()
+    monkeypatch.setattr(
+        substack_sync,
+        "_extract_post_body_payload_from_page",
+        lambda _: (f"<p>{repeated}</p>", 900),
+    )
+    truncated_sync = substack_sync.sync_post_bodies(manifest_path)
+    assert truncated_sync["synced_records"] == 0
+    assert truncated_sync["kept_local_records"] == 1
+    assert manifest_path.read_text() == saved_revision
+    assert "<h2>Revised heading</h2>" in body_path.read_text()
+
 
 def test_incremental_sync_falls_back_to_sitemap_when_primary_sources_fail(
     tmp_path, monkeypatch
