@@ -154,7 +154,7 @@ select {
 
 .intro {
   position: relative;
-  min-height: calc(100svh - 72px);
+
   display: grid;
   align-items: end;
   overflow: clip;
@@ -210,7 +210,7 @@ select {
   z-index: 2;
   width: min(var(--max), calc(100% - 2rem));
   margin: 0 auto;
-  padding: 9rem 0 4.25rem;
+  padding: 2rem 0;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 320px;
   gap: 2.5rem;
@@ -955,7 +955,6 @@ td {
 
   .intro-copy {
     grid-template-columns: 1fr;
-    padding-top: 7rem;
   }
 
   .hero-collage {
@@ -1178,7 +1177,7 @@ select {
   background: #f6f1e4 !important;
 }
 .intro {
-  padding: 42px 0 !important;
+  padding: clamp(8px, 2vw, 24px) 0;
 }
 @media (max-width: 700px) {
   .controls-inner {

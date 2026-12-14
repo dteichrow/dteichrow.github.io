@@ -119,7 +119,7 @@ The operational runbook is in [OPERATIONS.md](OPERATIONS.md). It defines the sou
 
 ## Notes For Reviewers
 
-The generated `docs/` tree is intentionally committed because GitHub Pages publishes from it. The more useful review targets are usually the registries, source data, build scripts, and tests rather than the generated HTML itself.
+The committed `docs/` snapshot is for repository browsing. GitHub Pages publishes the freshly built and tested workflow artifact. Substack workflows update only publication inputs. The more useful review targets are usually the registries, source data, build scripts, and tests rather than the generated HTML itself.
 
 This project is actively evolving, so some local experiments may be cleaner than others. The core public-facing standard is simple: the live site should help readers understand evidence without pretending uncertainty has disappeared.
 

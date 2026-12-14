@@ -6,7 +6,7 @@ import re
 from typing import Any
 from .common import format_display_date, link_for
 from .essay_cover_cache import cached_cover_tag
-from .site_images import ESSAY_COVERS, ESSAY_ILLUSTRATIONS, essay_cover_tag, render_exhibit_image
+from .site_images import ESSAY_COVERS, essay_cover_tag, render_exhibit_image
 
 from .site_content import (
     canonical_meta,
@@ -95,15 +95,8 @@ def render_post_card(
         preview = summary[:240].rsplit(" ", 1)[0]
         sentence = re.search(r"^(.+[.!?])\s", preview)
         summary = sentence.group(1) if sentence else preview.rstrip(" ,;:") + "…"
-    illustration = ESSAY_ILLUSTRATIONS.get(slug)
     cover = ESSAY_COVERS.get(slug)
-    if illustration:
-        src = html.escape(link_for(base_url, illustration["asset"]))
-        loading = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
-        cover_tag = (
-            f'<img src="{src}" alt="" {loading} decoding="async" width="1632" height="544">'
-        )
-    elif cover:
+    if cover:
         cover_tag = essay_cover_tag(
             cover,
             base_url,
@@ -121,15 +114,17 @@ def render_post_card(
         if cover_tag
         else ""
     )
-    illustration_class = " essay-card-illustrated" if illustration else ""
-    illustration_credit = (
-        f'<a class="essay-art-credit" href="{html.escape(link_for(base_url, "image-credits/#" + slug))}" '
-        f'aria-label="AI illustration credit for {html.escape(post_display_title(post))}">AI illustration</a>'
-        if illustration else ""
-    )
+    if cover:
+        credit_href = html.escape(link_for(base_url, "image-credits/#" + slug))
+        media = (
+            '<figure class="essay-card-figure">'
+            f"{media}<figcaption>{html.escape(cover['caption'])} "
+            f'<a href="{credit_href}" aria-label="Image source: {html.escape(cover["caption"])}">Image source ↗</a>'
+            "</figcaption></figure>"
+        )
     return (
-        f'<article class="site-card essay-card{feature_class}{image_class}{illustration_class}">'
-        f"{media}{illustration_credit}"
+        f'<article class="site-card essay-card{feature_class}{image_class}">'
+        f"{media}"
         '<div class="essay-card-copy">'
         '<div class="card-utility-row">'
         f'<span class="card-utility-label">{html.escape(date_text)}</span>'

@@ -117,7 +117,7 @@ def cache_cover(source: str) -> str:
 
 
 def main() -> None:
-    from .site_images import ESSAY_COVERS, ESSAY_ILLUSTRATIONS
+    from .site_images import ESSAY_COVERS
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--limit", type=int, default=12, help="Number of newest essays to consider.")
@@ -128,7 +128,6 @@ def main() -> None:
         for post in posts
         if post.get("cover_image")
         and post["slug"] not in ESSAY_COVERS
-        and post["slug"] not in ESSAY_ILLUSTRATIONS
     ]
     with ThreadPoolExecutor(max_workers=4) as pool:
         for (slug, _), result in zip(pending, pool.map(cache_cover, (url for _, url in pending))):

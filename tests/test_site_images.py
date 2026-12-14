@@ -45,7 +45,7 @@ def test_cover_captions_and_full_images_are_accessible_under_a_base_path():
         assert "w" in soup.img["srcset"]
         assert soup.figcaption.a["href"] == "/preview/image-credits/#" + image_id
     credits = BeautifulSoup(render_image_credits("/preview/"), "html.parser")
-    assert len(credits.select(".image-credit-record")) == 6
+    assert len(credits.select(".image-credit-record:not(#essay-illustrations *)")) == 6
     viking = credits.select_one("#viking-health-atlas")
     assert "Carolina Bertilsson" in viking.get_text()
     assert viking.select_one('a[href="https://creativecommons.org/licenses/by/4.0/"]')

@@ -888,7 +888,7 @@ def incremental_sync(manifest_path: Path | None = None) -> dict[str, Any]:
             # Reader RSS is intentionally sparse; never let it overwrite a
             # previously captured canonical record. It can still repair a
             # record that was previously ingested without a cover image.
-            if incoming.get("cover_image"):
+            if incoming.get("cover_image") and not str(existing.get("cover_image") or "").strip():
                 existing["cover_image"] = incoming["cover_image"]
                 existing["last_synced_at"] = now_iso()
             continue
@@ -959,6 +959,7 @@ def sync_post_bodies(
     ensure_dir(target_body_dir)
 
     synced = 0
+    unchanged = 0
     skipped = 0
     kept_local = 0
     failures: list[dict[str, str]] = []
@@ -990,18 +991,22 @@ def sync_post_bodies(
             appears_truncated = expected_wordcount is not None and wordcount < int(
                 expected_wordcount * 0.7
             )
-            if (
-                record.get("body_source_mode") == "local_source_file"
-                and appears_truncated
-                and existing_wordcount > int(wordcount * 1.1)
-            ):
-                kept_local += 1
-                updated_posts.append(record)
-                continue
             body_path = target_body_dir / f"{slug}.html"
-            body_path.write_text(sanitized_body_html)
+            if appears_truncated:
+                if existing_wordcount > wordcount and body_path.is_file():
+                    kept_local += 1
+                    updated_posts.append(record)
+                    continue
+                raise ValueError(
+                    f"Fetched only {wordcount} words of the expected {expected_wordcount}"
+                )
+            previous = record.copy()
+            body_changed = (
+                not body_path.is_file() or body_path.read_text() != sanitized_body_html
+            )
+            if body_changed:
+                body_path.write_text(sanitized_body_html)
             record["local_body_path"] = _relative_body_path(body_path)
-            record["body_synced_at"] = synced_at
             record["body_source_url"] = url
             record["body_source_mode"] = "substack_body_html"
             record.pop("body_source_file", None)
@@ -1014,8 +1019,12 @@ def sync_post_bodies(
                 None,
             }:
                 record["indexing_strategy"] = "mirrored"
-            synced += 1
-            synced_slugs.append(slug)
+            if body_changed or record != previous or not record.get("body_synced_at"):
+                record["body_synced_at"] = synced_at
+                synced += 1
+                synced_slugs.append(slug)
+            else:
+                unchanged += 1
         except Exception as exc:  # noqa: BLE001
             failures.append({"url": url, "slug": slug, "error": str(exc)})
         updated_posts.append(record)
@@ -1029,6 +1038,7 @@ def sync_post_bodies(
         "current_sitemap_posts": len(current_sitemap_urls),
         "body_dir": str(target_body_dir),
         "synced_records": synced,
+        "unchanged_records": unchanged,
         "skipped_records": skipped,
         "kept_local_records": kept_local,
         "failed_records": len(failures),
