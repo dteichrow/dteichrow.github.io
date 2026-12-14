@@ -926,3 +926,9 @@ body {
 .profile-fold > div {
   margin-top: 12px;
 }
+
+.popup-sources a {
+  display: block;
+  margin-top: .35rem;
+  text-decoration: underline;
+}

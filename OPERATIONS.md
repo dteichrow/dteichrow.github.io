@@ -89,6 +89,12 @@ Optional essay relationships (`related_posts`, `related_atlases`, and the other 
 - The ship's SVG, labeled controls, mechanism descriptions, cases and citations remain usable without WebGL. No 3D payload is requested by ordinary pages.
 - Motion starts through a visitor control. Existing explicit recording/presentation URLs remain available. Reduced-motion preferences disable visual animation.
 
+### Exhibit evidence and navigation
+
+The timeline comparison prompts refer to existing event IDs. Pathogen map popups use the associated claim's source IDs and dates. Maritime cutaway links use a case's existing scenario ID to open a static map station. Existing scenario and presentation links still run their guided sequence.
+
+The Revolutionary War chronology uses the atlas's cited records and count statuses. The Viking comparison keeps Ribe's period counts from Tables 1 and 2 next to the combined denominator. Histsearch derives dossier totals from the individual source review statuses.
+
 ## Post-deployment verification and recovery
 
 Check the successful deployment's commit and public build manifest, then visit the homepage, services, Newsdesk and all six exhibits at `https://dteichrow.github.io/`. The existing canonical domain and CNAME file are preserved; this change does not modify DNS or GitHub's custom-domain setting.

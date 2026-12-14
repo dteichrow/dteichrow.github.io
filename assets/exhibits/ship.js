@@ -53,6 +53,17 @@ let view = null,
   current = "berths",
   loaded = false;
 const esc = EOE.escape;
+const mapStations = new Map(
+  [...document.querySelectorAll(".scenario-btn")].map((button) => [
+    button.dataset.scenario, button.textContent.trim(),
+  ]),
+);
+function stationLink(caseRecord) {
+  const name = mapStations.get(caseRecord.scenario_id);
+  return name
+    ? `<p><a href="?station=${encodeURIComponent(caseRecord.scenario_id)}#map">View map station: ${esc(name)}</a></p>`
+    : "";
+}
 function choose(id, { update = true } = {}) {
   if (!spaces[id]) id = "berths";
   current = id;
@@ -77,7 +88,7 @@ function choose(id, { update = true } = {}) {
             (s) =>
               `<li><a href="${esc(s.url_or_doi)}">${esc(s.short_citation)}</a></li>`,
           )
-          .join("")}</ul></details>`,
+          .join("")}</ul>${stationLink(m)}</details>`,
     )
     .join("");
   view?.select(id);

@@ -179,29 +179,25 @@ selected = records.some((r) => r.id === requested) ? requested : records[0].id;
 render({ fit: true });
 select(selected);
 EOE.utilities(document.getElementById("record-utilities"));
+document.querySelectorAll("[data-open-record]").forEach((link) => {
+  link.addEventListener("click", (event) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const record = document.getElementById("record-" + link.dataset.openRecord);
+    record.open = true;
+    window.location.hash = record.id;
+    record.scrollIntoView();
+    record.querySelector("summary").focus({ preventScroll: true });
+  });
+});
 if (kind === "viking") {
   const comparison = document.getElementById("comparison");
   const compare = () => {
     comparison.hidden = false;
-    comparison.querySelector(".comparison-grid").innerHTML = [
-      "ribe",
-      "birka",
-      "varnhem",
-    ]
-      .map((id) => {
-        const r = records.find((x) => x.id === id);
-        return `<article><h3>${esc(r.name)}</h3><p><strong>${esc(r.date)}</strong></p><p>${esc(r.sample_size)} ${esc(r.sample_unit)}</p><p>${esc(r.comparison)}</p><a href="#record-${r.id}" data-compare-record="${r.id}">Inspect the record ↓</a></article>`;
-      })
-      .join("");
-    comparison
-      .querySelectorAll("[data-compare-record]")
-      .forEach(
-        (a) =>
-          (a.onclick = () =>
-            (document.getElementById("record-" + a.dataset.compareRecord).open =
-              true)),
-      );
     EOE.setState({ compare: "ribe-birka-varnhem" });
+    const title = document.getElementById("comparison-title");
+    title.tabIndex = -1;
+    title.focus({ preventScroll: true });
     comparison.scrollIntoView({
       behavior: EOE.reducedMotion() ? "instant" : "smooth",
     });
@@ -274,3 +270,11 @@ window.addEventListener("popstate", () => {
   render({ fit: true });
   select(selected, { update: false });
 });
+
+// Shared fragment links also open the archived record when loaded directly.
+function openLinkedRecord() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (target?.matches("details.archive-record")) target.open = true;
+}
+window.addEventListener("hashchange", openLinkedRecord);
+openLinkedRecord();

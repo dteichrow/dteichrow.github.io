@@ -438,3 +438,67 @@ test("map exhibits give mobile readers a title and a way into the evidence", asy
   await expect(page.locator("#dossier-filter")).toHaveValue("viking-paleodemography");
   await expect(page.locator("#viking-paleodemography h2")).toBeInViewport();
 });
+
+test("guided comparisons for all three paths restore the chosen event pair", async ({ page }) => {
+  await page.goto("/tools/american-epidemic-timeline/");
+  for (const path of ["water", "military", "vaccination"]) {
+    await page.locator(`[data-path="${path}"]`).click();
+    const choices = page.locator("#guided-comparisons button");
+    await expect(choices).toHaveCount(2);
+    const first = await choices.first().getAttribute("data-compare-first");
+    await choices.first().click();
+    await expect(page.locator("#compareTitle")).toBeFocused();
+    await expect(page.locator("#compareA")).toHaveValue(first);
+    await page.reload();
+    await expect(page.locator("#compareView")).toBeVisible();
+    await expect(page.locator("#compareA")).toHaveValue(first);
+  }
+});
+
+test("pathogen map marker opens its dated claim and source", async ({ page }) => {
+  await page.goto("/atlases/pathogen/");
+  await page.locator("#map-mode-select").selectOption("routes");
+  await page.locator('#map [title="Viking Age northern Europe evidence"]').click();
+  const popup = page.locator("#map .leaflet-popup");
+  await expect(popup).toContainText(/600.1050/);
+  await expect(popup).toContainText("Origin confidence");
+  await expect(popup.locator(".popup-sources a").first()).toHaveAttribute("href", /https?:/);
+});
+
+test("cutaway case opens a static maritime map station", async ({ page }) => {
+  await page.goto("/atlases/maritime/?space=provisions");
+  const caseDetail = page.locator("#ship-cases details").filter({ hasText: /Scurvy/ }).first();
+  await caseDetail.locator("summary").click();
+  await caseDetail.getByRole("link", { name: /View map station/ }).click();
+  await expect(page).toHaveURL(
+    (url) => url.searchParams.get("station") === "scurvy" && url.hash === "#map",
+  );
+  await expect(page.locator("#story-title")).toContainText(/Scurvy/i);
+  await expect(page.locator("#pause-btn")).toBeDisabled();
+});
+
+test("campaign chronology opens a cited event with separate death and casualty fields", async ({ page }) => {
+  await page.goto("/atlases/revolutionary-war/");
+  const chronology = page.locator("#campaign-chronology");
+  await chronology.locator("summary").click();
+  const link = chronology.getByRole("link", { name: /Valley Forge/ });
+  const row = link.locator("xpath=ancestor::li");
+  await expect(row.locator("dd")).toHaveText(["Estimated: 2,000", "Unknown", "Not applicable"]);
+  await link.click();
+  const record = page.locator("#record-valley-forge");
+  await expect(record).toHaveAttribute("open", "");
+  await expect(record.locator("summary")).toBeFocused();
+});
+
+test("Viking comparison distinguishes Ribe periods and Histsearch shows review totals", async ({ page }) => {
+  await page.goto("/atlases/viking/");
+  await page.locator("#compare-sites").click();
+  const ribe = page.locator("#comparison article").filter({ has: page.getByRole("heading", { name: "Ribe", exact: true }) });
+  await expect(ribe.locator(".sample-periods li")).toHaveCount(3);
+  await expect(ribe.locator(".sample-periods li").first()).toContainText("51 adult skeletons");
+  await expect(ribe).toContainText("943 adult skeletons");
+  await page.goto("/tools/histsearch/");
+  const summaries = page.getByRole("navigation", { name: "Browse dossiers" }).locator("small");
+  await expect(summaries).toHaveCount(3);
+  await expect(summaries.first()).toContainText(/\d+ reviewed · \d+ metadata only/);
+});

@@ -723,8 +723,45 @@
     if (mode === "compare") renderCompare();
   }
 
+  const guidedComparisons = {
+    water: [
+      ["new-york-cholera-1832", "water-typhoid-decline-1908", "How did the response shift from managing an epidemic to improving municipal water?"],
+      ["water-typhoid-decline-1908", "milwaukee-cryptosporidium-1993", "What could water treatment prevent, and what did Milwaukee reveal about the limits?"],
+    ],
+    military: [
+      ["revolutionary-war-smallpox-1775", "civil-war-camp-disease-1861", "How did armies respond to a specific infection compared with the broader risks of camp life?"],
+      ["civil-war-camp-disease-1861", "spanish-american-war-typhoid-1898", "What did successive wars reveal about preventing disease in camps?"],
+    ],
+    vaccination: [
+      ["boston-smallpox-1721", "new-york-smallpox-1947", "How did Boston’s variolation dispute differ from New York’s mass vaccination campaign?"],
+      ["polio-1952", "polio-new-york-2022", "How did the evidence that brought polio to public attention change after vaccination?"],
+    ],
+  };
+
+  function renderGuidedComparisons() {
+    const list = qs("#guided-comparisons");
+    const pairs = guidedComparisons[guidedPath] || [];
+    list.hidden = !pairs.length;
+    list.innerHTML = pairs.map(([first, second, question]) => {
+      const a = events.find((event) => event.id === first);
+      const b = events.find((event) => event.id === second);
+      return `<li><button type="button" data-compare-first="${esc(first)}" data-compare-second="${esc(second)}">${esc(a.title)} · ${esc(b.title)}</button><p>${esc(question)}</p></li>`;
+    }).join("");
+    list.querySelectorAll("button").forEach((button) => {
+      button.onclick = () => {
+        qs("#compareA").value = button.dataset.compareFirst;
+        qs("#compareB").value = button.dataset.compareSecond;
+        setMode("compare");
+        const title = qs("#compareTitle");
+        title.tabIndex = -1;
+        title.focus();
+      };
+    });
+  }
+
   function clearFilters() {
     guidedPath = "";
+    renderGuidedComparisons();
     qsa("[data-path]").forEach((b) => b.setAttribute("aria-pressed", "false"));
     EOE.setState({ event: null, compareA: null, compareB: null, path: null });
     qs("#searchInput").value = "";
@@ -767,6 +804,7 @@
     )
       ? initial.get("path")
       : "";
+    renderGuidedComparisons();
     renderTimeline();
     setMode(
       ["timeline", "table", "compare"].includes(initial.get("mode"))
@@ -782,6 +820,7 @@
       button.onclick = () => {
         clearFilters();
         guidedPath = button.dataset.path;
+        renderGuidedComparisons();
         button.setAttribute("aria-pressed", "true");
         renderTimeline();
         setMode("timeline");

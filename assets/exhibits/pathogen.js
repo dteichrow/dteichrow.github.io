@@ -1325,7 +1325,20 @@ function geographyBounds(layer) {
   return null;
 }
 
-function drawGeographyLayer(layer, color) {
+function mapEvidencePopup(title, claim, entry, label, { origin = false } = {}) {
+  const period = claim.date_or_era || claim.time_period;
+  const metadata = [
+    claim.claim_type || label,
+    period,
+    claim.confidence && (origin ? "Origin confidence — " : "") + confidenceLabel(claim.confidence),
+  ].filter(Boolean).map(escapeHtml).join(" · ");
+  return `<div class="popup-title">${escapeHtml(title)}</div>
+    <div class="subsection-kicker">${metadata}</div>
+    <p class="popup-copy">${escapeHtml(claim.narrative || "")}</p>
+    <div class="popup-sources">${sourceLinks(sourceIdsFor(claim), entry)}</div>`;
+}
+
+function drawGeographyLayer(layer, color, entry) {
   if (!layer || !layer.geometry_type) {
     return;
   }
@@ -1366,11 +1379,9 @@ function drawGeographyLayer(layer, color) {
   if (!mapLayer) {
     return;
   }
-  mapLayer.bindPopup(`
-    <div class="popup-title">${escapeHtml(layer.label || geographyLabel(layer))}</div>
-    <div class="subsection-kicker">${escapeHtml(layer.claim_type || geographyLabel(layer))}</div>
-    <div class="popup-copy">${escapeHtml(layer.narrative || "")}</div>
-  `);
+  mapLayer.bindPopup(mapEvidencePopup(
+    layer.label || geographyLabel(layer), layer, entry, geographyLabel(layer),
+  ));
   currentFeatureGroup.addLayer(mapLayer);
   geographyLayers.push(mapLayer);
 }
@@ -1382,7 +1393,7 @@ function drawEntry(entry) {
 
   if (shouldDrawGeography()) {
     (entry.geography_layers || []).forEach((layer) =>
-      drawGeographyLayer(layer, color),
+      drawGeographyLayer(layer, color, entry),
     );
   }
 
@@ -1392,9 +1403,9 @@ function drawEntry(entry) {
       title: entry.origin_claim.label,
       alt: entry.origin_claim.label,
     });
-    originMarker.bindPopup(
-      `<div class="popup-title">${escapeHtml(entry.origin_claim.label || entry.name)}</div><div class="subsection-kicker">${escapeHtml(entry.origin_claim.claim_type || "Origin claim")}</div><div class="popup-copy">${escapeHtml(entry.origin_claim.narrative || "")}</div>`,
-    );
+    originMarker.bindPopup(mapEvidencePopup(
+      entry.origin_claim.label || entry.name, entry.origin_claim, entry, "Origin claim", { origin: true },
+    ));
     currentFeatureGroup.addLayer(originMarker);
   }
 
@@ -1417,11 +1428,10 @@ function drawEntry(entry) {
             : routeOpacity(route.confidence),
         dashArray: routeDashArray(route.confidence),
       });
-      layer.bindPopup(`
-        <div class="popup-title">${escapeHtml(route.from_label || "Origin")} to ${escapeHtml(route.to_label || "Destination")}</div>
-        <div class="subsection-kicker">${escapeHtml(route.claim_type || route.route_type || "Route")}</div>
-        <div class="popup-copy">${escapeHtml(route.narrative || "")}</div>
-      `);
+      layer.bindPopup(mapEvidencePopup(
+        `${route.from_label || "Origin"} to ${route.to_label || "Destination"}`,
+        route, entry, route.route_type || "Route",
+      ));
       currentFeatureGroup.addLayer(layer);
       routeLayers.push(layer);
       routeLayerById.set(route.route_id, layer);
@@ -1431,9 +1441,9 @@ function drawEntry(entry) {
         title: route.label || route.route_id,
         alt: route.label || route.route_id,
       });
-      endpoint.bindPopup(
-        `<div class="popup-title">${escapeHtml(route.to_label || "Route endpoint")}</div><div class="popup-copy">${escapeHtml(route.date_or_era || "")}</div>`,
-      );
+      endpoint.bindPopup(mapEvidencePopup(
+        route.to_label || "Route endpoint", route, entry, route.route_type || "Route",
+      ));
       currentFeatureGroup.addLayer(endpoint);
       endpointMarkers.push(endpoint);
     });

@@ -144,3 +144,12 @@
     display: none;
   }
 }
+
+.dossier-links {
+  row-gap: .5rem;
+  padding-bottom: .5rem;
+}
+.dossier-links small {
+  display: block;
+  font-size: .8rem;
+}
