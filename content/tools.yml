@@ -1,31 +1,35 @@
 tools:
-- tool_id: histsearch
-  title: Histsearch
-  tool_type: research search
+- tool_id: maritime-disease-atlas
+  legacy_atlas_id: maritime-disease-atlas
+  title: Maritime Disease Atlas
+  tool_type: atlas
   status: live
-  status_label: Curated research collection
-  summary: Browse historical epidemiology dossiers with reviewed sources, transparent search strategies,
-    and downloadable research records.
-  evidence_model: Source links, review status, search dates, editorial notes, and CSV/JSON downloads
-  public_route: tools/histsearch/
-  source_path: data/exhibits/dossiers.json + data/exhibits/sources.json
-  launch_priority: research workflow
+  status_label: Source-backed exhibit
+  summary: Open a ship cutaway to see how berths, water, and provisions shaped risk at sea. Follow the cases to ports and quarantine stations.
+  evidence_model: Case modules with citations, route confidence, burden notes, uncertainty notes, mechanism
+    filters, and guided-tour narrative
+  public_route: atlases/maritime/
+  source_path: external/maritime_disease_atlas/index.html + data/maritime_disease_modules.js
+  launch_priority: flagship
   keywords:
-  - historical epidemiology
-  - research search
-  - archives
-  - PubMed
-  - source discovery
-  - bibliography
-  long_note: 'Maritime quarantine, Revolutionary War smallpox, and Viking paleodemography: curated collections
-    that distinguish retrieved metadata from reviewed evidence.'
+  - maritime
+  - ports
+  - ships
+  - quarantine
+  - scurvy
+  - ship fever
+  - yellow fever
+  - migration
+  - exhibit
+  long_note: 'This is the main public-history exhibit in the atlas family: an exploratory disease ecology
+    surface with case modules, route confidence labels, and guided-tour and presentation modes for later
+    video adaptation.'
 - tool_id: american-epidemic-timeline
   title: American Epidemic Timeline
   tool_type: timeline
   status: live
   status_label: Open now
-  summary: A carefully cited timeline of major U.S.-linked epidemics, outbreaks, and public-health turning
-    points.
+  summary: Follow water and sanitation, military disease, or vaccination through U.S. history. Compare two events and examine the records behind each.
   evidence_model: Cited entries with confidence labels, archival visuals, uncertainty notes, and careful
     public-health interpretation
   public_route: tools/american-epidemic-timeline/
@@ -45,8 +49,7 @@ tools:
   tool_type: atlas
   status: live
   status_label: Source-backed atlas
-  summary: A cited digital exhibit about pathogen origins, reservoirs, transmission ecology, historical
-    spread, and evidentiary uncertainty.
+  summary: Where was a pathogen first documented, and where might it have originated? Compare those claims and follow how it spread.
   evidence_model: Origin confidence, evidence-type panels, citations, and uncertainty notes
   public_route: atlases/pathogen/
   source_path: external/pathogen_atlas/index.html + external/pathogen_atlas/source_backed_profiles.json
@@ -61,32 +64,6 @@ tools:
   - spread
   long_note: The pathogen atlas runs as a dark digital exhibit with confidence labels, evidence-type panels,
     citations, and explicit uncertainty notes.
-- tool_id: maritime-disease-atlas
-  legacy_atlas_id: maritime-disease-atlas
-  title: Maritime Disease Atlas
-  tool_type: atlas
-  status: live
-  status_label: Source-backed exhibit
-  summary: A cited map-first digital exhibit on ships, ports, quarantine, naval warfare, captivity, trade,
-    migration, and maritime disease ecology.
-  evidence_model: Case modules with citations, route confidence, burden notes, uncertainty notes, mechanism
-    filters, and guided-tour narrative
-  public_route: atlases/maritime/
-  source_path: external/maritime_disease_atlas/index.html + data/maritime_disease_modules.js
-  launch_priority: flagship
-  keywords:
-  - maritime
-  - ports
-  - ships
-  - quarantine
-  - scurvy
-  - ship fever
-  - yellow fever
-  - migration
-  - exhibit
-  long_note: 'This is the main public-history exhibit in the atlas family: an exploratory disease ecology
-    surface with case modules, route confidence labels, and guided-tour and presentation modes for later
-    video adaptation.'
 - tool_id: revolutionary-war-atlas
   legacy_atlas_id: revolutionary-war-atlas
   title: Revolutionary War Disease Atlas
@@ -128,3 +105,23 @@ tools:
   - health
   long_note: A Norse-world health and disease map connecting Greenland, Vinland, settlement ecology, pre-Columbian
     contact arguments, and epidemic uncertainty.
+- tool_id: histsearch
+  title: Histsearch
+  tool_type: research search
+  status: live
+  status_label: Curated research collection
+  summary: Browse historical epidemiology dossiers with reviewed sources, transparent search strategies,
+    and downloadable research records.
+  evidence_model: Source links, review status, search dates, editorial notes, and CSV/JSON downloads
+  public_route: tools/histsearch/
+  source_path: data/exhibits/dossiers.json + data/exhibits/sources.json
+  launch_priority: research workflow
+  keywords:
+  - historical epidemiology
+  - research search
+  - archives
+  - PubMed
+  - source discovery
+  - bibliography
+  long_note: 'Maritime quarantine, Revolutionary War smallpox, and Viking paleodemography: curated collections
+    that distinguish retrieved metadata from reviewed evidence.'

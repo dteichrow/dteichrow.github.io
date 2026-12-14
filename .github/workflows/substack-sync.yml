@@ -23,7 +23,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  sync-and-build:
+  sync-content:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repo
@@ -56,36 +56,35 @@ jobs:
               output.write(f"body_sync_available={'true' if body_sync_available else 'false'}\n")
           if publish_blocked:
               print(
-                  "All Substack discovery routes failed; skipping rebuild/commit so "
+                  "All Substack discovery routes failed; skipping the source commit so "
                   "the last successful essay archive stays intact."
               )
           elif body_sync_available:
               print(
-                  "Substack discovery and sitemap confirmation succeeded; mirroring "
-                  f"and publishing {report.get('total_manifest_records')} essay records."
+                  "Substack discovery and sitemap confirmation succeeded; syncing "
+                  f"and saving {report.get('total_manifest_records')} essay records."
               )
           else:
               print(
-                  "Substack discovery succeeded without sitemap confirmation; publishing "
+                  "Substack discovery succeeded without sitemap confirmation; saving "
                   "new essay records without pruning or body mirroring."
               )
           PY
 
-      - name: Build site
+      - name: Prepare essay bodies and thumbnails
         if: steps.substack_health.outputs.publish_blocked != 'true'
         run: |
           if [ "${{ steps.substack_health.outputs.body_sync_available }}" = "true" ]; then
             python -m src.substack_sync --mode bodies
           fi
           python -m src.essay_cover_cache
-          python -m src.build_site --site-base-url /
 
-      - name: Commit changes
+      - name: Commit publication inputs
         if: steps.substack_health.outputs.publish_blocked != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/posts.yml docs
+          git add content/posts.yml content/post_bodies
           if [ -d assets/essays/synced ]; then
             git add assets/essays/synced
           fi
@@ -94,5 +93,5 @@ jobs:
             exit 0
           fi
           bash scripts/check_secrets.sh --index
-          git commit -m "Sync Substack posts and rebuild site"
+          git commit -m "Sync Substack publication inputs"
           git push

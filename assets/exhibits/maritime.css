@@ -1564,6 +1564,22 @@ html:not(.recording-mode):not(.youtube-mode) #brand h1 {
     Georgia,
     serif;
 }
+.atlas-entry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  margin-top: 8px;
+}
+.atlas-entry-links a {
+  color: #f6f1e4;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.recording-mode .atlas-entry-links,
+.youtube-mode .atlas-entry-links {
+  display: none;
+}
 html:not(.recording-mode):not(.youtube-mode) #scenario-bar {
   display: flex;
   flex-wrap: wrap;

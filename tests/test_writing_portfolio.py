@@ -5,7 +5,7 @@ from bs4 import BeautifulSoup
 from src.build_site import live_newsdesk_redirect_html, render_archived_story_placeholder
 from src.common import ASSETS_DIR
 from src.site_cards import render_post_card
-from src.site_images import ESSAY_ILLUSTRATIONS, render_image_credits
+from src.site_images import ESSAY_COVERS, essay_cover_variants, render_image_credits
 from src.site_pages import render_home, render_hiring_page, render_post_page, render_writing_page
 from src.site_seo import seo_profile_for_route
 from src.site_content import post_folio_meta
@@ -31,19 +31,20 @@ def test_homepage_has_a_direct_path_to_selected_writing():
     assert "The Missing Evidence in the Case Against Food Stamps" in page
 
 
-def test_essay_card_art_has_a_credit_and_keeps_the_original_reading_page_cover():
+def test_curated_essay_covers_are_local_and_match_the_credit_and_reading_page():
     credits = BeautifulSoup(render_image_credits("/preview/"), "html.parser")
-    for slug, illustration in ESSAY_ILLUSTRATIONS.items():
-        original_cover = "https://example.test/upstream-image.jpg"
-        post = {"slug": slug, "title": illustration["title"], "cover_image": original_cover}
+    for slug, cover in ESSAY_COVERS.items():
+        post = {"slug": slug, "title": slug, "cover_image": "https://example.test/upstream.jpg"}
         card = BeautifulSoup(render_post_card(post, "/preview/"), "html.parser")
-        assert card.select_one("img")["src"] == f'/preview/{illustration["asset"]}'
-        assert (ASSETS_DIR.parent / illustration["asset"]).is_file()
-        credit = card.find("a", string="AI illustration")
-        assert credit["href"] == f"/preview/image-credits/#{slug}"
-        assert credits.find(id=slug)
+        assert card.figcaption.a["href"] == f"/preview/image-credits/#{slug}"
+        assert cover["caption"] in card.figcaption.get_text()
+        assert credits.find(id=slug).find("a", href=cover["record"])
+        _, largest = essay_cover_variants(cover)[-1]
+        assert (ASSETS_DIR.parent / largest).is_file()
+        assert card.img["src"] == f"/preview/{largest}"
         reading_page = BeautifulSoup(render_post_page(post, {}, [], "/preview/", ""), "html.parser")
-        assert reading_page.select_one(".reading-cover img")["src"] == original_cover
+        assert reading_page.select_one(".reading-cover img")["src"] == card.img["src"]
+        assert reading_page.select_one(".reading-cover a")["href"] == cover["record"]
 
 
 def test_hiring_page_has_role_specific_summary_and_contact_path():

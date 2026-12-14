@@ -5,7 +5,7 @@ from PIL import Image
 
 from src.build_site import render_essays_index
 from src.site_cards import render_post_card
-from src.site_images import ESSAY_COVERS
+from src.site_images import ESSAY_COVERS, essay_cover_variants
 from src.site_pages import render_home
 
 
@@ -26,7 +26,7 @@ def test_plymouth_cover_uses_local_responsive_images_and_only_leads_load_early()
     assert card["loading"] == "lazy"
     assert not card.has_attr("fetchpriority")
 
-    for width, asset in ESSAY_COVERS[slug]["variants"]:
+    for width, asset in essay_cover_variants(ESSAY_COVERS[slug]):
         with Image.open(Path(__file__).resolve().parents[1] / asset) as image:
             assert image.format == "WEBP"
             assert image.size == (width, width * 3 // 4)

@@ -1146,13 +1146,12 @@ def test_maritime_atlas_has_video_mode_contract() -> None:
 
 def test_maritime_atlas_public_exhibit_metadata_and_video_package() -> None:
     tools_text = (build_site.PROJECT_ROOT / "content" / "tools.yml").read_text()
-    build_text = (build_site.PROJECT_ROOT / "src" / "build_site.py").read_text()
     video_package = (
         build_site.PROJECT_ROOT
         / "notes"
         / "maritime-disease-atlas-youtube-guided-tour.md"
     ).read_text()
-    assert "map-first digital exhibit" in tools_text
+    assert "Open a ship cutaway" in tools_text
     assert "guided-tour and presentation modes" in tools_text
     assert (
         "archival sources"

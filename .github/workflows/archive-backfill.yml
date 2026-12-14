@@ -6,8 +6,12 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: substack-sync
+  cancel-in-progress: false
+
 jobs:
-  backfill-and-build:
+  backfill-content:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repo
@@ -24,17 +28,21 @@ jobs:
       - name: Run full archive backfill
         run: python -m src.substack_sync --mode backfill
 
-      - name: Build site
-        run: python -m src.build_site --site-base-url /
+      - name: Prepare recent essay thumbnails
+        run: python -m src.essay_cover_cache
 
-      - name: Commit changes
+      - name: Commit publication inputs
         run: |
-          git add content/posts.yml docs
+          git add content/posts.yml
+          if [ -d assets/essays/synced ]; then
+            git add assets/essays/synced
+          fi
           if git diff --cached --quiet; then
             echo "No changes to commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash scripts/check_secrets.sh --index
           git commit -m "Run full Substack archive backfill"
           git push

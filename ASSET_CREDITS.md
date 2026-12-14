@@ -40,6 +40,15 @@ The Varnhem photograph's publication is dated 2023; its capture date is not asse
 
 ## Other historical images and source records
 
-Existing archival images retain their per-image credit and rights statements in the timeline and maritime data. Essay cover images retain their upstream source URLs in the synced manifest. The Plymouth cover uses local 480, 720, and 960 px WebP derivatives of the [published cover](https://substack-post-media.s3.amazonaws.com/public/images/47c15775-ddc3-4372-a68c-b1458ccab316_1824x1368.png): Samuel de Champlain, *Port St Louis*, *Les Voyages* (1613), fol. K4v ([BnF catalog](https://catalogue.bnf.fr/ark:/12148/cb38495058j)). The derivatives are resized and re-encoded only. No new archival photograph, historical observation, client, testimonial, or commercial result has been invented.
+Existing archival images retain their per-image credit and rights statements in the timeline and maritime data. Essay cover images retain their upstream source URLs in the synced manifest.
+
+| Essay | Image | Source and rights |
+|---|---|---|
+| Disease and Survival in Early Plymouth | Samuel de Champlain, *Port St Louis*, *Les Voyages* (1613), fol. K4v | [BnF catalog](https://catalogue.bnf.fr/ark:/12148/cb38495058j), public domain |
+| Who Counted Plague Deaths in Late-Medieval Cairo? | Engraving of Bab al-Nasr from *Description de l’Égypte* (1809) | [New York Public Library](https://digitalcollections.nypl.org/items/510d47e0-2174-a3d9-e040-e00a18064a99), public domain |
+| The Ordinary Deaths of the Romans | Marble funerary plaque for Porcius Dionysius, 1st–2nd century CE | [The Metropolitan Museum of Art](https://www.metmuseum.org/art/collection/search/256771), public domain |
+
+The three covers use site-hosted 480, 720, and 960 px WebP files. The Cairo engraving shows the gate centuries after the essay’s 1460 outbreak. The inscription records an individual’s age at death.
+
 
 The curated record exhibits and Histsearch share `data/exhibits/sources.json`. Each entry distinguishes source publication date, review date, review status, and an editorial note. “Retrieved metadata” is not a claim that the underlying text was reviewed.

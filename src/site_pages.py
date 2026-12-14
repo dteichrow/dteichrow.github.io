@@ -174,7 +174,7 @@ def render_post_page(post, atlases, posts, base_url, body_html):
             '<figure class="reading-cover">'
             + essay_cover_tag(local_cover, base_url, sizes="(max-width: 760px) 90vw, 960px")
             + f'<figcaption>{caption + " " if caption else ""}{credit} '
-            + f'<a href="{source}">BnF catalog record</a></figcaption></figure>'
+            + f'<a href="{source}">Collection record ↗</a></figcaption></figure>'
         )
     if body_html:
         read = f'<section id="read" class="essay-body-panel"><article class="prose essay-body">{body_html}</article><p class="substack-origin-note">Originally published on <a href="{url}">The Edge of Epidemiology on Substack</a>.</p></section>'

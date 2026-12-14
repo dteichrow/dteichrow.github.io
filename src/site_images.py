@@ -9,45 +9,61 @@ from .common import link_for
 from .site_shell import base_html
 
 
-# WebP copies of the matching Obsidian note banners. The cards frame the
-# illustration at the right edge, leaving the note title outside the crop.
-ESSAY_ILLUSTRATIONS = {
-    "who-counted-plague-deaths-in-late": {
-        "asset": "assets/essays/cairo-plague-counting.webp",
-        "title": "Who Counted Plague Deaths in Late-Medieval Cairo?",
-        "description": "An imagined city gate and a tally sheet.",
-    },
-    "the-ordinary-deaths-of-the-romans": {
-        "asset": "assets/essays/ordinary-deaths-romans.webp",
-        "title": "The Ordinary Deaths of the Romans",
-        "description": "An imagined Roman street with a lamp, a sandal, and a clay pipe.",
-    },
-}
-
-
-# Keep these variants outside the Substack-synced post manifest.
+# Curated local covers are independent of Substack synchronization.
 ESSAY_COVERS = {
     "disease-and-survival-in-early-plymouth": {
-        "variants": [
-            (width, f"assets/essays/plymouth-champlain-{width}.webp")
-            for width in (480, 720, 960)
-        ],
-        "credit": "Samuel de Champlain, Port St Louis (Plymouth Harbor), in Les Voyages (1613), fol. K4v.",
+        "file_stem": "plymouth-champlain",
+        "dimensions": (4, 3),
+        "caption": "Champlain’s map of Plymouth Harbor, published in 1613.",
+        "alt": "A chart of Plymouth Harbor with sandbars, dwellings, and a ship at anchor.",
+        "credit": "Samuel de Champlain, Port St Louis, Les Voyages (1613), fol. K4v.",
         "record": "https://catalogue.bnf.fr/ark:/12148/cb38495058j",
+        "rights": "Public domain. Resized from the published essay cover.",
+    },
+    "who-counted-plague-deaths-in-late": {
+        "file_stem": "cairo-gate",
+        "dimensions": (4678, 3932),
+        "position": "50% 42%",
+        "caption": "Bab al-Nasr, Cairo, in an engraving published in 1809.",
+        "alt": "An engraving of the two square towers at Cairo’s Bab al-Nasr gate.",
+        "credit": "Description de l’Égypte (1809), New York Public Library, image 1268757.",
+        "record": "https://digitalcollections.nypl.org/items/510d47e0-2174-a3d9-e040-e00a18064a99",
+        "rights": "Public domain. The engraving shows the gate centuries after the 1460 outbreak.",
+    },
+    "the-ordinary-deaths-of-the-romans": {
+        "file_stem": "rome-plaque",
+        "dimensions": (1200, 800),
+        "caption": "Porcius Dionysius’s epitaph records his age down to the day.",
+        "alt": "A marble plaque with a Latin inscription for Porcius Dionysius.",
+        "credit": "Marble plaque with funerary inscription, 1st–2nd century CE. The Metropolitan Museum of Art, X.248.1.",
+        "record": "https://www.metmuseum.org/art/collection/search/256771",
+        "rights": "Public domain, The Met Open Access. Resized from the collection photograph.",
     },
 }
+
+
+def essay_cover_variants(cover):
+    return [
+        (width, f"assets/essays/{cover['file_stem']}-{width}.webp")
+        for width in (480, 720, 960)
+    ]
 
 
 def essay_cover_tag(cover, base_url, *, sizes, eager=False):
-    variants = cover["variants"]
+    variants = essay_cover_variants(cover)
     width, path = variants[-1]
     srcset = ", ".join(f"{link_for(base_url, asset)} {w}w" for w, asset in variants)
     priority = ' fetchpriority="high"' if eager else ""
+    original_width, original_height = cover["dimensions"]
+    height = round(width * original_height / original_width)
+    position = (
+        f' style="object-position:{cover["position"]}"' if "position" in cover else ""
+    )
     return (
         f'<img src="{html.escape(link_for(base_url, path))}" '
         f'srcset="{html.escape(srcset)}" sizes="{html.escape(sizes)}" '
-        f'width="{width}" height="{width * 3 // 4}" alt="" '
-        f'loading="{"eager" if eager else "lazy"}" decoding="async"{priority}>'
+        f'width="{width}" height="{height}" alt="{html.escape(cover["alt"])}" '
+        f'loading="{"eager" if eager else "lazy"}" decoding="async"{priority}{position}>'
     )
 
 
@@ -112,25 +128,28 @@ def render_image_credits(base_url):
             "</div></article>"
         )
     essay_credits = "".join(
-        f'<li id="{html.escape(slug)}"><cite>{html.escape(art["title"])}</cite>. '
-        f'{html.escape(art["description"])}</li>'
-        for slug, art in ESSAY_ILLUSTRATIONS.items()
+        f'<article class="image-credit-record" id="{html.escape(slug)}">'
+        f'<figure>{essay_cover_tag(cover, base_url, sizes="(max-width: 700px) 90vw, 420px")}</figure>'
+        f'<div><p class="kicker">Essay cover</p><h3>{html.escape(cover["caption"])}</h3>'
+        f'<p>{html.escape(cover["credit"])}</p><p>{html.escape(cover["rights"])}</p>'
+        f'<a class="text-link" href="{html.escape(cover["record"])}">Open the collection record ↗</a>'
+        "</div></article>"
+        for slug, cover in ESSAY_COVERS.items()
     )
     return base_html(
         title="Image credits | The Edge of Epidemiology",
-        description="Sources and reuse rights for exhibit images, and credits for essay illustrations.",
+        description="Sources and reuse rights for exhibit and essay images.",
         active="credits",
         base_url=base_url,
         body='<header class="hero"><p class="kicker">Behind the images</p>'
         '<h1 class="hero-title">Documents, objects, evidence.</h1>'
-        '<p class="subtitle">The exhibit covers draw on public collections and openly licensed research photographs. '
+        '<p class="subtitle">These covers draw on public collections and openly licensed research photographs. '
         "Here are the complete images, their creators, and the records that establish how they can be reused.</p>"
         "<p>Rights records checked September 8, 2026. "
         f'<a href="{html.escape(link_for(base_url, "assets/exhibits/image-credits.json"))}">Download the image catalogue (JSON)</a>.</p></header>'
         + "".join(records)
-        + '<section class="home-section prose" id="essay-illustrations">'
-        '<h2>Essay illustrations</h2>'
-        '<p>These AI-generated illustrations first appeared as covers for my research notes. '
-        'The essay cards show a crop of the artwork.</p>'
-        f'<ul>{essay_credits}</ul></section>',
+        + '<section class="home-section" id="essay-illustrations">'
+        '<h2>Essay covers</h2>'
+        + essay_credits
+        + "</section>",
     )

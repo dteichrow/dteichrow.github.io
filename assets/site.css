@@ -372,22 +372,17 @@ small {
   height: 100%;
   object-fit: cover;
 }
-.essay-card-illustrated .essay-card-media {
-  position: relative;
-  margin-bottom: 3px;
+.essay-card-figure {
+  margin: 0 0 18px;
 }
-.essay-card-illustrated .essay-card-media img {
-  position: absolute;
-  right: 0;
-  width: 277%;
-  max-width: none;
-  object-position: right center;
+.essay-card-figure .essay-card-media {
+  margin-bottom: 0;
 }
-.essay-art-credit {
-  display: inline-block;
-  margin-bottom: 15px;
+.essay-card-figure figcaption {
   color: var(--slate);
   font-size: 0.75rem;
+  line-height: 1.5;
+  margin-top: 6px;
 }
 .card-utility-row {
   display: flex;

@@ -1,4 +1,12 @@
 const ship = document.getElementById("ship-lab");
+document.querySelector("[data-open-cutaway]").addEventListener("click", (event) => {
+  event.preventDefault();
+  const reveal = document.getElementById("ship-reveal");
+  reveal.open = true;
+  window.location.hash = reveal.id;
+  reveal.scrollIntoView();
+  reveal.querySelector("summary").focus({ preventScroll: true });
+});
 const spaces = {
   berths: {
     label: "Berths and clothing",
@@ -119,7 +127,9 @@ document.getElementById("ship-reset").onclick = () => {
 EOE.utilities(document.getElementById("ship-utilities"));
 const requestedSpace = new URLSearchParams(location.search).get("space");
 const hasSpace = Boolean(spaces[requestedSpace]);
-if (hasSpace) document.getElementById("ship-reveal").open = true;
+if (hasSpace || window.location.hash === "#ship-reveal") {
+  document.getElementById("ship-reveal").open = true;
+}
 choose(hasSpace ? requestedSpace : "berths", { update: hasSpace });
 document.addEventListener("eoe:reset", () => {
   view?.reset();

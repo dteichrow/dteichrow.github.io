@@ -11,13 +11,18 @@
 <meta content="Interactive atlas from The Edge of Epidemiology." name="description">
 <link href="../../assets/exhibits/pathogen.css" rel="stylesheet"/><link href="../../assets/exhibits/shared.css" rel="stylesheet"/><script src="../../assets/exhibits/shared.js"></script></meta></head>
 <body>
-<main aria-label="Pathogen atlas map" id="map"></main>
 <header id="chrome">
 <section id="brand">
 <h1>Pathogen Atlas</h1>
-<p>Origins | reservoirs | transmission | evidence uncertainty</p>
+<p>Choose a pathogen, then compare its earliest evidence, proposed origin, and historical spread.</p>
 </section>
-<nav aria-label="Pathogen atlas rotation" id="scenario-bar">
+<nav aria-label="Pathogen and map controls" id="scenario-bar">
+<div class="atlas-picker">
+<label for="pathogen-select">Pathogen</label>
+<input autocomplete="off" class="atlas-search" id="pathogen-search" aria-label="Search pathogen profiles" placeholder="Search pathogen, reservoir, evidence" type="search"/>
+<select class="atlas-select" id="pathogen-select"></select>
+<span class="filter-count" id="filter-count"></span>
+</div>
 <div class="atlas-picker">
 <label for="category-select">Transmission</label>
 <select class="atlas-select" id="category-select"></select>
@@ -33,12 +38,6 @@
 <div class="atlas-picker">
 <label for="evidence-type-select">Evidence</label>
 <select class="atlas-select" id="evidence-type-select"></select>
-</div>
-<div class="atlas-picker">
-<label for="pathogen-select">Pathogen</label>
-<input autocomplete="off" class="atlas-search" id="pathogen-search" placeholder="Search pathogen, reservoir, evidence" type="search"/>
-<select class="atlas-select" id="pathogen-select"></select>
-<span class="filter-count" id="filter-count"></span>
 </div>
 <div class="atlas-picker">
 <label for="map-mode-select">Map</label>
@@ -57,6 +56,7 @@
 </div>
 </nav>
 </header>
+<main aria-label="Pathogen atlas map" id="map"></main>
 <aside id="story-panel">
 <div id="story-kicker">Source-backed atlas</div>
 <h2 id="story-title">Variola virus / smallpox</h2>

@@ -59,8 +59,8 @@ Browser verification covers 390, 768, and 1440 pixel viewports, all six exhibit 
 ## Actual publishing triggers and gate
 
 Substack sync downloads eligible public covers for the 12 newest essays, creates
-WebP thumbnails capped at 768 pixels and 80 KiB, and stages them with the
-generated site. A failed or unsupported download leaves an essay card readable
+WebP thumbnails capped at 768 pixels and 80 KiB, and stages them with the essay
+manifest and mirrored bodies. An unchanged body keeps its sync timestamp. A failed or unsupported download leaves an essay card readable
 without an image. The home and archive cards only reference local thumbnails or
 curated art, so a new essay cannot introduce a large external cover into either
 page's critical rendering path. The Pages build uses the staged cache without
@@ -68,6 +68,7 @@ contacting Substack for cover images. To refresh locally, run
 `python -m src.essay_cover_cache` before rebuilding the site.
 
 - `substack_sync`: hourly at minute **27 UTC**, manual dispatch, and selected source pushes. It preserves the existing archive when discovery fails. Curated editorial summaries, captions and relationships survive synchronization.
+- `archive_backfill`: manual archive refresh. Like incremental sync, it commits source records and any new thumbnails. The two workflows share a concurrency group so they cannot update the archive in parallel.
 - `deploy_pages`: minutes **23 and 53 UTC** and manual dispatch. It does **not** run on push or `repository_dispatch`. An upstream dispatch alone is not a deployment guarantee.
 - `quality_gate`: pull requests and main-branch changes to source, assets, data, tests and validation configuration.
 
@@ -94,9 +95,9 @@ Use `git revert` to undo a published source change, rerun validation, and manual
 
 ## Working-tree policy
 
-Use an isolated checkout when the user's working directory is dirty. Original local changes must remain intact. Generated `docs/` is tracked as a reproducible public artifact; private databases, credentials, outreach, scratch media, browser dependencies and reports remain untracked. Review `git diff --cached` before publishing.
+Use an isolated checkout when the user's working directory is dirty. Original local changes must remain intact. The tracked `docs/` snapshot supports repository browsing and local inspection. Substack workflows leave it alone. Pages rebuilds the current source and deploys the freshly validated workflow artifact. Private databases, credentials, outreach, scratch media, browser dependencies and reports remain untracked. Review `git diff --cached` before publishing.
 
-The repository uses GitHub secret scanning and push protection. The shared validation workflow also uses a checksum-pinned Gitleaks release to scan the Git index and the built site. Substack sync scans its staged snapshot before committing. To check a staged change locally, run `bash scripts/check_secrets.sh --index`. Store credentials in the local environment or GitHub Actions secrets when a server-side workflow needs them. Anything placed in `docs/` or bundled into client-side JavaScript is public.
+The repository uses GitHub secret scanning and push protection. The shared validation workflow also uses a checksum-pinned Gitleaks release to scan the Git index and the built site. Both Substack workflows scan the staged source snapshot before committing. To check a staged change locally, run `bash scripts/check_secrets.sh --index`. Store credentials in the local environment or GitHub Actions secrets when a server-side workflow needs them. Anything placed in `docs/` or bundled into client-side JavaScript is public.
 
 ### Writing portfolio and legacy Newsdesk routes
 

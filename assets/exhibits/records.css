@@ -86,6 +86,12 @@ button[aria-current="true"] {
   background: transparent;
   font-size: 14px;
 }
+.record-intro .archive-jump {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: 6px;
+}
 .record-controls {
   border-block: 1px solid #202127;
   padding: 20px 0;

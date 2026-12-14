@@ -543,6 +543,7 @@ posts:
         **kwargs: f'<script>window._preloads = JSON.parse("{encoded}")</script>',
     )
 
+    monkeypatch.setattr(substack_sync, "now_iso", lambda: "2026-05-11T00:00:00+00:00")
     report = substack_sync.sync_post_bodies(manifest_path)
     saved = manifest_path.read_text()
     body_path = tmp_path / "post_bodies" / "body-post.html"
@@ -561,6 +562,20 @@ posts:
     assert "indexing_strategy: mirrored" in saved
     assert "flashcards:" not in saved
     assert "flashcards_source:" not in saved
+
+    monkeypatch.setattr(substack_sync, "now_iso", lambda: "2026-05-12T00:00:00+00:00")
+    before = body_path.stat().st_mtime_ns
+    repeated_sync = substack_sync.sync_post_bodies(manifest_path)
+    assert repeated_sync["unchanged_records"] == 1
+    assert repeated_sync["synced_records"] == 0
+    assert manifest_path.read_text() == saved
+    assert body_path.stat().st_mtime_ns == before
+
+    encoded = encoded.replace("Body heading", "Revised heading")
+    revised_sync = substack_sync.sync_post_bodies(manifest_path)
+    assert revised_sync["synced_records"] == 1
+    assert "<h2>Revised heading</h2>" in body_path.read_text()
+    assert "2026-05-12T00:00:00+00:00" in manifest_path.read_text()
 
 
 def test_incremental_sync_falls_back_to_sitemap_when_primary_sources_fail(

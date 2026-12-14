@@ -405,3 +405,30 @@ test("presentation links remain functional", async ({ page }) => {
   await page.evaluate(() => window.MARITIME_ATLAS_CONTROLS.resetAtlas());
   await expect(page.locator("#brand h1")).toBeVisible();
 });
+
+test("map exhibits give mobile readers a title and a way into the evidence", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 850 });
+  for (const route of ["/atlases/pathogen/", "/atlases/maritime/"]) {
+    await page.goto(route);
+    const title = await page.locator("h1").boundingBox();
+    const map = await page.locator("#map").boundingBox();
+    expect(title.y + title.height).toBeLessThan(Math.min(map.y, 390));
+  }
+  await page.getByRole("link", { name: /Explore the ship cutaway/ }).click();
+  await expect(page.locator("#ship-reveal")).toHaveAttribute("open", "");
+  await expect(page.locator("#ship-reveal > summary")).toBeFocused();
+  await expect(page.locator("#ship-svg")).toBeVisible();
+
+  for (const route of ["/atlases/viking/", "/atlases/revolutionary-war/"]) {
+    await page.goto(route);
+    await page.getByRole("link", { name: /Read the records and sources/ }).click();
+    await expect(page).toHaveURL(/#complete-records$/);
+    await expect(page.locator("#complete-records .archive-record").first()).toBeInViewport();
+  }
+
+  await page.goto("/tools/histsearch/");
+  await page.getByRole("navigation", { name: "Browse dossiers" })
+    .getByRole("link", { name: "Viking paleodemography" }).click();
+  await expect(page.locator("#dossier-filter")).toHaveValue("viking-paleodemography");
+  await expect(page.locator("#viking-paleodemography h2")).toBeInViewport();
+});
