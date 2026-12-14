@@ -612,9 +612,6 @@ a {
   #scenario-bar {
     grid-template-columns: 1fr;
   }
-  #scenario-bar .atlas-picker:nth-of-type(5) {
-    grid-column: span 1;
-  }
   #atlas-controls {
     justify-content: flex-start;
     align-items: center;
@@ -694,6 +691,20 @@ body {
 }
 #scenario-bar .atlas-picker:has(#pathogen-select) {
   grid-column: span 2;
+}
+.pathogen-filters {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--border);
+}
+.pathogen-filters summary {
+  min-height: 44px;
+  padding: 12px 0;
+  cursor: pointer;
+}
+.pathogen-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
 }
 #atlas-controls {
   display: flex;
@@ -849,7 +860,8 @@ body {
   #chrome {
     padding: 22px 18px;
   }
-  #scenario-bar {
+  #scenario-bar,
+  .pathogen-filter-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   #map {

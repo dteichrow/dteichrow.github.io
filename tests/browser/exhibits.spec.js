@@ -413,6 +413,12 @@ test("map exhibits give mobile readers a title and a way into the evidence", asy
     const title = await page.locator("h1").boundingBox();
     const map = await page.locator("#map").boundingBox();
     expect(title.y + title.height).toBeLessThan(Math.min(map.y, 390));
+    if (route === "/atlases/pathogen/") {
+      const facets = page.locator(".pathogen-filters");
+      await expect(facets.locator("#category-select")).toBeHidden();
+      await facets.getByText("Filter pathogen profiles").click();
+      await expect(facets.locator("#category-select")).toBeVisible();
+    }
   }
   await page.getByRole("link", { name: /Explore the ship cutaway/ }).click();
   await expect(page.locator("#ship-reveal")).toHaveAttribute("open", "");
