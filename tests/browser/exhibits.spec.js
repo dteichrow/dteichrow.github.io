@@ -455,7 +455,8 @@ test("guided comparisons for all three paths restore the chosen event pair", asy
   }
 });
 
-test("pathogen map marker opens its dated claim and source", async ({ page }) => {
+test("pathogen map marker opens a readable dated claim on mobile", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 850 });
   await page.goto("/atlases/pathogen/");
   await page.locator("#map-mode-select").selectOption("routes");
   await page.locator('#map [title="Viking Age northern Europe evidence"]').click();
@@ -463,6 +464,11 @@ test("pathogen map marker opens its dated claim and source", async ({ page }) =>
   await expect(popup).toContainText(/600.1050/);
   await expect(popup).toContainText("Origin confidence");
   await expect(popup.locator(".popup-sources a").first()).toHaveAttribute("href", /https?:/);
+  await expect.poll(async () => {
+    const map = await page.locator("#map").boundingBox();
+    const box = await popup.boundingBox();
+    return Boolean(map && box && box.y >= map.y && box.y + box.height <= map.y + map.height);
+  }).toBe(true);
 });
 
 test("cutaway case opens a static maritime map station", async ({ page }) => {

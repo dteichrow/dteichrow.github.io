@@ -1325,6 +1325,13 @@ function geographyBounds(layer) {
   return null;
 }
 
+const evidencePopupOptions = {
+  maxWidth: 280,
+  maxHeight: 185,
+  keepInView: true,
+  autoPanPadding: [12, 12],
+};
+
 function mapEvidencePopup(title, claim, entry, label, { origin = false } = {}) {
   const period = claim.date_or_era || claim.time_period;
   const metadata = [
@@ -1381,7 +1388,7 @@ function drawGeographyLayer(layer, color, entry) {
   }
   mapLayer.bindPopup(mapEvidencePopup(
     layer.label || geographyLabel(layer), layer, entry, geographyLabel(layer),
-  ));
+  ), evidencePopupOptions);
   currentFeatureGroup.addLayer(mapLayer);
   geographyLayers.push(mapLayer);
 }
@@ -1405,7 +1412,7 @@ function drawEntry(entry) {
     });
     originMarker.bindPopup(mapEvidencePopup(
       entry.origin_claim.label || entry.name, entry.origin_claim, entry, "Origin claim", { origin: true },
-    ));
+    ), evidencePopupOptions);
     currentFeatureGroup.addLayer(originMarker);
   }
 
@@ -1431,7 +1438,7 @@ function drawEntry(entry) {
       layer.bindPopup(mapEvidencePopup(
         `${route.from_label || "Origin"} to ${route.to_label || "Destination"}`,
         route, entry, route.route_type || "Route",
-      ));
+      ), evidencePopupOptions);
       currentFeatureGroup.addLayer(layer);
       routeLayers.push(layer);
       routeLayerById.set(route.route_id, layer);
@@ -1443,7 +1450,7 @@ function drawEntry(entry) {
       });
       endpoint.bindPopup(mapEvidencePopup(
         route.to_label || "Route endpoint", route, entry, route.route_type || "Route",
-      ));
+      ), evidencePopupOptions);
       currentFeatureGroup.addLayer(endpoint);
       endpointMarkers.push(endpoint);
     });
