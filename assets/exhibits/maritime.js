@@ -14,21 +14,12 @@ const COLORS = {
 
 const map = L.map("map", {
   center: [22, -43],
-  zoom: 4,
+  zoom: document.getElementById("map").clientWidth < 650 ? 2 : 3,
   zoomControl: false,
   attributionControl: false,
 });
 
-const tileOptions = {
-  attribution: "Natural Earth",
-  subdomains: "abcd",
-  maxZoom: 19,
-};
-const labelTileOptions = {
-  subdomains: "abcd",
-  maxZoom: 19,
-  opacity: 0.58,
-};
+EOEMaps.enablePageScroll(map);
 const darkBaseLayer = EOEMaps.createBaseLayer("dark");
 const darkLabelLayer = EOEMaps.createLabelLayer("dark");
 const lightBaseLayer = EOEMaps.createBaseLayer("light");
@@ -38,8 +29,7 @@ darkLabelLayer.addTo(map);
 L.control.zoom({ position: "bottomright" }).addTo(map);
 L.control
   .attribution({ position: "bottomleft", prefix: false })
-  .addTo(map)
-  .addAttribution("Natural Earth");
+  .addTo(map);
 
 const atlas = window.MARITIME_DISEASE_ATLAS_GEOJSON;
 const scenarios = window.MARITIME_DISEASE_SCENARIOS;
@@ -122,7 +112,28 @@ let soundDesign = null;
 let isSoundEnabled = false;
 let soundUnsupported = false;
 let currentSoundProfile = { scene: "idle", cue: null };
-let publicLayoutFrame = null;
+const stationPicker = document.getElementById("presentation-station");
+for (const button of document.querySelectorAll(".scenario-btn")) {
+  stationPicker.add(new Option(button.textContent, button.dataset.scenario));
+}
+stationPicker.add(new Option("Stop and reset", "reset"));
+stationPicker.onchange = () => {
+  const station = stationPicker.value;
+  if (station === "reset" || !station) return resetAtlas();
+  if (station === "tour") return playTour();
+  ++tourToken;
+  setTourRunning(false);
+  playScenario(station);
+};
+// In reading mode keep each illustration next to its explanation. The
+// recording layout uses fixed overlays outside the scrolling story panel.
+function placeIllustrations() {
+  const parent = isRecordingMode
+    ? document.body
+    : document.getElementById("station-illustrations");
+  for (const id of ["context-card", "mechanism-card", "plot-card"])
+    parent.append(document.getElementById(id));
+}
 
 function audioContextClass() {
   return window.AudioContext || window.webkitAudioContext || null;
@@ -1430,6 +1441,7 @@ function renderSourceCatalog() {
 }
 
 function setSourcesOpen(nextValue) {
+  const wasOpen = document.documentElement.classList.contains("sources-open");
   document.documentElement.classList.toggle("sources-open", nextValue);
   document
     .getElementById("sources-drawer")
@@ -1438,41 +1450,10 @@ function setSourcesOpen(nextValue) {
   const button = document.getElementById("sources-btn");
   button.classList.toggle("active", nextValue);
   button.setAttribute("aria-expanded", String(nextValue));
-}
-
-function updatePublicExhibitLayout() {
-  if (publicLayoutFrame) cancelAnimationFrame(publicLayoutFrame);
-  publicLayoutFrame = requestAnimationFrame(() => {
-    publicLayoutFrame = null;
-    const root = document.documentElement;
-    const chrome = document.getElementById("chrome");
-    if (
-      !chrome ||
-      root.classList.contains("recording-mode") ||
-      root.classList.contains("youtube-mode")
-    ) {
-      root.style.removeProperty("--atlas-public-chrome-bottom");
-      return;
-    }
-    root.style.setProperty(
-      "--atlas-public-chrome-bottom",
-      `${Math.ceil(chrome.getBoundingClientRect().bottom)}px`,
-    );
-  });
-}
-
-function initPublicExhibitLayout() {
-  const chrome = document.getElementById("chrome");
-  if (window.ResizeObserver && chrome) {
-    new ResizeObserver(updatePublicExhibitLayout).observe(chrome);
-  }
-  window.addEventListener("resize", updatePublicExhibitLayout, {
-    passive: true,
-  });
-  if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(updatePublicExhibitLayout).catch(() => {});
-  }
-  updatePublicExhibitLayout();
+  if (nextValue) {
+    document.getElementById("sources-drawer").scrollTop = 0;
+    document.getElementById("sources-close-btn").focus({ preventScroll: true });
+  } else if (wasOpen) button.focus({ preventScroll: true });
 }
 
 function setRecordingMode(nextValue) {
@@ -1481,8 +1462,9 @@ function setRecordingMode(nextValue) {
   const button = document.getElementById("recording-btn");
   button.classList.toggle("active", isRecordingMode);
   button.setAttribute("aria-pressed", String(isRecordingMode));
+  button.setAttribute("aria-label", isRecordingMode ? "Exit presentation" : "Presentation mode");
   button.textContent = isRecordingMode
-    ? "Exit Presentation"
+    ? "Exit"
     : "Presentation Mode";
   if (isRecordingMode) setSourcesOpen(false);
 
@@ -1500,12 +1482,15 @@ function setRecordingMode(nextValue) {
 
   if (geoLayer) geoLayer.bringToFront();
   if (activePulse) activePulse.addTo(map);
+  placeIllustrations();
   map.invalidateSize();
-  updatePublicExhibitLayout();
 }
 
 function setPresentationMode(nextValue) {
   setRecordingMode(nextValue);
+  if (!nextValue) {
+    EOE.setState({ video: null, recording: null, record: null, youtube: null, yt: null });
+  }
 }
 
 function setYouTubeMode(nextValue) {
@@ -1517,7 +1502,6 @@ function setYouTubeMode(nextValue) {
       ? "YouTube guided tour | The Edge of Epidemiology"
       : "The Edge of Epidemiology";
   }
-  updatePublicExhibitLayout();
 }
 
 function setScenarioPlaying(nextValue) {
@@ -1527,6 +1511,7 @@ function setScenarioPlaying(nextValue) {
 function setTourRunning(nextValue) {
   isTourRunning = nextValue;
   const button = document.getElementById("tour-btn");
+  if (!isTourRunning && stationPicker.value === "tour") stationPicker.value = "";
   document.documentElement.classList.toggle("tour-running", isTourRunning);
   button.classList.toggle("active", isTourRunning);
   button.setAttribute("aria-pressed", String(isTourRunning));
@@ -1537,38 +1522,26 @@ function scaledMs(ms) {
   return Math.max(500, Math.round(ms * durationScale));
 }
 
-function scenarioOverviewFitOptions(duration = 1) {
-  if (isRecordingMode) {
-    return {
-      paddingTopLeft: [90, 130],
-      paddingBottomRight: [100, 320],
-      animate: true,
-      duration,
-    };
+function routeFitOptions(duration = 1, overview = false) {
+  const { x, y } = map.getSize();
+  const animate = !EOE.reducedMotion();
+  // No sidebar covers the reading map. Capture mode alone overlays the scene.
+  if (!isYouTubeMode) {
+    return { padding: [Math.min(42, x * 0.09), Math.min(46, y * 0.12)], maxZoom: 7, duration, animate };
   }
   return {
-    paddingTopLeft: [450, 135],
-    paddingBottomRight: [70, 70],
-    animate: true,
-    duration,
+    paddingTopLeft: [Math.min(90, x * 0.12), Math.min(130, y * 0.16)],
+    paddingBottomRight: [Math.min(overview ? 100 : 560, x * 0.4), Math.min(overview ? 320 : 380, y * 0.42)],
+    duration, animate,
   };
 }
 
-function routeFitOptions(duration = 1.45) {
-  if (isRecordingMode) {
-    return {
-      paddingTopLeft: [90, 130],
-      paddingBottomRight: [560, 380],
-      animate: true,
-      duration,
-    };
+function showMap() {
+  if (!isRecordingMode) {
+    const target = map.getContainer();
+    target.focus({ preventScroll: true });
+    target.scrollIntoView({ block: "start" });
   }
-  return {
-    paddingTopLeft: [460, 130],
-    paddingBottomRight: [120, 120],
-    animate: true,
-    duration,
-  };
 }
 
 function featureColor(feature) {
@@ -1714,6 +1687,7 @@ function evidenceHtml(item) {
 }
 
 function setStory(kicker, title, copy, color, evidenceItem = null) {
+  if (isRecordingMode) document.getElementById("story-panel").scrollTop = 0;
   document.getElementById("story-kicker").textContent = kicker;
   document.getElementById("story-title").textContent = title;
   document.getElementById("story-copy").textContent = copy;
@@ -1748,7 +1722,7 @@ function optionLabel(value) {
 function populateModuleFilter(id, values) {
   const select = document.getElementById(id);
   if (!select) return;
-  select.innerHTML = [`<option value="all">All</option>`]
+  select.innerHTML = [`<option value="">All</option>`]
     .concat(
       uniqueSorted(values).map(
         (value) =>
@@ -1785,14 +1759,14 @@ function initModuleFilters() {
   );
   document.querySelectorAll(".module-filters select").forEach((select) => {
     const value = queryParams.get(select.id);
-    if (value) select.value = value;
+    if (value && [...select.options].some((option) => option.value === value)) select.value = value;
     select.addEventListener("change", renderModuleBrowser);
   });
 }
 
 function selectedFilter(id) {
   const element = document.getElementById(id);
-  return element ? element.value : "all";
+  return element?.value || "all";
 }
 
 function moduleContains(module, values, selected) {
@@ -1911,6 +1885,7 @@ function initModuleBrowser() {
     ++tourToken;
     setTourRunning(false);
     playScenario(button.dataset.scenario);
+    showMap();
   });
 }
 
@@ -2054,6 +2029,7 @@ function showMechanism(step, color) {
   );
   document.getElementById("mechanism-title").textContent = step.title;
   document.getElementById("mechanism-copy").textContent = step.copy;
+  card.scrollTop = 0;
   card.classList.add("open");
 }
 
@@ -2095,6 +2071,7 @@ function showContextArt(art, cinemaArt = art, durationMs = null) {
     art.kicker || "Context art";
   document.getElementById("context-title").textContent = art.title;
   document.getElementById("context-credit").textContent = art.credit || "";
+  card.scrollTop = 0;
   card.classList.add("open");
   showCinemaBackdrop(cinemaArt || art, durationMs);
 }
@@ -2346,6 +2323,7 @@ function showPlot(step, color) {
   document.getElementById("plot-note").textContent =
     step.note ||
     "Simulated model for narration. Measured historical transmission estimates would need voyage-specific source data.";
+  card.scrollTop = 0;
   card.classList.add("open");
 }
 
@@ -2406,6 +2384,7 @@ function updatePauseButton() {
   const videoButton = document.getElementById("video-pause-btn");
   const videoLabel = document.getElementById("video-pause-label");
   button.textContent = isPaused ? "Resume" : "Pause";
+  document.getElementById("station-pause").textContent = button.textContent;
   button.classList.toggle("active", isPaused);
   button.setAttribute("aria-pressed", String(isPaused));
   button.setAttribute("aria-disabled", String(!activeScenario));
@@ -2487,6 +2466,7 @@ async function playScenario(id) {
   document.getElementById("map").setAttribute("aria-label", "Maritime routes map");
   const scenario = scenarios[id];
   if (!scenario) return;
+  stationPicker.value = isTourRunning ? "tour" : id;
   const token = ++runToken;
   activeScenario = id;
   setScenarioPlaying(true);
@@ -2516,13 +2496,14 @@ async function playScenario(id) {
   );
   map.fitBounds(
     boundsForFeatureIds(scenario.featureIds),
-    scenarioOverviewFitOptions(1),
+    routeFitOptions(1, true),
   );
   await pausableSleep(isRecordingMode ? scaledMs(1450) : scaledMs(900), token);
 
   for (let i = 0; i < scenario.steps.length; i++) {
     if (token !== runToken) return;
     await waitWhilePaused(token);
+    if (token !== runToken) return;
     const step = scenario.steps[i];
     renderTimeline(scenario, i);
     setStory(step.kicker, step.title, step.copy, scenario.color, step);
@@ -2547,6 +2528,7 @@ async function playScenario(id) {
       const [lon, lat] = feature.geometry.coordinates;
       map.flyTo([lat, lon], step.zoom || 6, {
         duration: isRecordingMode ? 1.15 : 1.45,
+        animate: !EOE.reducedMotion(),
       });
     }
     if (step.kind === "route") {
@@ -2608,8 +2590,10 @@ function openFeature(props) {
 }
 
 function resetAtlas() {
+  map.fire("eoe:reset");
+  stationPicker.value = "";
   document.dispatchEvent(new CustomEvent("eoe:reset"));
-  EOE.setState({ scenario: null, case: null, station: null });
+  EOE.setState({ scenario: null, case: null, station: null, tour: null, autotour: null });
   document.getElementById("map").setAttribute("aria-label", "Maritime routes map");
   document
     .querySelectorAll(".module-filters select")
@@ -2643,7 +2627,7 @@ function resetAtlas() {
     "This exhibit follows disease as an ecology of ships: ports, provisions, crowded berths, labor, violence, vectors, quarantine, and the routes that made local exposures move.",
     "#c9a84c",
   );
-  map.setView([22, -43], 4, { animate: !EOE.reducedMotion() });
+  map.setView([22, -43], map.getSize().x < 650 ? 2 : 3, { animate: false });
   updatePauseButton();
 }
 
@@ -2652,9 +2636,11 @@ document.querySelectorAll(".scenario-btn").forEach((button) => {
     ++tourToken;
     setTourRunning(false);
     playScenario(button.dataset.scenario);
+    showMap();
   });
 });
 bindPauseControl("pause-btn");
+document.getElementById("station-pause").onclick = () => setPaused(!isPaused);
 bindPauseControl("video-pause-btn");
 bindSoundControl("sound-btn");
 bindSoundControl("video-sound-btn");
@@ -2675,10 +2661,15 @@ document.getElementById("tour-btn").addEventListener("click", () => {
     return;
   }
   playTour();
+  showMap();
 });
 document
   .getElementById("recording-btn")
-  .addEventListener("click", () => setPresentationMode(!isRecordingMode));
+  .addEventListener("click", () => {
+    if (isYouTubeMode) setYouTubeMode(false);
+    setPresentationMode(!isRecordingMode);
+    document.getElementById("recording-btn").scrollIntoView({ block: "nearest" });
+  });
 document.getElementById("reset-btn").addEventListener("click", resetAtlas);
 document.addEventListener("keydown", (event) => {
   if (
@@ -2689,6 +2680,13 @@ document.addEventListener("keydown", (event) => {
     setSourcesOpen(false);
     return;
   }
+  if (event.key === "Escape" && isRecordingMode) {
+    document.getElementById("recording-btn").click();
+    document.getElementById("recording-btn").focus();
+    return;
+  }
+  if (event.target.closest("select, input, textarea") || event.ctrlKey || event.altKey || event.metaKey) return;
+  if (event.code === "Space" && event.target.closest("a, button, summary")) return;
   if (
     (event.code === "Space" || event.key.toLowerCase() === "p") &&
     activeScenario
@@ -2701,7 +2699,7 @@ document.addEventListener("keydown", (event) => {
     setSoundEnabled(!isSoundEnabled);
   }
   if (event.key.toLowerCase() === "v") {
-    setPresentationMode(!isRecordingMode);
+    document.getElementById("recording-btn").click();
   }
   if (event.key.toLowerCase() === "t") {
     if (isTourRunning) {
@@ -2777,11 +2775,12 @@ function initializeFromQuery() {
   const station = queryParams.get("station");
   if (station && Object.hasOwn(scenarios, station)) {
     const scenario = scenarios[station];
+    stationPicker.value = station;
     drawAtlas(station);
     document.getElementById("map").setAttribute("aria-label", scenario.title);
     setStory(scenario.kicker, scenario.title, scenario.summary, scenario.color, scenario);
     map.fitBounds(boundsForFeatureIds(scenario.featureIds), {
-      ...scenarioOverviewFitOptions(1),
+      ...routeFitOptions(1, true),
       animate: false,
     });
   }
@@ -2800,7 +2799,9 @@ function initializeFromQuery() {
   const shouldTour =
     queryFlag("tour", "autotour") || (shouldYouTube && !requestedScenario);
   if (shouldTour || requestedScenario) {
+    const initialToken = runToken;
     window.setTimeout(() => {
+      if (initialToken !== runToken) return;
       if (shouldTour) {
         playTour(shouldYouTube ? youtubeTourOrder() : null);
       } else if (scenarios[requestedScenario]) {
@@ -2813,7 +2814,7 @@ function initializeFromQuery() {
 drawAtlas();
 initModuleBrowser();
 renderSourceCatalog();
-initPublicExhibitLayout();
+placeIllustrations();
 updatePauseButton();
 updateSoundButton();
 document.addEventListener("pointerdown", resumeArmedSoundFromGesture, true);

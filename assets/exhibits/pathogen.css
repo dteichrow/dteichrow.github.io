@@ -936,3 +936,22 @@ body {
   background: transparent;
   text-decoration: underline;
 }
+
+#atlas-controls {
+  grid-column: 1 / -1;
+  justify-content: flex-start;
+}
+#scenario-bar { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#scenario-bar .atlas-picker { align-self: start; }
+#story-panel, #evidence-panel { min-width: 0; margin: 0; overflow-wrap: anywhere; }
+#scenario-bar .atlas-search::placeholder { color: #c7c8d0; }
+#scenario-bar .atlas-select { background-color: #30313a; }
+@media (max-width: 700px) {
+  #scenario-bar, .pathogen-filter-grid { grid-template-columns: minmax(0, 1fr); }
+  #scenario-bar .atlas-picker:has(#pathogen-select) { grid-column: auto; }
+  #atlas-controls { display: grid; grid-template-columns: 1fr 1fr; }
+  #atlas-controls button { padding-inline: 4px; }
+}
+@media (max-height: 600px) {
+  #map { height: clamp(306px, 82svh, 470px); min-height: 0; position: relative; top: auto; }
+}

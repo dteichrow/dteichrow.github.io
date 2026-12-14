@@ -42,7 +42,7 @@ input {
   min-height: 44px;
   border: 1px solid #8e8f9b;
   color: #414b82;
-  background: #fffdf7;
+  background-color: #fffdf7;
   padding: 9px 12px;
   border-radius: 0;
 }
@@ -292,14 +292,26 @@ dd {
   padding-top: 35px;
 }
 .presentation-mode #record-map {
-  height: 70vh;
+  height: min(70vh, 560px);
 }
 .tour-control {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-bottom: 15px;
 }
-.tour-control button {
-  margin-right: 8px;
-  font-size: 12px;
+.tour-control button { font-size: 14px; }
+.presentation-mode .tour-control {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  padding-block: 8px;
+  background: #f6f1e4;
+}
+@media (max-width: 600px) {
+  .tour-control { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tour-control button { padding: 7px; }
+  .presentation-mode #record-map { height: min(42svh, 320px); }
 }
 .leaflet-popup-content {
   font:
@@ -355,6 +367,7 @@ dd {
     grid-template-columns: 1fr;
   }
   .record-controls {
+    grid-template-columns: 1fr;
     gap: 12px;
   }
   h1 {
@@ -423,4 +436,16 @@ dd {
 }
 .sample-periods li {
   margin-bottom: .6rem;
+}
+
+.record-controls label,
+.record-controls input { min-width: 0; }
+.record-controls select { font-size: 16px; }
+@media (any-pointer: coarse) {
+  .record-pin::before {
+    content: "";
+    position: absolute;
+    inset: -9px;
+    border-radius: 50%;
+  }
 }

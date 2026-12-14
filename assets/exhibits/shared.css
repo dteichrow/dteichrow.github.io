@@ -230,3 +230,66 @@ summary {
   text-decoration: underline !important;
 }
 .eoe-skip:not(:focus) {clip-path:inset(50%);width:1px;height:1px;padding:0;overflow:hidden}
+
+/* Native macOS/WebKit menus can ignore min-height until appearance is reset. */
+body select:not([multiple]) {
+  -webkit-appearance: none;
+  appearance: none;
+  min-width: 0;
+  min-height: 44px;
+  padding-right: 2rem;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-size: 5px 5px;
+  background-position: right 17px center, right 12px center;
+  background-repeat: no-repeat;
+  /* WebKit otherwise includes the full option text in page scrollWidth. */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (max-width: 1024px), (any-pointer: coarse) {
+  body select:not([multiple]), body input[type="search"] {
+    font-size: 16px;
+    min-height: 44px;
+  }
+  .eoe-exhibit-nav nav a { min-height: 44px; }
+}
+@media (forced-colors: active) {
+  body select:not([multiple]) { appearance: auto; background-image: none; }
+}
+
+/* Leave the page scrollable when a full-width map is under a finger. */
+.leaflet-container .map-pan-toggle {
+  color: #202127;
+  background: #fffdf7;
+  font: 600 14px Arial, sans-serif;
+  padding: 8px 12px;
+  border: 1px solid #555561;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.leaflet-container .map-pan-toggle[aria-pressed="true"] {
+  background: #414b82;
+  color: white;
+}
+.leaflet-container:has(.leaflet-popup) .map-pan-toggle { visibility: hidden; }
+.leaflet-container .leaflet-popup-content {
+  max-width: calc(100vw - 88px);
+  overflow-wrap: anywhere;
+  overscroll-behavior: contain;
+}
+.leaflet-container a.leaflet-popup-close-button {
+  width: 38px;
+  height: 38px;
+  font: 24px/38px Arial, sans-serif;
+  color: #fffdf7;
+  background: #202127;
+  border-radius: 50%;
+}
+.leaflet-container .leaflet-popup-content-wrapper { padding-right: 10px; }
+.leaflet-container .leaflet-control-attribution {
+  max-width: min(400px, calc(100vw - 65px));
+}
+@media (any-pointer: coarse) {
+  .leaflet-touch .leaflet-bar a { width: 42px; height: 42px; line-height: 42px; }
+}

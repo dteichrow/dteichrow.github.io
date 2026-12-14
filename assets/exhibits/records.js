@@ -25,18 +25,18 @@ period.value = params.get("period") || params.get("chapter") || "";
 category.value = params.get("category") || "";
 try {
   map = L.map("record-map", {
-    scrollWheelZoom: false,
     zoomControl: true,
     attributionControl: true,
     preferCanvas: true,
   });
+  EOEMaps.enablePageScroll(map);
   EOEMaps.createBaseLayer().addTo(map);
   EOEMaps.createLabelLayer().addTo(map);
 } catch (error) {
   document.getElementById("record-map").innerHTML =
     '<p style="color:white;padding:30px">The map is unavailable. Select any record from the list below; its evidence and sources are still available.</p>';
 }
-function select(id, { focus = false, update = true } = {}) {
+function select(id, { focus = false, update = true, pan = true } = {}) {
   const record = records.find((r) => r.id === id) || records[0];
   selected = record.id;
   document.getElementById("selected-title").textContent = record.name;
@@ -60,7 +60,7 @@ function select(id, { focus = false, update = true } = {}) {
       );
     }
   }
-  if (map)
+  if (map && pan)
     map.panTo([record.lat, record.lon], { animate: !EOE.reducedMotion() });
   if (focus) {
     const title = document.getElementById("selected-title");
@@ -131,7 +131,7 @@ function render({ fit = false } = {}) {
     category: category.value,
   });
   if (visible.length && !visible.some((r) => r.id === selected))
-    select(visible[0].id);
+    select(visible[0].id, { pan: !fit });
   document
     .querySelectorAll("[data-chapter]")
     .forEach((b) =>
@@ -160,6 +160,7 @@ document.querySelectorAll("[data-chapter]").forEach(
     }),
 );
 function reset() {
+  map?.fire("eoe:reset");
   clearTimeout(tourTimer);
   tourTimer = null;
   const playButton = document.getElementById("sequence-play");
@@ -171,13 +172,13 @@ function reset() {
   if (kind === "viking") document.getElementById("comparison").hidden = true;
   selected = records[0].id;
   render({ fit: true });
-  select(selected);
+  select(selected, { pan: false });
 }
 document.getElementById("record-reset").onclick = reset;
 const requested = params.get(stateKey) || params.get("selected");
 selected = records.some((r) => r.id === requested) ? requested : records[0].id;
 render({ fit: true });
-select(selected);
+select(selected, { pan: Boolean(requested) });
 EOE.utilities(document.getElementById("record-utilities"));
 document.querySelectorAll("[data-open-record]").forEach((link) => {
   link.addEventListener("click", (event) => {
@@ -214,7 +215,7 @@ if (kind === "viking") {
   controls.className = "tour-control";
   controls.innerHTML =
     '<button type="button" id="sequence-prev">Previous event</button><button type="button" id="sequence-next">Next event</button><button type="button" id="sequence-play">Play sequence</button><button type="button" id="sequence-presentation">Presentation</button>';
-  document.getElementById("record-utilities").prepend(controls);
+  document.querySelector(".record-workspace").before(controls);
   const step = (direction) => {
     const index = records.findIndex((r) => r.id === selected);
     select(records[(index + direction + records.length) % records.length].id);
@@ -234,8 +235,12 @@ if (kind === "viking") {
     tourTimer = setTimeout(tick, 10000);
   };
   const presentation = () => {
-    document.body.classList.toggle("presentation-mode");
+    const active = document.body.classList.toggle("presentation-mode");
+    document.getElementById("sequence-presentation").textContent = active
+      ? "Exit presentation" : "Presentation";
     map?.invalidateSize();
+    if (active) controls.scrollIntoView();
+    else controls.scrollIntoView({ block: "nearest" });
   };
   document.getElementById("sequence-prev").onclick = () => step(-1);
   document.getElementById("sequence-next").onclick = () => step(1);
@@ -246,10 +251,8 @@ if (kind === "viking") {
   window.playYouTubeTour = play;
   document.addEventListener("keydown", (event) => {
     if (["INPUT", "SELECT", "TEXTAREA"].includes(event.target.tagName)) return;
-    if (event.key === "Escape") {
-      document.body.classList.remove("presentation-mode");
-      map?.invalidateSize();
-    }
+    if (event.key === "Escape" && document.body.classList.contains("presentation-mode"))
+      presentation();
     if (event.key === "ArrowRight") step(1);
     if (event.key === "ArrowLeft") step(-1);
   });
