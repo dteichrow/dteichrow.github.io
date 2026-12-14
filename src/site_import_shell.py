@@ -35,6 +35,31 @@ body { padding-top:0 !important; margin:0; background:#f6f1e4 !important; color:
 .newsdesk-hub-links .newsdesk-link-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:0 24px; margin-top:16px; }
 .newsdesk-hub-links .newsdesk-link-grid a { display:block; padding:12px 0; border-top:1px solid #c8c6ba; color:#414b82; font-weight:700; text-decoration-thickness:1px; text-underline-offset:.18em; }
 .newsdesk-hub-links .newsdesk-link-grid a:hover,.newsdesk-hub-links .newsdesk-link-grid a:focus-visible { color:#b84a3e; }
+/* Archived briefings include several generations of grids and long source names. */
+.page { overflow-wrap:anywhere; }
+.page :is(.stack,.panel,.reader-view,.briefing-stack,.lead-rail-grid,.story-filter-grid,.filter-group) { min-width:0; }
+.page .filter-group { grid-template-columns:minmax(0,1fr); }
+.page :is(.filter-input,.filter-select,.search-input) { min-width:0; width:100%; max-width:100%; box-sizing:border-box; }
+.page select:not([multiple]) {
+ -webkit-appearance:none; appearance:none; min-width:0; max-width:100%; min-height:44px;
+ padding-right:2rem; overflow:hidden; text-overflow:ellipsis;
+ background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);
+ background-size:5px 5px; background-position:right 17px center,right 12px center; background-repeat:no-repeat;
+}
+@media (forced-colors:active) {
+ .page select:not([multiple]) { appearance:auto; background-image:none; }
+}
+@media (max-width:1024px), (any-pointer:coarse) {
+  .page :is(.filter-input,.filter-select,.search-input,.sort-select) { font-size:16px; min-height:44px; }
+  .page :is(.filter-chip,.view-button) { min-height:44px; }
+}
+@media (max-width:760px) {
+  .page :is(.chip-row,.view-switcher) { flex-wrap:wrap; overflow:visible; }
+  .page :is(.filter-chip,.view-button) { white-space:normal; max-width:100%; }
+}
+@media (max-width:480px) {
+  .page .brand-row { flex-direction:column; align-items:start; }
+}
 @media(max-width:800px) {
  .eoe-shell-nav-inner { align-items:flex-start; flex-direction:column; gap:14px; padding:16px 5vw; }
  .eoe-shell-links { gap:4px 20px; }
