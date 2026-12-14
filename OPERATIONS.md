@@ -58,7 +58,7 @@ Browser verification covers 390, 768, and 1440 pixel viewports, all six exhibit 
 
 ### Device checks
 
-The regular Chromium gate also runs `tests/browser/devices.spec.js`. It opens the Timeline filters, comparison, and saved event, rotates the Pathogen popup, scrolls the Maritime sources, resets filtered cases, and checks the presentation toolbar in portrait and landscape. It checks the two record atlases and Histsearch with selections active. A 320×568 viewport catches narrow screens, 844×390 and 932×430 cover landscape, 820×1180 covers tablets, and 1280×720 covers short laptops.
+The regular Chromium gate also runs `tests/browser/devices.spec.js`. It opens the Timeline filters, comparison, and saved event, rotates the Pathogen popup, scrolls the Maritime sources, resets filtered cases, and checks the presentation toolbar in portrait and landscape. It rotates the open 3D ship at triple pixel density and checks that the canvas resizes, the decks stay separated, and the selected space stays open without browser errors. It checks the two record atlases and Histsearch with selections active. A 320×568 viewport catches narrow screens, 844×390 and 932×430 cover landscape, 820×1180 covers tablets, and 1280×720 covers short laptops.
 
 Run this subset against the existing preview in the other two engines before shipping layout changes.
 

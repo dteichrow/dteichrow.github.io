@@ -179,9 +179,11 @@ export function createShip(container, onSelect) {
     parts.get("ventilation").group.position.y = separation * 1.8;
     renderer.render(scene, camera);
   }
+  let renderedWidth = 0;
   function resize() {
     const width = container.clientWidth;
-    if (!width) return; // Closed or hidden after switching views.
+    if (!width || width === renderedWidth) return;
+    renderedWidth = width;
     renderer.setSize(width, Math.max(300, Math.min(560, width * 0.64)));
     camera.aspect = renderer.domElement.width / renderer.domElement.height;
     // Maintain the horizontal field of view on narrow portrait screens.
@@ -258,7 +260,15 @@ export function createShip(container, onSelect) {
     document.getElementById("ship-status").textContent =
       "The illustrated cutaway remains available after the 3D context was interrupted.";
   });
-  new ResizeObserver(resize).observe(container);
+  // Setting canvas height changes the observed box. Wait until the next
+  // frame and ignore height-only notifications from our own resize.
+  let resizeFrame;
+  const observer = new ResizeObserver(() => {
+    cancelAnimationFrame(resizeFrame);
+    if (container.clientWidth !== renderedWidth)
+      resizeFrame = requestAnimationFrame(resize);
+  });
+  observer.observe(container);
   resize();
   return {
     select,
@@ -273,6 +283,8 @@ export function createShip(container, onSelect) {
       render();
     },
     dispose() {
+      observer.disconnect();
+      cancelAnimationFrame(resizeFrame);
       renderer.dispose();
       scene.traverse((o) => {
         o.geometry?.dispose();

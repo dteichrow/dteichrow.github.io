@@ -160,6 +160,45 @@ test.describe("small screens and rotation", () => {
     await expect(cases).toHaveCount(total);
   });
 
+  test.describe("high-resolution ship cutaway", () => {
+    test.use({ deviceScaleFactor: 3 });
+
+    test("the separated decks resize after rotation without a resize loop", async ({
+      page,
+    }) => {
+      const portrait = { width: 390, height: 664 };
+      const landscape = { width: 750, height: 340 };
+      await page.setViewportSize(portrait);
+      await page.goto("/atlases/maritime/");
+      await page.locator("[data-open-cutaway]").tap();
+      await page.locator("#ship-3d-toggle").tap();
+      const canvas = page.locator("#ship-3d-stage canvas");
+      await expect(canvas).toBeVisible();
+      await page.locator("[data-explode]").tap();
+      await page.locator("[data-space=water]").tap();
+      await page.locator("#ship-cases summary").first().tap();
+      for (const size of [landscape, portrait, tablet, laptop, portrait]) {
+        await fits(page, size);
+        await expect
+          .poll(() =>
+            canvas.evaluate((el) => {
+              const width = el.parentElement.clientWidth;
+              return (
+                width > 0 && el.width === width * Math.min(devicePixelRatio, 2)
+              );
+            }),
+          )
+          .toBe(true);
+        await expect(page.locator("[data-separation]")).toHaveValue("100");
+        await expect(page.locator("#ship-detail-title")).toHaveText(
+          "Water storage",
+        );
+      }
+      await page.locator("#ship-reset").tap();
+      await expect(page.locator("[data-separation]")).toHaveValue("0");
+    });
+  });
+
   test("a selected site, campaign and dossier survive rotation", async ({
     page,
   }) => {
