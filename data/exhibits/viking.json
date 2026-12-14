@@ -11,6 +11,11 @@
       "category": "Osteology",
       "sample_size": 943,
       "sample_unit": "adult skeletons across three periods",
+      "sample_periods": [
+        {"period": "Viking Age", "dates": "AD 800–1050", "n": 51, "censored": 23},
+        {"period": "Late medieval", "dates": "AD 1225–1536", "n": 693, "censored": 62},
+        {"period": "Post-medieval", "dates": "AD 1536–1805", "n": 199, "censored": 13}
+      ],
       "finding": "The study compares adult age-at-death patterns across Viking, medieval, and post-medieval cemetery samples.",
       "limitations": "943 is the combined sample, not the Viking-only denominator. Adult skeletal mean age at death is not life expectancy at birth. Burial selection, age estimation, and changing population structure matter.",
       "source_ids": ["ribe"],

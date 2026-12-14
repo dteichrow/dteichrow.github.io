@@ -396,3 +396,31 @@ dd {
     break-inside: avoid;
   }
 }
+
+.campaign-chronology {
+  margin-bottom: 2rem;
+  border-block: 1px solid #c9c5b8;
+  padding-block: .75rem;
+}
+.campaign-chronology summary {
+  min-height: 44px;
+  display: list-item;
+  align-content: center;
+  cursor: pointer;
+}
+.campaign-chronology ol {
+  padding-inline-start: 1.25rem;
+}
+.campaign-chronology li {
+  border-bottom: 1px solid #c9c5b8;
+  padding-block: .5rem;
+}
+.campaign-chronology h4 {
+  margin-block: .35rem .75rem;
+}
+.sample-periods {
+  padding-inline-start: 1.1rem;
+}
+.sample-periods li {
+  margin-bottom: .6rem;
+}

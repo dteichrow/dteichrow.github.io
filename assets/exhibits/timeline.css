@@ -1283,3 +1283,27 @@ select {
     display: none;
   }
 }
+
+#guided-comparisons {
+  list-style: none;
+  margin: 0 auto 1rem;
+  padding: 0 1rem;
+  max-width: var(--max);
+  color: var(--ink);
+}
+#guided-comparisons li {
+  border-bottom: 1px solid #c9c5b8;
+  padding-block: .5rem;
+}
+#guided-comparisons button {
+  min-height: 44px;
+  text-align: left;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+#guided-comparisons p {
+  margin: 0 0 .5rem;
+}

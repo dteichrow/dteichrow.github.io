@@ -2483,7 +2483,8 @@ function bindPauseControl(id) {
 }
 
 async function playScenario(id) {
-  EOE.setState({ scenario: id });
+  EOE.setState({ scenario: id, station: null });
+  document.getElementById("map").setAttribute("aria-label", "Maritime routes map");
   const scenario = scenarios[id];
   if (!scenario) return;
   const token = ++runToken;
@@ -2608,7 +2609,8 @@ function openFeature(props) {
 
 function resetAtlas() {
   document.dispatchEvent(new CustomEvent("eoe:reset"));
-  EOE.setState({ scenario: null, case: null });
+  EOE.setState({ scenario: null, case: null, station: null });
+  document.getElementById("map").setAttribute("aria-label", "Maritime routes map");
   document
     .querySelectorAll(".module-filters select")
     .forEach((select) => (select.value = ""));
@@ -2772,6 +2774,17 @@ function queryFlag(...names) {
 }
 
 function initializeFromQuery() {
+  const station = queryParams.get("station");
+  if (station && Object.hasOwn(scenarios, station)) {
+    const scenario = scenarios[station];
+    drawAtlas(station);
+    document.getElementById("map").setAttribute("aria-label", scenario.title);
+    setStory(scenario.kicker, scenario.title, scenario.summary, scenario.color, scenario);
+    map.fitBounds(boundsForFeatureIds(scenario.featureIds), {
+      ...scenarioOverviewFitOptions(1),
+      animate: false,
+    });
+  }
   const requestedScenario = queryParams.get("scenario");
   const shouldYouTube = queryFlag("youtube", "yt");
   if (shouldYouTube) {

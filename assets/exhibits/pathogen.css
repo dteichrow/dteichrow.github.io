@@ -926,3 +926,13 @@ body {
 .profile-fold > div {
   margin-top: 12px;
 }
+
+#map .popup-sources a {
+  display: block;
+  margin-top: .4rem;
+  padding: 0;
+  border: 0;
+  color: #f6f1e4;
+  background: transparent;
+  text-decoration: underline;
+}
