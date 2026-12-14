@@ -33,6 +33,10 @@
     </div>
   </section>
   <nav id="scenario-bar" aria-label="Exhibit stations">
+    <select id="presentation-station" aria-label="Choose a station or tour">
+      <option value="">Choose a station</option>
+      <option value="tour">Guided tour</option>
+    </select>
     <div class="station-group" aria-label="Vector and port ecology">
       <span class="station-group-label">Vector / port</span>
       <button class="scenario-btn" data-scenario="yellow_fever">Yellow Fever</button>
@@ -83,21 +87,26 @@
 </button>
 
 <aside id="sources-drawer" inert aria-label="Sources and credits" aria-hidden="true">
+<button id="sources-close-btn" aria-label="Close sources and credits">×</button>
   <header>
     <div>
       <h2>Sources / Credits</h2>
       <p>Evidence sources, module citations, and archival plates used in the exhibit and guided-tour presentation mode. Credits are kept local so the atlas remains usable as a standalone file.</p>
     </div>
-    <button id="sources-close-btn" aria-label="Close sources and credits">×</button>
   </header>
   <div id="sources-list"></div>
 </aside>
 
 <aside id="story-panel">
+  <div id="station-actions">
+    <button type="button" id="station-pause">Pause</button>
+    <a href="#scenario-bar">All stations ↑</a>
+  </div>
   <div id="story-kicker">Start here | Maritime disease exhibit</div>
   <h2 id="story-title">A ship was a moving disease ecosystem.</h2>
   <div id="story-copy">This exhibit follows disease as an ecology of ships: ports, provisions, crowded berths, labor, violence, vectors, quarantine, and the routes that made local exposures move.</div>
   <div id="story-evidence" aria-label="Evidence note" hidden></div>
+  <div id="station-illustrations"></div>
   <details id="exhibit-guide" class="exhibit-guide">
     <summary>How to use this exhibit</summary>
     <p>Choose a station group across the top, then use the case studies below as the cited reading layer. Guided Tour keeps the exhibit interface visible. Presentation Mode switches to the cinematic view used for recording.</p>

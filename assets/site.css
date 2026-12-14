@@ -760,7 +760,7 @@ small {
 }
 .package-detail summary {
   font-weight: 600;
-  min-height: 30px;
+  min-height: 44px;
 }
 .work-example span {
   display: block;
@@ -918,7 +918,7 @@ th {
   }
   .site-nav-link {
     font-size: 12px;
-    padding: 10px 0;
+    padding: 14px 0;
   }
   .hero {
     padding: 35px 0 26px;
@@ -1160,4 +1160,32 @@ th {
   .cv-section h2 { font-size: 16pt; }
   .cv-entry h3 { font-size: 12pt; }
   .cv-section li { break-inside: avoid; }
+}
+
+.filter-input, .filter-select {
+  min-height: 44px;
+  min-width: 0;
+  font-size: 16px;
+}
+.filter-select {
+  overflow: hidden;
+  -webkit-appearance: none;
+  appearance: none;
+  padding-right: 2rem;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-size: 5px 5px;
+  background-position: right 17px center, right 12px center;
+  background-repeat: no-repeat;
+}
+@media (forced-colors: active) {
+  .filter-select { appearance: auto; background-image: none; }
+}
+@media (max-width: 1024px), (any-pointer: coarse) {
+  .site-footer nav { row-gap: 0; }
+  .site-footer nav a, .site-nav-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
 }

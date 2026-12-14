@@ -1,5 +1,6 @@
 import { defineConfig } from "@playwright/test";
 import fs from "node:fs";
+const browserName = process.env.TEST_BROWSER || "chromium";
 const previewPort = process.env.TEST_PORT || "8765";
 const previewURL = `http://127.0.0.1:${previewPort}`;
 const localChrome =
@@ -16,16 +17,20 @@ export default defineConfig({
     ["html", { open: "never" }],
   ],
   use: {
+    browserName,
     baseURL: process.env.TEST_BASE_URL || previewURL,
     viewport: { width: 1440, height: 1000 },
     reducedMotion: "reduce",
     trace: "retain-on-failure",
     screenshot: "only-on-failure",
-    launchOptions: {
-      executablePath:
-        process.env.CHROME_PATH ||
-        (fs.existsSync(localChrome) ? localChrome : undefined),
-    },
+    launchOptions:
+      browserName === "chromium"
+        ? {
+            executablePath:
+              process.env.CHROME_PATH ||
+              (fs.existsSync(localChrome) ? localChrome : undefined),
+          }
+        : {},
   },
   webServer: {
     command: process.env.CI

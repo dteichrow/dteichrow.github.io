@@ -89,9 +89,12 @@ const PATHOGEN_TYPE_ORDER = [
 const map = L.map("map", {
   center: [18, 5],
   zoom: 2.4,
+  minZoom: 0,
+  zoomSnap: 0.25,
   zoomControl: false,
   attributionControl: false,
 });
+EOEMaps.enablePageScroll(map);
 const darkBaseLayer = EOEMaps.createBaseLayer("dark");
 const darkLabelLayer = EOEMaps.createLabelLayer("dark");
 darkBaseLayer.addTo(map);
@@ -99,8 +102,7 @@ darkLabelLayer.addTo(map);
 L.control.zoom({ position: "bottomright" }).addTo(map);
 L.control
   .attribution({ position: "bottomleft", prefix: false })
-  .addTo(map)
-  .addAttribution("Natural Earth");
+  .addTo(map);
 
 const scenarioBar = document.getElementById("scenario-bar");
 const categorySelect = document.getElementById("category-select");
@@ -834,6 +836,7 @@ function renderScenarioControls() {
     .getElementById("pause-btn")
     .addEventListener("click", () => setPaused(!isPaused));
   document.getElementById("reset-btn").addEventListener("click", () => {
+    map.fire("eoe:reset");
     EOE.setState({ ecology: null, variant: null });
     document.getElementById("evidence-panel").open = false;
     currentCategory = "all";
@@ -883,7 +886,12 @@ function fitCurrentEntry() {
   if (!currentFeatureGroup || !currentFeatureGroup.getLayers().length) {
     return;
   }
-  map.fitBounds(currentFeatureGroup.getBounds().pad(0.18), { maxZoom: 4 });
+  // Padding latitude near the poles can shrink a world view to a thumbnail.
+  map.fitBounds(currentFeatureGroup.getBounds(), {
+    padding: [16, 24],
+    maxZoom: 4,
+    animate: false,
+  });
 }
 
 function renderMeta(entry, activeEntry) {
@@ -1123,7 +1131,10 @@ function renderStoryPanel(entry, activeEntry) {
     routeHtml ||
     '<div class="detail-card"><div class="route-copy">No mapped route segments are attached to this pathogen yet.</div></div>';
   document.querySelectorAll(".route-step").forEach((button) => {
-    button.addEventListener("click", () => focusRoute(button.dataset.routeId));
+    button.addEventListener("click", () => {
+      focusRoute(button.dataset.routeId);
+      map.getContainer().scrollIntoView({ block: "nearest" });
+    });
   });
 
   const geographyHtml = (activeEntry.geography_layers || [])
@@ -1488,7 +1499,7 @@ function focusRoute(routeId) {
     dashArray: routeDashArray(route?.confidence),
     className: "atlas-route active",
   });
-  map.fitBounds(layer.getBounds().pad(0.28), { maxZoom: 5 });
+  map.fitBounds(layer.getBounds(), { maxZoom: 5, padding: [32, 32], animate: false });
   layer.openPopup();
 }
 

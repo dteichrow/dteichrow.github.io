@@ -181,8 +181,11 @@ export function createShip(container, onSelect) {
   }
   function resize() {
     const width = container.clientWidth;
+    if (!width) return; // Closed or hidden after switching views.
     renderer.setSize(width, Math.max(300, Math.min(560, width * 0.64)));
     camera.aspect = renderer.domElement.width / renderer.domElement.height;
+    // Maintain the horizontal field of view on narrow portrait screens.
+    camera.zoom = Math.min(1, camera.aspect / 1.32);
     camera.updateProjectionMatrix();
     render();
   }
@@ -230,6 +233,7 @@ export function createShip(container, onSelect) {
     angleInput.value = String(angle);
     render();
   });
+  canvas.addEventListener("pointercancel", () => { drag = null; });
   canvas.addEventListener("pointerup", (e) => {
     if (!drag) return;
     const moved = Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y);

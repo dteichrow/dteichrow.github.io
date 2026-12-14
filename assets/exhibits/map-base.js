@@ -1,5 +1,37 @@
 /* Natural Earth geography is shipped with the site; no tile server or API key. */
 window.EOEMaps = {
+  enablePageScroll(map) {
+    map.scrollWheelZoom.disable();
+    // Keep two-finger zoom and marker taps available without grabbing a swipe.
+    if (navigator.maxTouchPoints || matchMedia("(any-pointer: coarse)").matches) {
+      const pan = L.control({ position: "topright" });
+      pan.onAdd = () => {
+        const button = L.DomUtil.create("button", "map-pan-toggle");
+        button.type = "button";
+        button.setAttribute("aria-controls", map.getContainer().id);
+        L.DomEvent.disableClickPropagation(button);
+        const setPan = (enabled) => {
+          if (enabled) map.dragging.enable();
+          else map.dragging.disable();
+          button.textContent = enabled ? "Done moving" : "Move map";
+          button.setAttribute("aria-pressed", String(enabled));
+        };
+        setPan(false);
+        button.onclick = () => setPan(!map.dragging.enabled());
+        map.on("popupopen", () => setPan(false));
+        map.getContainer().addEventListener("keydown", (event) => {
+          if (event.key === "Escape") setPan(false);
+        });
+        map.on("eoe:reset", () => setPan(false));
+        return button;
+      };
+      pan.addTo(map);
+    }
+    let popup;
+    map.on("popupopen", (event) => { popup = event.popup; });
+    map.on("popupclose", () => { popup = null; });
+    map.on("resize", () => popup?.update());
+  },
   createBaseLayer(theme = "dark") {
     const light = theme === "light";
     return L.geoJSON(window.EOE_LAND, {

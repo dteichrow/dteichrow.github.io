@@ -678,7 +678,8 @@
     qs("#detailDrawer").classList.add("open");
     qs("#detailDrawer").setAttribute("aria-hidden", "false");
     qs("#detailDrawer").inert = false;
-    qs("#closeDrawer").focus();
+    qs("#detailDrawer").scrollTop = 0;
+    qs("#closeDrawer").focus({ preventScroll: true });
   }
 
   function closeDrawer() {

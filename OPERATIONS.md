@@ -56,6 +56,20 @@ Playwright starts or reuses the local preview server. The performance command re
 
 Browser verification covers 390, 768, and 1440 pixel viewports, all six exhibit interactions, URL restoration, filters, resets, source access, keyboard focus, WCAG A/AA checks, lazy 3D loading, and WebGL/third-party failure. Reports and screenshots go to `output/playwright/`. Lighthouse uses a 390×844 mobile viewport, simulated 150 ms RTT, 1638.4 Kbps throughput, and 4× CPU slowdown. It requires score ≥90, LCP ≤2500 ms and CLS ≤0.1. Reports go to `output/lighthouse/`.
 
+### Device checks
+
+The regular Chromium gate also runs `tests/browser/devices.spec.js`. It opens the Timeline filters, comparison, and saved event, rotates the Pathogen popup, scrolls the Maritime sources, resets filtered cases, and checks the presentation toolbar in portrait and landscape. It checks the two record atlases and Histsearch with selections active. A 320×568 viewport catches narrow screens, 844×390 and 932×430 cover landscape, 820×1180 covers tablets, and 1280×720 covers short laptops.
+
+Run this subset against the existing preview in the other two engines before shipping layout changes.
+
+```sh
+pnpm exec playwright install webkit firefox
+TEST_BROWSER=webkit pnpm exec playwright test tests/browser/devices.spec.js --reporter=list
+TEST_BROWSER=firefox pnpm exec playwright test tests/browser/devices.spec.js --reporter=list
+```
+
+Chromium injects a swipe using the Chrome DevTools Protocol. WebKit and Firefox skip this one check and run the tap, resize, and mouse-wheel checks. Firefox uses a touch-enabled viewport without mobile browser emulation. For a hardware spot check, scroll with one finger starting in the map, tap **Move map**, pan, then tap **Done moving** and scroll again. Try closing a citation while the phone is horizontal. In Maritime, use the station selector, pause, rotate, exit the presentation, and confirm that the illustrated cutaway works with WebGL disabled.
+
 ## Actual publishing triggers and gate
 
 Substack sync downloads eligible public covers for the 12 newest essays, creates
