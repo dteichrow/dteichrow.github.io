@@ -3,8 +3,7 @@
 import re
 
 DEFAULT_EPI_DOSSIER_REPO = "https://github.com/dteichrow/epi-dossier.git"
-PUBLIC_SITE_ORIGIN = "https://devinteichrow.com"
-PUBLIC_SITE_DOMAIN = "devinteichrow.com"
+PUBLIC_SITE_ORIGIN = "https://dteichrow.github.io"
 DEFAULT_SOCIAL_IMAGE = (
     "assets/substack-brand/edge-of-epidemiology-email-banner-1100x220.png"
 )

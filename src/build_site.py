@@ -1618,7 +1618,6 @@ def copy_static_assets(docs_dir: Path) -> None:
         shutil.rmtree(target)
     shutil.copytree(ASSETS_DIR, target)
     (docs_dir / ".nojekyll").write_text("")
-    (docs_dir / "CNAME").write_text(f"{PUBLIC_SITE_DOMAIN}\n")
 
 
 def build_site(

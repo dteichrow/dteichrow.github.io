@@ -699,7 +699,7 @@ atlases:
     assert "body_wordcount" not in posts_export["posts"][0]
     assert "flashcards" not in posts_export["posts"][0]
     assert not (docs_dir / "app_exports" / "essay-flashcards.json").exists()
-    assert (docs_dir / "CNAME").read_text() == "devinteichrow.com\n"
+    assert not (docs_dir / "CNAME").exists()
     assert (docs_dir / "robots.txt").exists()
     assert (docs_dir / "sitemap.xml").exists()
     home_text = (docs_dir / "index.html").read_text()
@@ -710,7 +710,7 @@ atlases:
     )
     assert '<h1 class="hero-title">' in home_text
     assert '<h1 class="site-brand">' not in home_text
-    assert '<link rel="canonical" href="https://devinteichrow.com/" />' in home_text
+    assert '<link rel="canonical" href="https://dteichrow.github.io/" />' in home_text
     assert (
         '<link rel="alternate" type="application/rss+xml" title="The Edge of Epidemiology RSS" href="https://theedgeofepidemiology.substack.com/feed" />'
         in home_text
@@ -791,7 +791,7 @@ atlases:
     assert "First Local SEO Title" in post_text
     assert '<meta name="robots" content="noindex,follow" />' not in post_text
     assert (
-        '<link rel="canonical" href="https://devinteichrow.com/essays/first-post/" />'
+        '<link rel="canonical" href="https://dteichrow.github.io/essays/first-post/" />'
         in post_text
     )
     assert '<meta property="og:type" content="article" />' in post_text
@@ -810,21 +810,21 @@ atlases:
         docs_dir / "topics" / "historical-epidemiology" / "index.html"
     ).read_text()
     assert (
-        '<link rel="canonical" href="https://devinteichrow.com/topics/historical-epidemiology/" />'
+        '<link rel="canonical" href="https://dteichrow.github.io/topics/historical-epidemiology/" />'
         in topic_text
     )
     assert "First Local SEO Title" in topic_text
     robots_text = (docs_dir / "robots.txt").read_text()
     assert "Disallow: /app_exports/" in robots_text
-    assert "Sitemap: https://devinteichrow.com/sitemap.xml" in robots_text
+    assert "Sitemap: https://dteichrow.github.io/sitemap.xml" in robots_text
     sitemap_text = (docs_dir / "sitemap.xml").read_text()
-    assert "<loc>https://devinteichrow.com/</loc>" in sitemap_text
+    assert "<loc>https://dteichrow.github.io/</loc>" in sitemap_text
     assert (
-        "<loc>https://devinteichrow.com/topics/historical-epidemiology/</loc>"
+        "<loc>https://dteichrow.github.io/topics/historical-epidemiology/</loc>"
         in sitemap_text
     )
-    assert "https://devinteichrow.com/search/" not in sitemap_text
-    assert "<loc>https://devinteichrow.com/essays/first-post/</loc>" in sitemap_text
+    assert "https://dteichrow.github.io/search/" not in sitemap_text
+    assert "<loc>https://dteichrow.github.io/essays/first-post/</loc>" in sitemap_text
 
     indexable_titles = []
     for html_path in sorted(docs_dir.rglob("*.html")):

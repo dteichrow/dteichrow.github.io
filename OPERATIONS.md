@@ -111,7 +111,7 @@ The Revolutionary War chronology uses the atlas's cited records and count status
 
 ## Post-deployment verification and recovery
 
-Check the successful deployment's commit and public build manifest, then visit the homepage, services, Newsdesk and all six exhibits at `https://dteichrow.github.io/`. The existing canonical domain and CNAME file are preserved; this change does not modify DNS or GitHub's custom-domain setting.
+Check the successful deployment's commit and public build manifest, then visit the homepage, services, Newsdesk and all six exhibits at `https://dteichrow.github.io/`. The site uses the free GitHub Pages address. Keep the custom domain field empty in Pages settings. The builder uses `PUBLIC_SITE_ORIGIN` in `src/site_config.py` for canonical links, social previews, structured data, the sitemap, and links in downloadable documents. The release check rejects a CNAME file or references to the unregistered address. A future change requires ownership of the new domain, verification with GitHub, and DNS configuration.
 
 Use `git revert` to undo a published source change, rerun validation, and manually dispatch `deploy_pages`. Do not bypass a failed artifact gate. Diagnose an upstream collection problem in `epi-dossier`; diagnose page rendering, search, CSS or delivery here.
 

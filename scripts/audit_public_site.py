@@ -23,8 +23,6 @@ SOURCE_REGISTRY_PATH = PROJECT_ROOT / "data" / "sources" / "sources.json"
 
 INTERNAL_HOSTS = {
     "dteichrow.github.io",
-    "devinteichrow.com",
-    "www.devinteichrow.com",
 }
 
 LINK_ATTRS = {

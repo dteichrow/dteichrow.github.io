@@ -10,6 +10,7 @@ import re
 import subprocess
 from urllib.parse import urlsplit, unquote
 from bs4 import BeautifulSoup
+from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -37,8 +38,32 @@ def green_palette_values(text):
     return sorted(found)
 
 
-def validate(docs):
+def check_public_addresses(docs):
+    """Keep the workflow artifact on the actual Pages host, including downloads."""
     errors = []
+    if (docs / "CNAME").exists():
+        errors.append("Unexpected CNAME file for the default GitHub Pages site")
+    for path in docs.rglob("*"):
+        if path.suffix.lower() not in {
+            ".html", ".xml", ".txt", ".json", ".md", ".css", ".js", ".svg", ".pdf"
+        } or not path.is_file():
+            continue
+        if path.suffix.lower() == ".pdf":
+            # PDF link annotations need not appear as literal text in the file.
+            content = "\n".join(
+                str(annotation.get_object().get("/A", {}).get("/URI", ""))
+                for page in PdfReader(path).pages
+                for annotation in page.get("/Annots", [])
+            )
+        else:
+            content = path.read_text(encoding="utf-8")
+        if "devinteichrow.com" in content.lower():
+            errors.append(f"{path.relative_to(docs)}: unconfigured custom domain")
+    return errors
+
+
+def validate(docs):
+    errors = check_public_addresses(docs)
     for path in docs.rglob("*.html"):
         text = path.read_text()
         if re.search(r"(?:basemaps\.cartocdn\.com|API KEY REQUIRED)", text, re.I):
@@ -51,6 +76,15 @@ def validate(docs):
     missing = set()
     for page in docs.rglob("*.html"):
         soup = BeautifulSoup(page.read_text(), "html.parser")
+        canonicals = soup.select('link[rel="canonical"]')
+        social_urls = soup.select('meta[property="og:url"]')
+        if (
+            len(canonicals) != 1
+            or len(social_urls) != 1
+            or not canonicals[0].get("href", "").startswith("https://dteichrow.github.io/")
+            or social_urls[0].get("content") != canonicals[0]["href"]
+        ):
+            errors.append(f"{page.relative_to(docs)}: inconsistent Pages addresses")
         styles = "\n".join(node.get_text() for node in soup.select("style"))
         styles += "\n".join(node["style"] for node in soup.select("[style]"))
         if colours := green_palette_values(styles):

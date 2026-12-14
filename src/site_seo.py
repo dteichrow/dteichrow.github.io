@@ -13,7 +13,6 @@ from .site_config import (
     AUTHOR_SAME_AS,
     DEFAULT_SOCIAL_IMAGE,
     GENERIC_DESCRIPTIONS,
-    PUBLIC_SITE_DOMAIN,
     PUBLIC_SITE_ORIGIN,
     RSS_FEED_URL,
     TOPIC_HUBS,
@@ -451,5 +450,4 @@ def write_sitemap_and_robots(
         "Disallow: /search/\n"
         f"Sitemap: {PUBLIC_SITE_ORIGIN}/sitemap.xml\n"
     )
-    (docs_dir / "CNAME").write_text(f"{PUBLIC_SITE_DOMAIN}\n")
     return len(indexable)

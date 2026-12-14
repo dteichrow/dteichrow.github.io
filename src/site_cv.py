@@ -6,6 +6,7 @@ from pathlib import Path
 
 from .common import CONTENT_DIR, link_for, format_display_date
 from .site_shell import base_html
+from .site_seo import public_url_for_route
 
 PDF_ROUTE = 'assets/cv/devin-teichrow-cv.pdf'
 
@@ -86,7 +87,7 @@ def build_cv_pdf(destination):
         canvas.drawString(48,28,'Devin Teichrow, MSc | Curriculum vitae | '+cv['updated'])
         canvas.drawRightString(564,28,str(doc.page))
         canvas.restoreState()
-    flow=[p(clean(cv['name']),'title'),p(clean(cv['location'])+' | '+link(cv['email'],'mailto:'+cv['email']),'meta'),p(link('LinkedIn',cv['linkedin'])+' | '+link('Online CV','https://dteichrow.github.io/about/cv/'),'meta'),heading('Research profile'),p(clean(cv['profile'])),heading('Professional experience')]
+    flow=[p(clean(cv['name']),'title'),p(clean(cv['location'])+' | '+link(cv['email'],'mailto:'+cv['email']),'meta'),p(link('LinkedIn',cv['linkedin'])+' | '+link('Online CV',public_url_for_route('about/cv/')),'meta'),heading('Research profile'),p(clean(cv['profile'])),heading('Professional experience')]
     flow += roles(cv['experience'][:2])
     flow += [PageBreak(),heading('Professional experience, continued')] + roles(cv['experience'][2:])
     flow += [heading('Education')]

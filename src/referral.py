@@ -14,6 +14,7 @@ from reportlab.platypus import (
 )
 from .site_services import load_services, inquiry_url
 from .common import PROJECT_ROOT
+from .site_seo import public_url_for_route
 
 PAPER = colors.HexColor("#F6F1E4")
 INK = colors.HexColor("#202127")
@@ -29,6 +30,7 @@ def build_referral(destination=None):
     registry = load_services()
     packages = registry["packages"]
     contact = registry["contact"]
+    opportunities = public_url_for_route("opportunities/")
     styles = {
         "title": ParagraphStyle(
             "title",
@@ -114,7 +116,7 @@ def build_referral(destination=None):
                 para(
                     link(
                         package["name"],
-                        "https://devinteichrow.com/opportunities/#" + package["id"],
+                        opportunities + "#" + package["id"],
                     ),
                     "body",
                 ),
@@ -154,7 +156,7 @@ def build_referral(destination=None):
         para(
             link(
                 "View current packages and examples",
-                "https://devinteichrow.com/opportunities/",
+                opportunities,
             ),
             "small",
         ),
@@ -179,7 +181,7 @@ def build_referral(destination=None):
                     "Example from my own work: "
                     + link(
                         package["example"],
-                        "https://devinteichrow.com/" + package["route"],
+                        public_url_for_route(package["route"]),
                     ),
                     "small",
                 ),
@@ -210,7 +212,7 @@ def build_referral(destination=None):
     )
     canonical = portable.new_tag(
         "link",
-        attrs={"rel": "canonical", "href": "https://devinteichrow.com/opportunities/"},
+        attrs={"rel": "canonical", "href": opportunities},
     )
     portable.head.append(canonical)
     stylesheet = portable.select_one('link[rel="stylesheet"]')
@@ -220,7 +222,7 @@ def build_referral(destination=None):
     for script in portable.select("script"):
         script.decompose()
     for node in portable.select('[href^="/"]'):
-        node["href"] = "https://dteichrow.github.io" + node["href"]
+        node["href"] = public_url_for_route(node["href"])
     (destination / "devin-teichrow-referral-packet.html").write_text(str(portable))
 
     return destination / "devin-teichrow-referral-packet.pdf"

@@ -88,7 +88,7 @@ def test_legacy_newsdesk_redirect_is_noindex_and_canonicalizes_to_its_target():
     profile = seo_profile_for_route("newsdesk/africa.html", page, {})
 
     assert profile["noindex"] is True
-    assert profile["url"] == "https://devinteichrow.com/newsdesk/africa/"
+    assert profile["url"] == "https://dteichrow.github.io/newsdesk/africa/"
 
 
 def test_dated_newsdesk_archives_are_noindex_but_remain_self_canonical():
@@ -97,7 +97,7 @@ def test_dated_newsdesk_archives_are_noindex_but_remain_self_canonical():
     archive_profile = seo_profile_for_route("newsdesk/archive/", page, {})
 
     assert profile["noindex"] is True
-    assert profile["url"] == "https://devinteichrow.com/newsdesk/2026/06/2026-06-30.html"
+    assert profile["url"] == "https://dteichrow.github.io/newsdesk/2026/06/2026-06-30.html"
     assert archive_profile["noindex"] is False
 
 
@@ -108,4 +108,4 @@ def test_legacy_newsdesk_redirect_is_noindex_and_canonicalizes_to_its_target():
     profile = seo_profile_for_route("newsdesk/africa.html", page, {})
 
     assert profile["noindex"] is True
-    assert profile["url"] == "https://devinteichrow.com/newsdesk/africa/"
+    assert profile["url"] == "https://dteichrow.github.io/newsdesk/africa/"
