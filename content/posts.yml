@@ -5,15 +5,9 @@ posts:
   canonical_url: https://theedgeofepidemiology.substack.com/p/when-the-horses-called-in-sick-the
   excerpt: On Monday, November 18th, 1872, two boats would leave Berlin, Maryland,
     for Georgetown along the Chesapeake and Ohio Canal that ran along the Potomac.
-    The Nettie Graham was pulled along the waterway by two mules and a sick horse
-    while the E.B. Hartley was pulled by two oxen and a mule. The flow of the canal
-    helped the boats get downstream, but it was a slow process as the canal was built
-    in level stretches, with locks used to raise or lower boats between the stretches.
-    Thus the help. Boatsloaded with 2,000 bushels of wheat and 2,500 bushels of mill
-    feed, like the Nettie Graham was, would be sl
-  cover_image: https://substack-post-media.s3.amazonaws.com/public/images/2c604c3e-25d1-4e2c-8abc-9f44c09c98e2_1024x820.jpeg
-  source_mode: substack_reader
-  wordcount: 2931
+  cover_image: https://substack-post-media.s3.amazonaws.com/public/images/de189e26-afbc-43fe-af28-0ab0a00a19df_566x618.jpeg
+  source_mode: substack_archive_api
+  wordcount: 2517
   editorial_summary: ''
   image_caption: ''
   related_posts: []
@@ -42,8 +36,16 @@ posts:
   hero_mode: cover
   notes: ''
   first_seen_at: '2026-12-16T01:23:34+00:00'
-  last_synced_at: '2026-12-16T01:23:34+00:00'
-  upstream_tags: []
+  last_synced_at: '2026-12-17T21:22:13+00:00'
+  upstream_tags:
+  - infectious disease
+  - american history
+  - influenza
+  - book reviews
+  - historical epidemiology
+  - History
+  - horses
+  substack_id: 229388523
 - slug: the-ordinary-deaths-of-victorian
   title: 'The Ordinary Deaths of Victorian-Era Londoners '
   date: '2026-12-06'
