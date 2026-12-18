@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Work with me | Devin Teichrow</title><meta content="Hire Devin Teichrow for research websites, evidence translation, scientific writing, data cleanup, and interactive exhibits. Packages from $400." name="description"/>
+<title>Research and writing | Devin Teichrow</title><meta content="Commission an essay on the history of disease or ask Devin Teichrow to check a historical claim or review how a study is being interpreted." name="description"/>
 <link href="https://dteichrow.github.io/assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <style>/* Publication system. Reading surfaces stay quiet; exhibits carry the spatial detail. */
 :root {
@@ -209,11 +209,11 @@ small {
 }
 .hero-home {
   max-width: none;
-  padding: 55px 0 40px;
+  padding: 38px 0 32px;
 }
 .hero-home .hero-title {
-  font-size: clamp(3.3rem, 6.4vw, 6rem);
-  max-width: 1000px;
+  font-size: clamp(3rem, 5.4vw, 5rem);
+  text-wrap: initial;
 }
 .kicker {
   font: 700 11px/1.5 var(--utility);
@@ -223,20 +223,9 @@ small {
   margin-bottom: 16px;
 }
 .hero-intro {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 5vw;
-  max-width: 990px;
-}
-.hero-intro p {
-  font-size: 17px;
-  line-height: 1.6;
-  margin: 0;
-}
-.hero-intro p:first-child {
-  font-family: var(--display);
-  font-size: 23px;
-  line-height: 1.4;
+  max-width: 65ch;
+  font: clamp(1.12rem, 2vw, 1.38rem)/1.45 var(--display);
+  margin-bottom: 0;
 }
 .subtitle {
   max-width: 820px;
@@ -281,7 +270,7 @@ small {
 }
 .opening-work {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   gap: 4vw;
   border-top: 1px solid var(--ink);
   padding: 28px 0 55px;
@@ -291,12 +280,13 @@ small {
 }
 .featured-essay .site-card {
   border: 0;
+  padding-top: 0;
 }
 .featured-essay .essay-card h3 {
   font-size: clamp(2rem, 2.8vw, 2.8rem);
 }
 .featured-essay .essay-card-media {
-  max-height: 260px;
+  height: clamp(210px, 21vw, 300px);
 }
 .featured-essay .essay-card-media img {
   object-position: center 28%;
@@ -313,7 +303,6 @@ small {
   display: block;
   width: 100%;
 }
-.flagship-preview .kicker,
 .flagship-preview a {
   color: #e0c786;
 }
@@ -322,9 +311,7 @@ small {
 }
 .flagship-preview p {
   font-size: 15px;
-}
-.flagship-preview .kicker {
-  font-size: 11px;
+  margin-bottom: 0;
 }
 .home-section {
   border-top: 1px solid var(--ink);
@@ -388,6 +375,18 @@ small {
   width: 100%;
   height: 100%;
   object-fit: cover;
+}
+.essay-card-figure {
+  margin: 0 0 18px;
+}
+.essay-card-figure .essay-card-media {
+  margin-bottom: 0;
+}
+.essay-card-figure figcaption {
+  color: var(--slate);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  margin-top: 6px;
 }
 .card-utility-row {
   display: flex;
@@ -453,33 +452,27 @@ small {
   padding-left: 25px;
   padding-right: 25px;
 }
-.commission-strip {
-  border-block: 1px solid var(--ink);
-  padding: 30px 0;
+.dispatch-topics {
   display: flex;
-  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 30px;
+  margin: 0;
+  padding-left: 20px;
+}
+.portfolio-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  margin: 18px 0 0;
+  font-size: 0.94rem;
+}
+.portfolio-links a,
+.review-entry a {
+  display: inline-flex;
   align-items: center;
-  gap: 28px;
-}
-.commission-strip h2 {
-  font-size: 2.4rem;
-  max-width: 650px;
-}
-.commission-strip p {
-  margin-bottom: 0;
-}
-.commission-strip .kicker {
-  margin-bottom: 12px;
-}
-.commission-strip > a {
-  flex-shrink: 0;
-}
-.home-commission-actions {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 12px;
-  flex-shrink: 0;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 6px 0;
 }
 .writing-grid .writing-card h3 a {
   color: var(--ink);
@@ -527,8 +520,53 @@ small {
 .role-contact > a {
   flex-shrink: 0;
 }
-.writing-portfolio + .role-contact {
+.writing-portfolio + .portfolio-links {
   margin-top: 40px;
+}
+.hiring-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 44px;
+  max-width: 1060px;
+  padding: 8px 0 36px;
+}
+.hiring-layout h2 {
+  font-size: clamp(1.7rem, 2.8vw, 2.5rem);
+}
+.about-hero {
+  max-width: none;
+}
+.about-josie {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 24px 56px;
+  border-top: 1px solid var(--line);
+  padding-top: 28px;
+}
+.about-layout h2 {
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+}
+.about-josie img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.about-josie figcaption {
+  grid-column: 1 / -1;
+  font: italic 1.05rem/1.45 var(--display);
+  color: var(--slate);
+}
+@media (max-width: 700px) {
+  .hiring-layout {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
 }
 .newsdesk-hub-links .newsdesk-link-grid {
   display: grid;
@@ -679,76 +717,82 @@ small {
   padding-top: 25px;
   margin-top: 40px;
 }
-.service-intro {
-  max-width: 800px;
-  margin: 0 0 35px;
-  color: var(--slate);
+.inquiries {
+  max-width: 1100px;
+  margin-inline: auto;
 }
-.service-package-card {
+.inquiry-intro,
+.review-entry {
   display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  gap: 5vw;
-  border-top: 1px solid var(--ink);
-  padding: 38px 0;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: clamp(36px, 6vw, 86px);
+  align-items: center;
+  padding-block: clamp(32px, 4vw, 56px);
 }
-.package-card-head h2 {
-  font-size: 2.3rem;
+.inquiry-intro .hero-title {
+  font-size: clamp(2.8rem, 5vw, 4.35rem);
 }
-.package-price {
-  font: 27px var(--display);
-  color: var(--indigo);
+.inquiry-intro .hero-intro {
+  margin-bottom: 20px;
+  text-wrap: pretty;
+  font-size: clamp(1.35rem, 2.2vw, 1.65rem);
 }
-.package-card-head p:last-child {
-  max-width: 450px;
+.inquiry-intro figure {
+  margin: 0;
 }
-.package-detail h3 {
-  font: 600 14px var(--utility);
-  margin: 4px 0 12px;
-}
-.package-detail li {
-  font-size: 15px;
-}
-.package-detail details {
-  border-block: 1px solid var(--line);
-  padding: 14px 0;
-  margin: 22px 0;
-  font-size: 14px;
-}
-.package-detail details p {
-  margin: 16px 0 0;
-}
-.package-detail summary {
-  font-weight: 600;
-  min-height: 30px;
-}
-.work-example span {
+.inquiry-intro img {
   display: block;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  width: 100%;
+  mix-blend-mode: multiply;
+}
+.inquiry-intro figcaption {
+  margin-top: 8px;
+  font-size: 0.82rem;
   color: var(--slate);
 }
-.work-example a {
-  font-size: 14px;
+.review-entry,
+.inquiry-close {
+  border-top: 1px solid var(--ink);
 }
-.service-process {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 40px;
-  list-style-type: decimal-leading-zero;
-  padding-left: 25px;
+.inquiries h2 {
+  font-size: clamp(1.9rem, 3vw, 2.45rem);
+  margin-bottom: 10px;
 }
-.service-process h3 {
-  font-size: 1.65rem;
+.review-fee {
+  font-variant-numeric: tabular-nums;
+  color: var(--indigo);
+  font-weight: 600;
 }
-.service-process p {
-  font-size: 15px;
+.review-entry p {
+  margin-bottom: 12px;
 }
-.maintenance-note {
-  background: #ebe9de;
-  padding: 20px;
-  margin-top: 30px;
-  font-size: 15px;
+.review-sample {
+  padding-left: clamp(20px, 2vw, 30px);
+  border-left: 2px solid var(--rust);
+}
+.review-sample p {
+  font: clamp(1.25rem, 1.7vw, 1.5rem)/1.42 var(--display);
+}
+.review-sample a {
+  font-size: 0.94rem;
+  text-wrap: balance;
+}
+.inquiry-close {
+  padding-top: 32px;
+}
+.inquiry-close p {
+  max-width: 69ch;
+}
+@media (max-width: 800px) {
+  .review-entry,
+  .inquiry-intro {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .inquiry-intro figure {
+    margin-inline: auto;
+    max-width: 360px;
+  }
 }
 .search-controls {
   display: flex;
@@ -832,19 +876,9 @@ th {
   .opening-work {
     gap: 25px;
   }
-  .hero-intro {
-    gap: 30px;
-  }
-  .commission-strip {
-    align-items: start;
-    flex-direction: column;
-  }
   .role-contact {
     align-items: start;
     flex-direction: column;
-  }
-  .service-process {
-    gap: 25px;
   }
   .flagship-preview > div {
     padding: 22px;
@@ -874,13 +908,13 @@ th {
   }
   .site-nav {
     max-width: none;
-    justify-content: start;
-    gap: 0 22px;
-    margin-top: 16px;
+    justify-content: space-between;
+    gap: 0 8px;
+    margin-top: 12px;
   }
   .site-nav-link {
     font-size: 12px;
-    padding: 10px 0;
+    padding: 14px 0;
   }
   .hero {
     padding: 35px 0 26px;
@@ -891,23 +925,11 @@ th {
   .hero-title {
     font-size: 2.8rem;
   }
-  .hero-intro,
   .opening-work,
   .three-up,
   .two-up,
-  .detail-grid,
-  .service-package-card,
-  .service-process {
+  .detail-grid {
     grid-template-columns: 1fr;
-  }
-  .hero-intro {
-    gap: 17px;
-  }
-  .hero-intro p:first-child {
-    font-size: 22px;
-  }
-  .hero-intro p {
-    font-size: 15px;
   }
   .opening-work {
     gap: 25px;
@@ -954,20 +976,6 @@ th {
   .prose {
     font-size: 20px;
   }
-  .service-package-card {
-    gap: 18px;
-    padding: 30px 0;
-  }
-  .package-card-head h2 {
-    font-size: 2.15rem;
-    margin-bottom: 16px;
-  }
-  .package-price {
-    margin-bottom: 16px;
-  }
-  .service-process {
-    gap: 10px;
-  }
   .search-controls {
     display: block;
   }
@@ -976,9 +984,6 @@ th {
   }
   .search-label:last-child {
     max-width: none;
-  }
-  .commission-strip h2 {
-    font-size: 2rem;
   }
   .hero-actions {
     gap: 18px;
@@ -1024,9 +1029,6 @@ th {
     display: block;
   }
   .site-card,
-  .service-package-card {
-    break-inside: avoid;
-  }
   a {
     color: inherit;
   }
@@ -1088,12 +1090,139 @@ th {
     gap: 24px;
   }
 }
+
+/* A readable professional record, with the same content in the PDF download. */
+.about-introduction { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+.about-name { display: flex; gap: 18px; align-items: center; margin-bottom: 21px; }
+.about-name .hero-title { font-size: clamp(2.4rem, 4.1vw, 4rem); margin: 0; text-wrap: initial; }
+.about-portrait { display: block; width: clamp(72px, 9vw, 112px); height: auto; border-radius: 3px; }
+.about-bio > p { max-width: 53ch; }
+@media (max-width: 960px) {
+  .about-introduction { grid-template-columns: 1fr; gap: 24px; }
+  .about-bio > p { max-width: 68ch; }
+}
+.cv-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 0; }
+.cv-document { max-width: 860px; }
+.cv-document p, .cv-document li { overflow-wrap: anywhere; }
+.cv-hero { padding-bottom: 28px; }
+.cv-hero .hero-title { font-size: clamp(2.4rem, 5vw, 4.7rem); }
+.cv-contact { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.cv-meta, .cv-source, .cv-back { color: var(--slate); font-size: 0.92rem; }
+.cv-back { margin-top: 20px; }
+.cv-sections { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 16px 0; border-block: 1px solid var(--line); }
+.cv-sections a { padding: 6px 0; }
+.cv-section { padding-top: 36px; scroll-margin-top: 24px; }
+.cv-section h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin: 0 0 20px; }
+.cv-entry { margin: 0 0 28px; }
+.cv-entry h3 { font-size: 1.35rem; margin: 0 0 4px; }
+.cv-entry p { margin: 4px 0; }
+.cv-entry .cv-organization { font-weight: 600; }
+.cv-section ul, .cv-publications { padding-left: 24px; }
+.cv-section li { padding-left: 4px; margin-bottom: 10px; }
+.cv-publications li { margin-bottom: 24px; }
+.cv-publications p { margin: 6px 0; }
+@media (max-width: 700px) {
+  .about-layout { grid-template-columns: 1fr; gap: 18px; }
+  .cv-actions .button { text-align: center; }
+}
+@media print {
+  body:has(.cv-document) { background: white; color: black; }
+  body:has(.cv-document) .site-header, body:has(.cv-document) .site-footer,
+  body:has(.cv-document) .skip-link, .cv-actions, .cv-sections, .cv-back { display: none; }
+  .cv-document { max-width: none; font-size: 10pt; }
+  .cv-document .hero { padding: 0; }
+  .cv-document .hero-title { font-size: 26pt; }
+  .cv-section { padding-top: 16px; }
+  .cv-section h2, .cv-entry h3, .cv-organization, .cv-meta { break-after: avoid; }
+  .cv-section h2 { font-size: 16pt; }
+  .cv-entry h3 { font-size: 12pt; }
+  .cv-section li { break-inside: avoid; }
+}
+
+.filter-input, .filter-select {
+  min-height: 44px;
+  min-width: 0;
+  font-size: 16px;
+}
+.filter-select {
+  overflow: hidden;
+  -webkit-appearance: none;
+  appearance: none;
+  padding-right: 2rem;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-size: 5px 5px;
+  background-position: right 17px center, right 12px center;
+  background-repeat: no-repeat;
+}
+@media (max-width: 369px) {
+  .site-nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .about-name .hero-title { font-size: 2rem; }
+  .about-name { gap: 12px; }
+}
+@media (forced-colors: active) {
+  .filter-select { appearance: auto; background-image: none; }
+}
+@media (max-width: 1024px), (any-pointer: coarse) {
+  .site-footer nav { row-gap: 0; }
+  .site-footer nav a, .site-nav-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
 </style><meta content="noindex,follow" name="robots"/><link href="https://dteichrow.github.io/opportunities/" rel="canonical"/></head>
 <body class="site-page page-opportunities"><a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="site-header-inner">
 <a aria-label="The Edge of Epidemiology — home" class="site-brand" href="https://dteichrow.github.io/"><span aria-hidden="true" class="brand-mark">E<span>∕</span>E</span><span>The Edge of<br/>Epidemiology<small>By Devin Teichrow</small></span></a>
-<nav aria-label="Primary navigation" class="site-nav"><a class="site-nav-link" href="https://dteichrow.github.io/essays/">Essays</a><a class="site-nav-link" href="https://dteichrow.github.io/writing/">Writing</a><a class="site-nav-link" href="https://dteichrow.github.io/tools/">Exhibits</a><a class="site-nav-link" href="https://dteichrow.github.io/newsdesk/">Newsdesk</a><a class="site-nav-link" href="https://dteichrow.github.io/about/">About</a><a aria-current="page" class="site-nav-link active" href="https://dteichrow.github.io/opportunities/">Work with me</a><a class="site-nav-link" href="https://dteichrow.github.io/search/">Search</a></nav>
+<nav aria-label="Primary navigation" class="site-nav"><a class="site-nav-link" href="https://dteichrow.github.io/essays/">Essays</a><a class="site-nav-link" href="https://dteichrow.github.io/writing/">Writing</a><a class="site-nav-link" href="https://dteichrow.github.io/tools/">Exhibits</a><a class="site-nav-link" href="https://dteichrow.github.io/newsdesk/">Newsdesk</a><a class="site-nav-link" href="https://dteichrow.github.io/about/">About</a><a class="site-nav-link" href="https://dteichrow.github.io/search/">Search</a></nav>
 </div></header>
-<main class="page" id="main" tabindex="-1"><section class="hero opportunities-hero"><p class="kicker">Work with me</p><h1 class="hero-title">Make your research <br/>easier to use.</h1><div class="hero-intro"><p>I help researchers, labs, health teams, and editors turn technical work into clear writing, useful analysis, and public websites.</p><p>I’m a UCLA-trained epidemiologist and science writer with neurology research experience. I’m also the writer and builder behind The Edge of Epidemiology.</p></div><div class="hero-actions"><a class="button primary" href="mailto:devinteichrow@gmail.com?subject=Project+inquiry%3A+Research+project&amp;body=Problem+or+deliverable%3A%0A%0AAudience%3A%0A%0AExisting+materials%3A%0A%0ADeadline%3A%0A%0ABudget+range%3A%0A">Tell me about your project ↗</a><a class="text-link" href="https://dteichrow.github.io/assets/referral/devin-teichrow-referral-packet.pdf">Download the referral guide ↓</a></div></section><section aria-labelledby="role-contact-title" class="role-contact"><div><p class="kicker">For hiring teams</p><h2 id="role-contact-title">Considering a staff or research role?</h2><p>My background spans epidemiology, neurology research, analysis, science communication, and public-facing web projects. I’m glad to talk about roles where those skills meet.</p></div><a class="text-link" href="mailto:devinteichrow@gmail.com?subject=Role+inquiry%3A+Staff+or+research+position&amp;body=Role+or+position+title%3A%0A%0AOrganization%3A%0A%0ARelevant+experience+or+question%3A%0A%0AHow+best+to+follow+up%3A%0A">Get in touch about a role ↗</a><a class="text-link" href="https://dteichrow.github.io/writing/">See selected writing →</a></section><p class="service-intro">Choose a starting point below. Each range covers a defined project; we agree on the deliverable and scope before work begins. The examples are my own projects, provided to show the approach.</p><section aria-label="Project packages" class="service-packages"><article class="service-package-card" id="lab-website"><div class="package-card-head"><p class="kicker">01 / Project package</p><h2>Lab Website + Auto Publications</h2><p class="package-price">$650–$1,500</p><p>Your research needs a clear public home, and your publications page needs to stay current.</p></div><div class="package-detail"><h3>What you receive</h3><ul><li>A responsive lab or project website with people, research, publications, and contact pages.</li><li>A configurable PubMed publication feed, with query rules reviewed for false matches.</li><li>Edited page copy, deployment, and practical update instructions.</li></ul><details><summary>What to send, and how scope affects the quote</summary><p><strong>To begin:</strong> Your current site or draft copy, people and project details, publication identifiers, and any existing visual assets.</p><p>Page count, content readiness, publication-query complexity, and migration needs determine the quote.</p></details><p class="work-example"><span>Example from my own work</span><a href="https://dteichrow.github.io/essays/">This publication’s static website and searchable archive →</a></p><a class="button secondary" href="mailto:devinteichrow@gmail.com?subject=Project+inquiry%3A+Lab+Website+%2B+Auto+Publications&amp;body=Problem+or+deliverable%3A%0A%0AAudience%3A%0A%0AExisting+materials%3A%0A%0ADeadline%3A%0A%0ABudget+range%3A%0A">Ask about this package ↗</a></div></article><article class="service-package-card" id="research-visibility"><div class="package-card-head"><p class="kicker">02 / Project package</p><h2>Research Visibility Package</h2><p class="package-price">$500–$1,500</p><p>A paper, talk, or project needs a useful explanation for people outside its immediate field.</p></div><div class="package-detail"><h3>What you receive</h3><ul><li>Plain-language research summaries and project descriptions.</li><li>A scoped set of lab-news, website, or short-form research updates.</li><li>Source-linked copy with qualifications intact and a reusable handoff.</li></ul><details><summary>What to send, and how scope affects the quote</summary><p><strong>To begin:</strong> The papers, slides, recordings, or draft copy; the intended audience; and where the material will appear.</p><p>The number of outputs, source volume, and depth of editorial work determine the quote.</p></details><p class="work-example"><span>Example from my own work</span><a href="https://dteichrow.github.io/essays/">The Edge of Epidemiology essay collection →</a></p><a class="button secondary" href="mailto:devinteichrow@gmail.com?subject=Project+inquiry%3A+Research+Visibility+Package&amp;body=Problem+or+deliverable%3A%0A%0AAudience%3A%0A%0AExisting+materials%3A%0A%0ADeadline%3A%0A%0ABudget+range%3A%0A">Ask about this package ↗</a></div></article><article class="service-package-card" id="cleanup-sprint"><div class="package-card-head"><p class="kicker">03 / Project package</p><h2>Data / Stats / Writing Cleanup Sprint</h2><p class="package-price">$400–$1,500</p><p>An analysis, figure, codebase, or scientific draft needs to become understandable and reproducible.</p></div><div class="package-detail"><h3>What you receive</h3><ul><li>A defined R/Python analysis, code-cleanup, figure, or writing deliverable.</li><li>Checks of assumptions, units, denominators, and interpretation relevant to that deliverable.</li><li>A reproducible report or revised artifact with handoff notes.</li></ul><details><summary>What to send, and how scope affects the quote</summary><p><strong>To begin:</strong> A description of the research question, current code or draft, data documentation, and an appropriate shareable sample where needed.</p><p>Data condition, analysis complexity, and the size of the requested revision determine the quote.</p></details><p class="work-example"><span>Example from my own work</span><a href="https://dteichrow.github.io/tools/american-epidemic-timeline/">The timeline’s documented records and comparative evidence views →</a></p><a class="button secondary" href="mailto:devinteichrow@gmail.com?subject=Project+inquiry%3A+Data+%2F+Stats+%2F+Writing+Cleanup+Sprint&amp;body=Problem+or+deliverable%3A%0A%0AAudience%3A%0A%0AExisting+materials%3A%0A%0ADeadline%3A%0A%0ABudget+range%3A%0A">Ask about this package ↗</a></div></article><article class="service-package-card" id="evidence-translation"><div class="package-card-head"><p class="kicker">04 / Project package</p><h2>Evidence Translation Sprint</h2><p class="package-price">$500–$1,500</p><p>A clinical, public-health, policy, or research question needs a bounded, source-backed answer.</p></div><div class="package-detail"><h3>What you receive</h3><ul><li>A defined question, search strategy, and inclusion boundaries.</li><li>An evidence table or annotated source packet distinguishing findings from interpretation.</li><li>A brief, memo, or slide-ready summary suited to the audience.</li></ul><details><summary>What to send, and how scope affects the quote</summary><p><strong>To begin:</strong> Your decision or question, audience, existing sources, and any constraints on the review.</p><p>Question breadth, literature volume, source access, and output format determine the quote.</p></details><p class="work-example"><span>Example from my own work</span><a href="https://dteichrow.github.io/tools/histsearch/">Histsearch’s curated research dossiers →</a></p><a class="button secondary" href="mailto:devinteichrow@gmail.com?subject=Project+inquiry%3A+Evidence+Translation+Sprint&amp;body=Problem+or+deliverable%3A%0A%0AAudience%3A%0A%0AExisting+materials%3A%0A%0ADeadline%3A%0A%0ABudget+range%3A%0A">Ask about this package ↗</a></div></article><article class="service-package-card" id="research-exhibit"><div class="package-card-head"><p class="kicker">05 / Project package</p><h2>Research Exhibit or Topic Monitor</h2><p class="package-price">$1,000–$3,000</p><p>A disease, dataset, historical subject, or research program would benefit from an explorable public resource.</p></div><div class="package-detail"><h3>What you receive</h3><ul><li>A scoped map, timeline, exhibit, reference page, or monitoring interface.</li><li>Accessible record views, source links, and explicit evidence limitations.</li><li>A maintainable static build with documented data and update procedures.</li></ul><details><summary>What to send, and how scope affects the quote</summary><p><strong>To begin:</strong> The topic and intended audience, source material or dataset, desired interactions, and your update needs.</p><p>The number of views, data preparation, custom interactions, and update integration determine the quote.</p></details><p class="work-example"><span>Example from my own work</span><a href="https://dteichrow.github.io/atlases/maritime/">The Maritime Disease Atlas and Pathogen Dispatch →</a></p><a class="button secondary" href="mailto:devinteichrow@gmail.com?subject=Project+inquiry%3A+Research+Exhibit+or+Topic+Monitor&amp;body=Problem+or+deliverable%3A%0A%0AAudience%3A%0A%0AExisting+materials%3A%0A%0ADeadline%3A%0A%0ABudget+range%3A%0A">Ask about this package ↗</a></div></article></section><section class="home-section"><p class="kicker">How we work</p><h2>A clear scope, a usable handoff.</h2><ol class="service-process"><li><h3>Define the deliverable</h3><p>We agree on the audience, source material, output, scope, and review points.</p></li><li><h3>Build and review</h3><p>I develop the work and incorporate the agreed review.</p></li><li><h3>Hand over the work</h3><p>You receive the finished artifact, relevant source files, and instructions for using or updating it.</p></li></ol><p class="maintenance-note"><strong>Ongoing maintenance: $100–$300/month.</strong> Separately scoped support for publication updates, page changes, broken links, and similar upkeep.</p></section><section class="commission-strip"><div><h2>Have a project in mind?</h2><p>Send the problem, audience, existing materials, deadline, and budget range.</p></div><a href="mailto:devinteichrow@gmail.com?subject=Project+inquiry%3A+Research+project&amp;body=Problem+or+deliverable%3A%0A%0AAudience%3A%0A%0AExisting+materials%3A%0A%0ADeadline%3A%0A%0ABudget+range%3A%0A">devinteichrow@gmail.com ↗</a></section></main>
-<footer class="site-footer"><div><p class="footer-title">The Edge of Epidemiology</p><p>Essays, evidence, and the history disease leaves behind.</p><p>Written and built by Devin Teichrow.</p></div><nav aria-label="Further reading"><a href="https://dteichrow.github.io/topics/">Topics</a><a href="https://dteichrow.github.io/historical/">Historical</a><a href="https://dteichrow.github.io/reference/">Reference</a><a href="https://dteichrow.github.io/methods/">Methods</a><a href="https://dteichrow.github.io/image-credits/">Image credits</a><a href="https://dteichrow.github.io/opportunities/">Work with me</a><a href="https://theedgeofepidemiology.substack.com/subscribe">Subscribe on Substack ↗</a></nav></footer>
+<main class="page" id="main" tabindex="-1">
+<div class="inquiries">
+<section class="inquiry-intro" style="display:block;max-width:68ch">
+<div>
+<p class="kicker">Devin Teichrow · Epidemiologist</p>
+<h1 class="hero-title">Research and writing</h1>
+<p class="hero-intro">I write The Edge of Epidemiology and help writers and editors check the numbers their stories depend on.</p>
+<p>I take commissions for essays and reporting on the history of disease and public health. Tell me what caught your attention, where the piece would run, and the length and fee you have in mind.</p>
+<p class="portfolio-links"><a href="mailto:devinteichrow@gmail.com?subject=Project%20inquiry%3A%20Writing%20commission&amp;body=Story%20idea%3A%0A%0APublication%20and%20audience%3A%0A%0ALength%3A%0A%0ADeadline%3A%0A%0AFee%3A%0A">Commission a piece</a>
+<a href="https://dteichrow.github.io/writing/">Selected writing</a></p>
+</div>
+
+</section>
+<article class="review-entry" id="historical-sources">
+<div>
+<h2>Historical fact-checking</h2>
+<p class="review-fee">$500–$1,500</p>
+<p>I’ll trace a claim back to the earliest source I can find and flag where the story changed in the retelling. You’ll get an annotated passage with citations and a note on what’s still uncertain.</p>
+<a href="mailto:devinteichrow@gmail.com?subject=Project%20inquiry%3A%20Historical%20fact-checking&amp;body=Question%20or%20passage%3A%0A%0AAudience%3A%0A%0AExisting%20sources%3A%0A%0ADeadline%3A%0A%0ABudget%20range%3A%0A">Ask about historical fact-checking</a>
+</div>
+<aside aria-label="Example from my writing" class="review-sample">
+<p>On one Friday in 1460, Cairo’s inheritance bureau recorded 280 deaths. At a single prayer ground, mourners prayed over 570 bodies. Who made it into each count?</p>
+<a href="https://dteichrow.github.io/essays/who-counted-plague-deaths-in-late/">Who Counted Plague Deaths in Late-Medieval Cairo?</a>
+</aside>
+</article>
+<article class="review-entry" id="study-review">
+<div>
+<h2>Study review</h2>
+<p class="review-fee">$400–$1,500</p>
+<p>Send me the paper and the sentence you want to write. I’ll check who entered the study, what the authors compared, and which other explanations still fit. You’ll get comments on the passage and a suggested revision.</p>
+<a href="mailto:devinteichrow@gmail.com?subject=Project%20inquiry%3A%20Study%20review&amp;body=Question%20or%20passage%3A%0A%0AAudience%3A%0A%0AExisting%20sources%3A%0A%0ADeadline%3A%0A%0ABudget%20range%3A%0A">Ask about study review</a>
+</div>
+<aside aria-label="Example from my writing" class="review-sample">
+<p>A Danish study estimated lithium exposure from the water supply where people lived. How much does that tell us about the water they actually drank?</p>
+<a href="https://dteichrow.github.io/essays/does-lithium-lower-alzheimers-risk/">Does Lithium Lower Alzheimer’s Risk?</a>
+</aside>
+</article>
+<section class="inquiry-close">
+<h2>Getting in touch</h2>
+<p>For a review, send a passage and its sources. The fee depends on how many claims need checking and how far back I need to dig. We’ll agree on the work and the fee before I start.</p>
+<p class="portfolio-links"><a href="mailto:devinteichrow@gmail.com">devinteichrow@gmail.com</a>
+<a download="" href="https://dteichrow.github.io/assets/referral/devin-teichrow-referral-packet.pdf">Download the one-page guide (PDF)</a></p>
+</section>
+</div></main>
+<footer class="site-footer"><div><p class="footer-title">The Edge of Epidemiology</p><p>Essays, evidence, and the history disease leaves behind.</p><p>Written and built by Devin Teichrow.</p></div><nav aria-label="Further reading"><a href="https://dteichrow.github.io/topics/">Topics</a><a href="https://dteichrow.github.io/historical/">Historical</a><a href="https://dteichrow.github.io/reference/">Reference</a><a href="https://dteichrow.github.io/methods/">Methods</a><a href="https://dteichrow.github.io/image-credits/">Image credits</a><a href="https://dteichrow.github.io/opportunities/">Research inquiries</a><a href="https://theedgeofepidemiology.substack.com/subscribe">Subscribe on Substack ↗</a></nav></footer>
 </body></html>

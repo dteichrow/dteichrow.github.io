@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 routes = {
     "Homepage": "",
-    "Work with me": "opportunities/",
+    "Research inquiries": "opportunities/",
     "American Epidemic Timeline": "tools/american-epidemic-timeline/",
     "Pathogen Atlas": "atlases/pathogen/",
     "Maritime Disease Atlas": "atlases/maritime/",

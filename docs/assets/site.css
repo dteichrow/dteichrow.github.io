@@ -372,22 +372,17 @@ small {
   height: 100%;
   object-fit: cover;
 }
-.essay-card-illustrated .essay-card-media {
-  position: relative;
-  margin-bottom: 3px;
+.essay-card-figure {
+  margin: 0 0 18px;
 }
-.essay-card-illustrated .essay-card-media img {
-  position: absolute;
-  right: 0;
-  width: 277%;
-  max-width: none;
-  object-position: right center;
+.essay-card-figure .essay-card-media {
+  margin-bottom: 0;
 }
-.essay-art-credit {
-  display: inline-block;
-  margin-bottom: 15px;
+.essay-card-figure figcaption {
   color: var(--slate);
   font-size: 0.75rem;
+  line-height: 1.5;
+  margin-top: 6px;
 }
 .card-utility-row {
   display: flex;
@@ -460,33 +455,20 @@ small {
   margin: 0;
   padding-left: 20px;
 }
-.commission-strip {
-  border-block: 1px solid var(--ink);
-  padding: 30px 0;
+.portfolio-links {
   display: flex;
-  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  margin: 18px 0 0;
+  font-size: 0.94rem;
+}
+.portfolio-links a,
+.review-entry a {
+  display: inline-flex;
   align-items: center;
-  gap: 28px;
-}
-.commission-strip h2 {
-  font-size: 2.4rem;
-  max-width: 650px;
-}
-.commission-strip p {
-  margin-bottom: 0;
-}
-.commission-strip .kicker {
-  margin-bottom: 12px;
-}
-.commission-strip > a {
-  flex-shrink: 0;
-}
-.home-commission-actions {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 12px;
-  flex-shrink: 0;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 6px 0;
 }
 .writing-grid .writing-card h3 a {
   color: var(--ink);
@@ -534,7 +516,7 @@ small {
 .role-contact > a {
   flex-shrink: 0;
 }
-.writing-portfolio + .role-contact {
+.writing-portfolio + .portfolio-links {
   margin-top: 40px;
 }
 .hiring-layout {
@@ -547,8 +529,14 @@ small {
 .hiring-layout h2 {
   font-size: clamp(1.7rem, 2.8vw, 2.5rem);
 }
+.about-hero {
+  max-width: none;
+}
 .about-josie {
   margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
 }
 .about-layout {
   display: grid;
@@ -566,9 +554,9 @@ small {
   height: auto;
 }
 .about-josie figcaption {
-  margin-top: 8px;
+  grid-column: 1 / -1;
+  font: italic 1.05rem/1.45 var(--display);
   color: var(--slate);
-  font-size: 12px;
 }
 @media (max-width: 700px) {
   .hiring-layout {
@@ -725,76 +713,82 @@ small {
   padding-top: 25px;
   margin-top: 40px;
 }
-.service-intro {
-  max-width: 800px;
-  margin: 0 0 35px;
-  color: var(--slate);
+.inquiries {
+  max-width: 1100px;
+  margin-inline: auto;
 }
-.service-package-card {
+.inquiry-intro,
+.review-entry {
   display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  gap: 5vw;
-  border-top: 1px solid var(--ink);
-  padding: 38px 0;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: clamp(36px, 6vw, 86px);
+  align-items: center;
+  padding-block: clamp(32px, 4vw, 56px);
 }
-.package-card-head h2 {
-  font-size: 2.3rem;
+.inquiry-intro .hero-title {
+  font-size: clamp(2.8rem, 5vw, 4.35rem);
 }
-.package-price {
-  font: 27px var(--display);
-  color: var(--indigo);
+.inquiry-intro .hero-intro {
+  margin-bottom: 20px;
+  text-wrap: pretty;
+  font-size: clamp(1.35rem, 2.2vw, 1.65rem);
 }
-.package-card-head p:last-child {
-  max-width: 450px;
+.inquiry-intro figure {
+  margin: 0;
 }
-.package-detail h3 {
-  font: 600 14px var(--utility);
-  margin: 4px 0 12px;
-}
-.package-detail li {
-  font-size: 15px;
-}
-.package-detail details {
-  border-block: 1px solid var(--line);
-  padding: 14px 0;
-  margin: 22px 0;
-  font-size: 14px;
-}
-.package-detail details p {
-  margin: 16px 0 0;
-}
-.package-detail summary {
-  font-weight: 600;
-  min-height: 30px;
-}
-.work-example span {
+.inquiry-intro img {
   display: block;
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  width: 100%;
+  mix-blend-mode: multiply;
+}
+.inquiry-intro figcaption {
+  margin-top: 8px;
+  font-size: 0.82rem;
   color: var(--slate);
 }
-.work-example a {
-  font-size: 14px;
+.review-entry,
+.inquiry-close {
+  border-top: 1px solid var(--ink);
 }
-.service-process {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 40px;
-  list-style-type: decimal-leading-zero;
-  padding-left: 25px;
+.inquiries h2 {
+  font-size: clamp(1.9rem, 3vw, 2.45rem);
+  margin-bottom: 10px;
 }
-.service-process h3 {
-  font-size: 1.65rem;
+.review-fee {
+  font-variant-numeric: tabular-nums;
+  color: var(--indigo);
+  font-weight: 600;
 }
-.service-process p {
-  font-size: 15px;
+.review-entry p {
+  margin-bottom: 12px;
 }
-.maintenance-note {
-  background: #ebe9de;
-  padding: 20px;
-  margin-top: 30px;
-  font-size: 15px;
+.review-sample {
+  padding-left: clamp(20px, 2vw, 30px);
+  border-left: 2px solid var(--rust);
+}
+.review-sample p {
+  font: clamp(1.25rem, 1.7vw, 1.5rem)/1.42 var(--display);
+}
+.review-sample a {
+  font-size: 0.94rem;
+  text-wrap: balance;
+}
+.inquiry-close {
+  padding-top: 32px;
+}
+.inquiry-close p {
+  max-width: 69ch;
+}
+@media (max-width: 800px) {
+  .review-entry,
+  .inquiry-intro {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .inquiry-intro figure {
+    margin-inline: auto;
+    max-width: 360px;
+  }
 }
 .search-controls {
   display: flex;
@@ -878,16 +872,9 @@ th {
   .opening-work {
     gap: 25px;
   }
-  .commission-strip {
-    align-items: start;
-    flex-direction: column;
-  }
   .role-contact {
     align-items: start;
     flex-direction: column;
-  }
-  .service-process {
-    gap: 25px;
   }
   .flagship-preview > div {
     padding: 22px;
@@ -917,13 +904,13 @@ th {
   }
   .site-nav {
     max-width: none;
-    justify-content: start;
-    gap: 0 22px;
-    margin-top: 16px;
+    justify-content: space-between;
+    gap: 0 8px;
+    margin-top: 12px;
   }
   .site-nav-link {
     font-size: 12px;
-    padding: 10px 0;
+    padding: 14px 0;
   }
   .hero {
     padding: 35px 0 26px;
@@ -937,9 +924,7 @@ th {
   .opening-work,
   .three-up,
   .two-up,
-  .detail-grid,
-  .service-package-card,
-  .service-process {
+  .detail-grid {
     grid-template-columns: 1fr;
   }
   .opening-work {
@@ -987,20 +972,6 @@ th {
   .prose {
     font-size: 20px;
   }
-  .service-package-card {
-    gap: 18px;
-    padding: 30px 0;
-  }
-  .package-card-head h2 {
-    font-size: 2.15rem;
-    margin-bottom: 16px;
-  }
-  .package-price {
-    margin-bottom: 16px;
-  }
-  .service-process {
-    gap: 10px;
-  }
   .search-controls {
     display: block;
   }
@@ -1009,9 +980,6 @@ th {
   }
   .search-label:last-child {
     max-width: none;
-  }
-  .commission-strip h2 {
-    font-size: 2rem;
   }
   .hero-actions {
     gap: 18px;
@@ -1057,9 +1025,6 @@ th {
     display: block;
   }
   .site-card,
-  .service-package-card {
-    break-inside: avoid;
-  }
   a {
     color: inherit;
   }
@@ -1128,6 +1093,10 @@ th {
 .about-name .hero-title { font-size: clamp(2.4rem, 4.1vw, 4rem); margin: 0; text-wrap: initial; }
 .about-portrait { display: block; width: clamp(72px, 9vw, 112px); height: auto; border-radius: 3px; }
 .about-bio > p { max-width: 53ch; }
+@media (max-width: 960px) {
+  .about-introduction { grid-template-columns: 1fr; gap: 24px; }
+  .about-bio > p { max-width: 68ch; }
+}
 .cv-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0 0; }
 .cv-document { max-width: 860px; }
 .cv-document p, .cv-document li { overflow-wrap: anywhere; }
@@ -1149,7 +1118,6 @@ th {
 .cv-publications li { margin-bottom: 24px; }
 .cv-publications p { margin: 6px 0; }
 @media (max-width: 700px) {
-  .about-introduction { grid-template-columns: 1fr; gap: 28px; }
   .about-layout { grid-template-columns: 1fr; gap: 18px; }
   .cv-actions .button { text-align: center; }
 }
@@ -1165,4 +1133,40 @@ th {
   .cv-section h2 { font-size: 16pt; }
   .cv-entry h3 { font-size: 12pt; }
   .cv-section li { break-inside: avoid; }
+}
+
+.filter-input, .filter-select {
+  min-height: 44px;
+  min-width: 0;
+  font-size: 16px;
+}
+.filter-select {
+  overflow: hidden;
+  -webkit-appearance: none;
+  appearance: none;
+  padding-right: 2rem;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%),
+    linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-size: 5px 5px;
+  background-position: right 17px center, right 12px center;
+  background-repeat: no-repeat;
+}
+@media (max-width: 369px) {
+  .site-nav {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .about-name .hero-title { font-size: 2rem; }
+  .about-name { gap: 12px; }
+}
+@media (forced-colors: active) {
+  .filter-select { appearance: auto; background-image: none; }
+}
+@media (max-width: 1024px), (any-pointer: coarse) {
+  .site-footer nav { row-gap: 0; }
+  .site-footer nav a, .site-nav-link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
 }

@@ -23,7 +23,7 @@ test.beforeEach(async ({ page }) => {
 test.afterEach(async ({ page }) => expect(page.__errors).toEqual([]));
 for (const width of [390, 768, 1440])
   for (const route of routes)
-    test(`${width}px layout ${route}`, async ({ page }) => {
+    test(`${width}px layout ${route}`, async ({ page, browserName }) => {
       await page.setViewportSize({ width, height: 1000 });
       await page.goto(route);
       await expect(page.locator("h1").first()).toBeVisible();
@@ -36,7 +36,10 @@ for (const width of [390, 768, 1440])
       expect(
         (await nav.boundingBox()).y + (await nav.boundingBox()).height,
       ).toBeLessThanOrEqual((await title.boundingBox()).y + 1);
-      await page.keyboard.press("Tab");
+      // macOS WebKit defaults to Option-Tab for links.
+      const linkKey = browserName === "webkit" && process.platform === "darwin"
+        ? "Alt+Tab" : "Tab";
+      await page.keyboard.press(linkKey);
       await expect(page.locator(".skip-link,.eoe-skip").first()).toBeFocused();
       await page.keyboard.press("Enter");
       expect(
@@ -289,16 +292,18 @@ test("ordinary pages never request 3D; service inquiry fields and prices agree",
   const requests = [];
   page.on("request", (r) => requests.push(r.url()));
   await page.goto("/opportunities/");
-  await expect(page.locator(".service-package-card")).toHaveCount(5);
-  await expect(page.locator(".package-price")).toHaveText([
-    "$650–$1,500",
+  await expect(page.locator(".review-entry")).toHaveCount(2);
+  await expect(page.locator(".review-fee")).toHaveText([
     "$500–$1,500",
     "$400–$1,500",
-    "$500–$1,500",
-    "$1,000–$3,000",
   ]);
+  const commission = await page
+    .getByRole("link", { name: "Commission a piece" })
+    .getAttribute("href");
+  expect(new URL(commission).searchParams.get("body")).toContain("Publication and audience:");
+  await expect(page.locator('.review-entry a[href^="mailto:"]')).toHaveCount(2);
   for (const href of await page
-    .locator('.service-package-card a[href^="mailto:"]')
+    .locator('.review-entry a[href^="mailto:"]')
     .evaluateAll((nodes) => nodes.map((n) => n.href))) {
     expect(decodeURIComponent(href).replaceAll("+", " ")).toContain(
       "Deadline:",

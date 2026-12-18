@@ -35,6 +35,7 @@ from .common import (
 )
 
 from .site_config import *
+from .site_services import INQUIRY_TITLE, INQUIRY_DESCRIPTION
 from .site_shell import site_nav, base_html, promote_first_hero_heading
 from .site_content import (
     post_folio_meta,
@@ -455,13 +456,15 @@ def render_about_page(base_url: str) -> str:
               <img class="about-portrait" src="{href("assets/about/devin-teichrow.png")}" alt="Devin Teichrow" width="292" height="300">
               <h1 class="hero-title">Devin Teichrow</h1>
             </div>
-            <p>I’m an epidemiologist and the writer behind <a href="https://theedgeofepidemiology.substack.com">The Edge of Epidemiology</a>. I trained at UCLA, and my neurology research has focused on migraine, cognition, and aging.</p>
+            <p>I write about historical epidemiology at <a href="https://theedgeofepidemiology.substack.com">The Edge of Epidemiology</a>. I earned my MSc in epidemiology at UCLA and have studied migraine, cognition, and aging.</p>
             <p>My writing has appeared in The Viking Herald, The Age of Exploration, and RealClearScience. <a href="{href("writing/")}">See my writing portfolio</a>.</p>
             {render_cv_actions(base_url)}
+            <p class="portfolio-links"><a href="{href("opportunities/")}">Research and writing</a><a href="{href("hiring/")}">For hiring teams</a></p>
           </div>
           <figure class="about-josie">
-            <img src="{href("assets/about/josie.webp")}" alt="Josie, a gray tabby peeking out from under the desk." width="900" height="600" fetchpriority="high">
-            <figcaption>Josie, under my desk.</figcaption>
+            <img src="{href("assets/about/josie-window.webp")}" alt="Josie, a gray tabby, looking over her shoulder by the window." width="768" height="1024" fetchpriority="high">
+            <img src="{href("assets/about/josie-nap.webp")}" alt="Josie asleep on her perch with one white paw under her chin." width="768" height="1024">
+            <figcaption>Josie, before and after reading the first draft.</figcaption>
           </figure>
         </div>
       </section>
@@ -1282,7 +1285,9 @@ def atlas_overlay_html(
 ):
     from .site_exhibits import exhibit_nav
 
-    return "", exhibit_nav(home_href, tools_href, newsdesk_href, essays_href)
+    return "", exhibit_nav(
+        home_href, tools_href, newsdesk_href, essays_href, home_href.rstrip("/") + "/about/"
+    )
 
 
 def inject_atlas_overlay(
@@ -1809,11 +1814,11 @@ def build_site(
     )
     search_index.append(
         {
-            "title": "Work with me",
+            "title": INQUIRY_TITLE,
             "section": "About",
-            "summary": "Work with Devin Teichrow on epidemiology, evidence, disease history, science communication, data projects, and public-health exhibits.",
+            "summary": INQUIRY_DESCRIPTION,
             "url": link_for(base_url, "opportunities/"),
-            "keywords": "consulting collaboration epidemiology data science communication atlases public health",
+            "keywords": "work with me consulting freelance editor commissions fact checking history evidence methods review",
         }
     )
     search_index.append(

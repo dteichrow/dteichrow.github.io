@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urljoin
 from .common import format_display_date
+from .site_services import INQUIRY_TITLE, INQUIRY_DESCRIPTION
 from .site_config import (
     AUTHOR_SAME_AS,
     DEFAULT_SOCIAL_IMAGE,
@@ -224,11 +225,11 @@ def seo_profile_for_route(
         title = "About Devin Teichrow | Edge of Epidemiology"
         description = "About Devin Teichrow and The Edge of Epidemiology: epidemiology, neurology research, historical disease writing, outbreak reporting, and science communication."
     elif route == "opportunities/":
-        title = "Work With Devin Teichrow | Edge of Epidemiology"
-        description = "Collaborate with Devin Teichrow on epidemiology, public-health data, historical disease writing, science communication, outbreak tools, and disease atlas projects."
+        title = f"{INQUIRY_TITLE} | Devin Teichrow"
+        description = INQUIRY_DESCRIPTION
     elif route == "assets/referral/devin-teichrow-referral-packet.html":
-        title = "Work With Devin Teichrow | Edge of Epidemiology"
-        description = "Portable referral copy for Devin Teichrow's research services. Visit the canonical opportunities page for current packages and contact information."
+        title = f"{INQUIRY_TITLE} | Devin Teichrow"
+        description = "Devin Teichrow’s guide to historical research, study review, and writing commissions."
         noindex = True
         redirect_url = f"{PUBLIC_SITE_ORIGIN}/opportunities/"
 

@@ -13,8 +13,8 @@ def strip_exhibit_nav(text):
     )
 
 
-def exhibit_nav(home, tools, news, essays):
-    return f'<a class="eoe-skip" href="#exhibit-main">Skip to exhibit</a><header class="eoe-exhibit-nav"><a href="{home}">The Edge of Epidemiology</a><nav aria-label="Exhibit navigation"><a href="{essays}">Essays</a><a href="{tools}">Exhibits</a><a href="{news}">Newsdesk</a><a href="../../opportunities/">Work with me</a></nav></header>'
+def exhibit_nav(home, tools, news, essays, about):
+    return f'<a class="eoe-skip" href="#exhibit-main">Skip to exhibit</a><header class="eoe-exhibit-nav"><a href="{home}">The Edge of Epidemiology</a><nav aria-label="Exhibit navigation"><a href="{essays}">Essays</a><a href="{tools}">Exhibits</a><a href="{news}">Newsdesk</a><a href="{about}">About</a></nav></header>'
 
 
 def finalize_exhibit_shells(docs_dir, base_url):
@@ -33,7 +33,7 @@ def finalize_exhibit_shells(docs_dir, base_url):
         text = strip_exhibit_nav(path.read_text())
         text = re.sub(r'<header class="tool-topbar".*?</header>', "", text, flags=re.S)
         nav = exhibit_nav(
-            *(link_for(base_url, p) for p in ["", "tools/", "newsdesk/", "essays/"])
+            *(link_for(base_url, p) for p in ["", "tools/", "newsdesk/", "essays/", "about/"])
         )
         text = re.sub(
             r"(<body[^>]*>)",

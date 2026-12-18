@@ -46,14 +46,13 @@ def render_home(posts, tools, latest, base_url):
         body=f'''
     <section class="hero hero-home">
     <h1 class="hero-title">Disease follows human arrangements.</h1>
-    <p class="hero-intro">I’m Devin Teichrow, a UCLA-trained epidemiologist and science writer. I follow outbreaks through the records people leave behind, from medieval Cairo to health departments today.</p></section>
+    <p class="hero-intro">I’m <a href="{href("about/")}">Devin Teichrow</a>, a UCLA-trained epidemiologist and science writer. I follow outbreaks through the records people leave behind, from medieval Cairo to health departments today.</p></section>
     <section class="opening-work" aria-label="Featured work"><div class="featured-essay"><p class="kicker">The latest essay</p>{feature}</div>
     <article class="flagship-preview">{render_exhibit_image("maritime-disease-atlas", base_url, link_for(base_url, "atlases/maritime/"), eager=True)}<div><h2><a href="{href("atlases/maritime/")}">Maritime Disease Atlas</a></h2><p>Where did sailors sleep, store water, and care for the sick? Explore the cutaway, then follow the ships and outbreaks on the map.</p></div></article></section>
     <section class="home-section"><div class="section-head section-head-split"><h2>Recent essays</h2><a class="text-link" href="{href("essays/")}">All essays →</a></div><div class="card-grid three-up essays-grid">{recent}</div></section>
     <section class="home-section home-exhibits"><div class="section-head section-head-split"><h2>Exhibits</h2><a class="text-link" href="{href("tools/")}">All exhibits →</a></div><div class="card-grid three-up home-exhibit-grid">{exhibits}</div></section>
     <section class="home-section newsdesk-panel"><div class="section-head section-head-split"><h2>The Pathogen Dispatch</h2><a class="text-link" href="{href("newsdesk/")}">Open the Newsdesk →</a></div>{f'<ul class="dispatch-topics" aria-label="Tracked topics">{stories}</ul>' if stories else ''}</section>
-    <section class="home-section"><div class="section-head section-head-split"><h2>Writing elsewhere</h2><a class="text-link" href="{href("writing/")}">Full portfolio →</a></div><div class="card-grid three-up writing-grid">{writing_cards}</div></section>
-    <section class="commission-strip"><div><h2>Work with me</h2><p>I take on research websites, evidence reviews, data analysis, and interactive exhibits.</p></div><div class="home-commission-actions"><a class="button primary" href="{href("opportunities/")}">See projects and prices →</a><a class="text-link" href="{href("hiring/")}">Hiring for a role? →</a></div></section>''',
+    <section class="home-section"><div class="section-head section-head-split"><h2>Writing elsewhere</h2><a class="text-link" href="{href("writing/")}">Full portfolio →</a></div><div class="card-grid three-up writing-grid">{writing_cards}</div></section>''',
     )
 
 
@@ -98,7 +97,7 @@ def render_writing_page(base_url):
         description="Selected essays and reporting by Devin Teichrow, published by The Viking Herald, The Age of Exploration, RealClearScience, and Knock LA.",
         active="writing",
         base_url=base_url,
-        body=f'''<section class="hero"><p class="kicker">Writing portfolio</p><h1 class="hero-title">Selected work</h1><p class="subtitle">Reporting and essays on disease, evidence, history, and the structures that shape health.</p><p>For writing published on The Edge of Epidemiology, see the <a href="{html.escape(link_for(base_url, "essays/"))}">essay archive</a>. The links below take you to articles published by other outlets.</p></section><section class="home-section writing-portfolio"><div class="card-grid three-up writing-grid">{render_writing_cards(entries, base_url)}</div></section><section class="commission-strip role-contact" id="role-contact"><div><p class="kicker">For hiring teams</p><h2>Looking for epidemiology, research, or science communication experience?</h2><p>My work spans epidemiologic research, evidence synthesis, data analysis, public writing, and digital health communication.</p></div><a class="button primary" href="{html.escape(link_for(base_url, "hiring/"))}">See my background and get in touch ↗</a></section>''',
+        body=f'''<section class="hero"><p class="kicker">Writing portfolio</p><h1 class="hero-title">Selected work</h1><p class="subtitle">Reporting and essays on disease, evidence, history, and the structures that shape health.</p><p>For writing published on The Edge of Epidemiology, see the <a href="{html.escape(link_for(base_url, "essays/"))}">essay archive</a>. The links below take you to articles published by other outlets.</p></section><section class="home-section writing-portfolio"><div class="card-grid three-up writing-grid">{render_writing_cards(entries, base_url)}</div></section><p class="portfolio-links" id="role-contact"><a href="{html.escape(link_for(base_url, "opportunities/"))}">Writing commissions and research inquiries</a><a href="{html.escape(link_for(base_url, "hiring/"))}">For hiring teams</a></p>''',
     )
 
 

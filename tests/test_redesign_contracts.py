@@ -98,10 +98,19 @@ def test_curated_site_samples_are_not_population_estimates():
 def test_services_show_each_price_once_with_honest_examples():
     soup = BeautifulSoup(render_opportunities_page("/"), "html.parser")
     registry = load_services()
-    assert [node.get_text(strip=True) for node in soup.select(".package-price")] == [
+    assert [node.get_text(strip=True) for node in soup.select(".review-fee")] == [
         p["price"] for p in registry["packages"]
     ]
-    assert len(soup.select(".service-package-card .work-example")) == 5
+    assert [p["name"] for p in registry["packages"]] == [
+        "Historical fact-checking", "Study review"
+    ]
+    for review in registry["packages"]:
+        article = soup.find(id=review["id"])
+        assert article.h2.text == review["name"]
+        assert article.select_one(".review-sample a")["href"] == "/" + review["route"]
+    for retired in ("Auto Publications", "Visibility Package", "Cleanup Sprint",
+                    "Topic Monitor", "maintenance", "Work with me"):
+        assert retired not in soup.get_text()
     assert "DNS" not in soup.get_text()
 
 

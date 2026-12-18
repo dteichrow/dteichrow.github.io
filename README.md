@@ -11,7 +11,7 @@ The site combines long-form science writing, outbreak monitoring, disease refere
 - [Essays](https://dteichrow.github.io/essays/): public archive of epidemiology, infectious-disease history, neuroepidemiology, and evidence-methods writing.
 - [Virtual Teaching Tools](https://dteichrow.github.io/tools/): interactive maps, timelines, atlases, and evidence exhibits.
 - [Pathogen and disease reference pages](https://dteichrow.github.io/reference/): concise pages organized around outbreak and disease-literacy needs.
-- [Opportunities / portfolio page](https://dteichrow.github.io/opportunities/): summary of research communication, evidence translation, and applied public-health work.
+- [Research and writing](https://dteichrow.github.io/opportunities/) covers editorial commissions, historical fact-checking, and study review.
 
 ## Why This Exists
 

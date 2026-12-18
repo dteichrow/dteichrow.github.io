@@ -96,7 +96,7 @@ def imported_shell_footer(base_url: str) -> str:
             ("Methods", "methods/"),
             ("Image credits", "image-credits/"),
             ("Notebook", "notebook/"),
-            ("Work with me", "opportunities/"),
+            ("Research inquiries", "opportunities/"),
         ]
     )
     return f'<footer class="eoe-import-footer"><p>The Edge of Epidemiology · The Pathogen Dispatch</p><nav aria-label="Further reading">{links}</nav></footer>'

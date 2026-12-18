@@ -12,7 +12,6 @@ PRIMARY_NAV = [
     ("Exhibits", "tools/", "tools"),
     ("Newsdesk", "newsdesk/", "newsdesk"),
     ("About", "about/", "about"),
-    ("Work with me", "opportunities/", "opportunities"),
     ("Search", "search/", "search"),
 ]
 
@@ -50,7 +49,7 @@ def base_html(
             ("Reference", "reference/"),
             ("Methods", "methods/"),
             ("Image credits", "image-credits/"),
-            ("Work with me", "opportunities/"),
+            ("Research inquiries", "opportunities/"),
         ]
     )
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">

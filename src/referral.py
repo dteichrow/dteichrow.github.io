@@ -8,11 +8,8 @@ from reportlab.platypus import (
     SimpleDocTemplate,
     Paragraph,
     Spacer,
-    Table,
-    TableStyle,
-    PageBreak,
 )
-from .site_services import load_services, inquiry_url
+from .site_services import INQUIRY_TITLE, load_services
 from .common import PROJECT_ROOT
 from .site_seo import public_url_for_route
 
@@ -51,24 +48,24 @@ def build_referral(destination=None):
         "body": ParagraphStyle(
             "body",
             fontName="Helvetica",
-            fontSize=10.5,
-            leading=15.5,
+            fontSize=12,
+            leading=17,
             textColor=INK,
             spaceAfter=9,
         ),
         "small": ParagraphStyle(
             "small",
             fontName="Helvetica",
-            fontSize=9,
-            leading=13,
+            fontSize=10,
+            leading=14,
             textColor=INK,
             spaceAfter=6,
         ),
         "kicker": ParagraphStyle(
             "kicker",
             fontName="Helvetica-Bold",
-            fontSize=9,
-            leading=13,
+            fontSize=10,
+            leading=14,
             textColor=INDIGO,
             spaceAfter=13,
         ),
@@ -95,99 +92,33 @@ def build_referral(destination=None):
         canvas.setFillColor(INK)
         canvas.setFont("Helvetica", 8)
         canvas.drawString(44, 27, "DEVIN TEICHROW / THE EDGE OF EPIDEMIOLOGY")
-        canvas.drawRightString(568, 27, f"{doc.page}")
+        canvas.drawRightString(568, 27, opportunities.removeprefix("https://"))
+        canvas.linkURL(opportunities, (425, 22, 568, 38), relative=0)
         canvas.restoreState()
 
     flow = [
-        para("RESEARCH / WRITING / PUBLIC EXHIBITS", "kicker"),
-        para("Make your research<br/>easier to use.", "title"),
-        para(
-            "Devin Teichrow, MSc<br/>UCLA-trained epidemiologist with neurology research experience; writer and builder behind The Edge of Epidemiology."
-        ),
-        para(
-            "I help researchers, labs, health teams, and editors turn technical work into clear writing, useful analysis, and public websites."
-        ),
-        Spacer(1, 12),
+        para("DEVIN TEICHROW, MSc  /  EPIDEMIOLOGIST", "kicker"),
+        para(esc(INQUIRY_TITLE), "title"),
+        para(esc(registry["intro"])),
+        para(esc(registry["commissions"])),
+        para(link("Selected writing", public_url_for_route("writing/")), "small"),
     ]
-    rows = []
-    for package in packages:
-        rows.append(
-            [
-                para(
-                    link(
-                        package["name"],
-                        opportunities + "#" + package["id"],
-                    ),
-                    "body",
-                ),
-                para(esc(package["price"]), "body"),
-            ]
-        )
-    table = Table(rows, colWidths=[390, 134], hAlign="LEFT")
-    table.setStyle(
-        TableStyle(
-            [
-                ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                ("LINEBELOW", (0, 0), (-1, -1), 0.4, colors.HexColor("#b2b3c0")),
-                ("LEFTPADDING", (0, 0), (-1, -1), 0),
-                ("RIGHTPADDING", (0, 0), (-1, -1), 10),
-                ("TOPPADDING", (0, 0), (-1, -1), 8),
-                ("BOTTOMPADDING", (0, 0), (-1, -1), 7),
-            ]
-        )
-    )
-    flow += [
-        table,
-        Spacer(1, 20),
-        para(
-            "Define the deliverable → build and review → hand over the work".replace(
-                "→", " / "
-            ),
-            "h2",
-        ),
-        para(
-            "We agree on the audience, source material, output, scope, and review points. You receive the finished artifact, relevant source files, and instructions for using or updating it."
-        ),
-        para(f"<b>Maintenance: {esc(registry['maintenance'])}</b>, separately scoped."),
-        para(
-            "To start, send the problem, audience, existing materials, deadline, and budget range."
-        ),
-        para(link(contact, inquiry_url("Research project", contact))),
-        para(
-            link(
-                "View current packages and examples",
-                opportunities,
-            ),
-            "small",
-        ),
-        PageBreak(),
-    ]
-    for index, package in enumerate(packages):
-        if index == 3:
-            flow.append(PageBreak())
-        flow.extend(
-            [
-                para(f"{index + 1:02} / {esc(package['price'])}", "kicker"),
-                para(esc(package["name"]), "h2"),
-                para(esc(package["problem"]), "small"),
-                para(
-                    "<b>What you receive</b><br/>"
-                    + "<br/>".join("• " + esc(t) for t in package["deliverables"]),
-                    "small",
-                ),
-                para("<b>To begin:</b> " + esc(package["materials"]), "small"),
-                para("<b>Scope:</b> " + esc(package["scope"]), "small"),
-                para(
-                    "Example from my own work: "
-                    + link(
-                        package["example"],
-                        public_url_for_route(package["route"]),
-                    ),
-                    "small",
-                ),
-                Spacer(1, 15),
-            ]
-        )
+    for review in packages:
+        flow.extend([
+            Spacer(1, 19),
+            para(link(review["name"], opportunities + "#" + review["id"])
+                 + "  " + esc(review["price"]), "h2"),
+            para(esc(review["deliverable"])),
+            para("From my writing &nbsp; " + link(
+                review["example"], public_url_for_route(review["route"])
+            ), "small"),
+        ])
+    flow.extend([
+        Spacer(1, 19),
+        para("Getting in touch", "h2"),
+        para(esc(registry["scope"])),
+        para(link(contact, "mailto:" + contact)),
+    ])
     doc = SimpleDocTemplate(
         str(destination / "devin-teichrow-referral-packet.pdf"),
         pagesize=(612, 792),
@@ -195,7 +126,7 @@ def build_referral(destination=None):
         leftMargin=44,
         topMargin=57,
         bottomMargin=57,
-        title="Work with Devin Teichrow - Research services",
+        title=f"{INQUIRY_TITLE} | Devin Teichrow",
         author="Devin Teichrow",
     )
     doc.build(flow, onFirstPage=page, onLaterPages=page)
@@ -219,6 +150,9 @@ def build_referral(destination=None):
     style = portable.new_tag("style")
     style.string = (PROJECT_ROOT / "assets/site.css").read_text()
     stylesheet.replace_with(style)
+    # The portable guide is text-only and works offline.
+    portable.select_one(".inquiry-intro figure").decompose()
+    portable.select_one(".inquiry-intro")["style"] = "display:block;max-width:68ch"
     for script in portable.select("script"):
         script.decompose()
     for node in portable.select('[href^="/"]'):

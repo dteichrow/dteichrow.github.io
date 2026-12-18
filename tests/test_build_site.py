@@ -93,7 +93,7 @@ def test_transform_imported_html_rewrites_known_paths() -> None:
     assert "Edge of Epidemiology" in transformed
     navigation = BeautifulSoup(transformed, "html.parser").select_one('.eoe-shell-links')
     assert [a.get_text() for a in navigation.select('a')] == [
-        'Essays', 'Writing', 'Exhibits', 'Newsdesk', 'About', 'Work with me', 'Search'
+        'Essays', 'Writing', 'Exhibits', 'Newsdesk', 'About', 'Search'
     ]
     assert "The Edge of Epidemiology" in transformed
     assert "By Devin Teichrow" in transformed
@@ -744,16 +744,17 @@ atlases:
     assert "2 pieces from The Edge of Epidemiology" in essays_index
     assert "Legacy Visible Post" in essays_index
     assert "Removed Post" not in essays_index
-    assert "See projects and prices" in home_text
-    assert 'href="/opportunities/"' in home_text
-    assert 'href="/hiring/"' in home_text
+    home_page = BeautifulSoup(home_text, "html.parser")
+    assert not home_page.select('header a[href="/opportunities/"],main a[href="/opportunities/"]')
+    assert home_page.select_one('footer a[href="/opportunities/"]').text == "Research inquiries"
+    assert home_page.select_one('.hero-intro a[href="/about/"]')
     writing_text = (docs_dir / "writing" / "index.html").read_text()
     assert 'href="/hiring/"' in writing_text
     assert "Budget+range" not in writing_text
     assert "site-brand" in home_text
     assert "By Devin Teichrow" in home_text or "I’m Devin Teichrow" in home_text
     assert "Unified site" not in home_text
-    assert "button primary" in home_text
+    assert "See projects and prices" not in home_text
     assert "site-header-inner" in home_text
     assert home_text.index('<header class="site-header">') < home_text.index(
         '<main class="page"'
@@ -763,27 +764,34 @@ atlases:
     about_text = (docs_dir / "about" / "index.html").read_text()
     about_soup = BeautifulSoup(about_text, "html.parser")
     assert about_soup.select_one("h1").get_text(strip=True) == "Devin Teichrow"
-    assert about_soup.select_one('.about-introduction .about-josie img')["src"] == "/assets/about/josie.webp"
-    assert "Josie, under my desk." in about_text
+    portraits = about_soup.select(".about-introduction .about-josie img")
+    assert [img["src"] for img in portraits] == [
+        "/assets/about/josie-window.webp", "/assets/about/josie-nap.webp"
+    ]
+    assert all("Josie" in img["alt"] for img in portraits)
+    assert about_soup.select_one('.about-bio a[href="/opportunities/"]')
+    assert about_soup.select_one('.about-bio a[href="/hiring/"]')
     assert "University of California, Irvine" not in about_text
     assert "The Viking Herald, The Age of Exploration, and RealClearScience" in about_text
     assert about_soup.select_one('.about-bio a[href="/about/cv/"]')
     assert about_soup.select_one('.about-bio a[href="https://theedgeofepidemiology.substack.com"]')
     assert "diseases do not move only through bodies" not in about_text
     opportunities_text = (docs_dir / "opportunities" / "index.html").read_text()
-    assert "UCLA-trained epidemiologist and science writer with neurology research experience" in opportunities_text
+    assert "history of disease" in opportunities_text
     assert "working in neurology at UC Irvine" not in opportunities_text
     services = BeautifulSoup(opportunities_text, "html.parser")
-    assert len(services.select(".service-package-card")) == 5
-    assert "Work with me" in services.get_text()
-    assert "Download the referral guide" in opportunities_text
+    assert len(services.select(".review-entry")) == 2
+    assert services.h1.get_text() == "Research and writing"
+    assert "Download the one-page guide" in opportunities_text
     assert "Domain direction" not in opportunities_text
     assert "DNS" not in services.get_text()
     assert "devinteichrow@gmail.com" in opportunities_text
-    assert "Define the deliverable" in opportunities_text
-    assert "Build and review" in opportunities_text
-    assert "Hand over the work" in opportunities_text
-    assert "Example from my own work" in opportunities_text
+    assert "Commission a piece" in opportunities_text
+    assert "before I start" in opportunities_text
+    assert len(services.select(".review-sample a")) == 2
+    inquiries = [item for item in search_index if item["url"] == "/opportunities/"]
+    assert len(inquiries) == 1
+    assert inquiries[0]["title"] == services.h1.get_text()
     hiring_text = (docs_dir / "hiring" / "index.html").read_text()
     assert "Have a role in mind?" in hiring_text
     assert 'href="/writing/"' in hiring_text

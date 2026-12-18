@@ -32,6 +32,12 @@ def test_portable_referral_html_canonicalizes_to_opportunities(tmp_path):
 
 def test_referral_links_open_the_live_packages_and_examples(tmp_path):
     pdf = PdfReader(build_referral(tmp_path))
+    assert len(pdf.pages) == 1
+    text = " ".join(pdf.pages[0].extract_text().split())
+    for review in load_services()["packages"]:
+        assert review["name"] in text
+        assert review["price"].replace("–", "-") in text
+    assert "maintenance" not in text and "Auto Publications" not in text
     urls = [
         annotation.get_object()["/A"]["/URI"]
         for page in pdf.pages
