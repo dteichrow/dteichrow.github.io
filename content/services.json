@@ -1,26 +1,40 @@
 {
   "contact": "devinteichrow@gmail.com",
-  "intro": "I write The Edge of Epidemiology and help writers and editors check the numbers their stories depend on.",
-  "commissions": "I take commissions for essays and reporting on the history of disease and public health. Tell me what caught your attention, where the piece would run, and the length and fee you have in mind.",
-  "scope": "For a review, send a passage and its sources. The fee depends on how many claims need checking and how far back I need to dig. We’ll agree on the work and the fee before I start.",
+  "intro": "I write about the history of disease at The Edge of Epidemiology. I also help writers and editors check the numbers their stories depend on.",
+  "scope": "Send a passage and its sources, or tell me what caught your attention and who you’re writing for. If you have a deadline or budget in mind, include it. We’ll agree on the work and the fee before I start.",
   "packages": [
     {
       "id": "historical-sources",
-      "name": "Historical fact-checking",
-      "price": "$500–$1,500",
+      "name": "Historical research and fact-checking",
+      "price": "Focused fact-checking starts at $150. More extensive historical investigations generally range from $500 to $1,500.",
       "question": "On one Friday in 1460, Cairo’s inheritance bureau recorded 280 deaths. At a single prayer ground, mourners prayed over 570 bodies. Who made it into each count?",
-      "deliverable": "I’ll trace a claim back to the earliest source I can find and flag where the story changed in the retelling. You’ll get an annotated passage with citations and a note on what’s still uncertain.",
+      "deliverable": "I trace historical claims back to their original sources, investigate conflicting accounts, and examine what surviving records can tell us about disease and mortality.",
       "example": "Who Counted Plague Deaths in Late-Medieval Cairo?",
-      "route": "essays/who-counted-plague-deaths-in-late/"
+      "route": "essays/who-counted-plague-deaths-in-late/",
+      "action": "Ask about historical research",
+      "prompt": "Claim or passage"
     },
     {
       "id": "study-review",
-      "name": "Study review",
-      "price": "$400–$1,500",
+      "name": "Epidemiological review",
+      "price": "Single-study reviews start at $175. Broader evidence reviews start at $400.",
       "question": "A Danish study estimated lithium exposure from the water supply where people lived. How much does that tell us about the water they actually drank?",
-      "deliverable": "Send me the paper and the sentence you want to write. I’ll check who entered the study, what the authors compared, and which other explanations still fit. You’ll get comments on the passage and a suggested revision.",
+      "deliverable": "Send me the study and the claim you want to make. I’ll examine the study design, the population, the comparisons, and the limitations that matter to your argument.",
       "example": "Does Lithium Lower Alzheimer’s Risk?",
-      "route": "essays/does-lithium-lower-alzheimers-risk/"
+      "route": "essays/does-lithium-lower-alzheimers-risk/",
+      "action": "Ask about a study",
+      "prompt": "Study link and claim"
+    },
+    {
+      "id": "commissions",
+      "name": "Books, documentaries, and commissioned writing",
+      "deliverable": "I’m available for historical and epidemiological consultation on books, documentaries, podcasts, and long-form reporting. I also accept commissions for original essays and features.",
+      "price": "Fees depend on the research and reporting involved.",
+      "question": "How did baby teeth become a record of nuclear fallout?",
+      "example": "Selected writing and reporting",
+      "route": "writing/",
+      "action": "Discuss a project or commission a piece",
+      "prompt": "Project, format, and scope"
     }
   ]
 }

@@ -1833,7 +1833,7 @@ def build_site(
             "section": "About",
             "summary": INQUIRY_DESCRIPTION,
             "url": link_for(base_url, "opportunities/"),
-            "keywords": "work with me consulting freelance editor commissions fact checking history evidence methods review",
+            "keywords": "work with me consulting freelance editor commissions fact checking history evidence methods review books documentaries podcasts epidemiology",
         }
     )
     search_index.append(

@@ -9,7 +9,7 @@ from reportlab.platypus import (
     Paragraph,
     Spacer,
 )
-from .site_services import INQUIRY_TITLE, load_services
+from .site_services import INQUIRY_TITLE, format_fee, load_services
 from .common import PROJECT_ROOT
 from .site_seo import public_url_for_route
 
@@ -48,8 +48,8 @@ def build_referral(destination=None):
         "body": ParagraphStyle(
             "body",
             fontName="Helvetica",
-            fontSize=12,
-            leading=17,
+            fontSize=11.5,
+            leading=15.5,
             textColor=INK,
             spaceAfter=9,
         ),
@@ -100,21 +100,19 @@ def build_referral(destination=None):
         para("DEVIN TEICHROW, MSc  /  EPIDEMIOLOGIST", "kicker"),
         para(esc(INQUIRY_TITLE), "title"),
         para(esc(registry["intro"])),
-        para(esc(registry["commissions"])),
-        para(link("Selected writing", public_url_for_route("writing/")), "small"),
     ]
     for review in packages:
         flow.extend([
-            Spacer(1, 19),
-            para(link(review["name"], opportunities + "#" + review["id"])
-                 + "  " + esc(review["price"]), "h2"),
+            Spacer(1, 15),
+            para(link(review["name"], opportunities + "#" + review["id"]), "h2"),
             para(esc(review["deliverable"])),
-            para("From my writing &nbsp; " + link(
+            para(format_fee(review["price"])),
+            para(link(
                 review["example"], public_url_for_route(review["route"])
             ), "small"),
         ])
     flow.extend([
-        Spacer(1, 19),
+        Spacer(1, 15),
         para("Getting in touch", "h2"),
         para(esc(registry["scope"])),
         para(link(contact, "mailto:" + contact)),

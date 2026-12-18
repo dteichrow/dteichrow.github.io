@@ -98,11 +98,16 @@ def test_curated_site_samples_are_not_population_estimates():
 def test_services_show_each_price_once_with_honest_examples():
     soup = BeautifulSoup(render_opportunities_page("/"), "html.parser")
     registry = load_services()
-    assert [node.get_text(strip=True) for node in soup.select(".review-fee")] == [
+    assert [node.get_text().strip() for node in soup.select(".review-fee")] == [
         p["price"] for p in registry["packages"]
     ]
     assert [p["name"] for p in registry["packages"]] == [
-        "Historical fact-checking", "Study review"
+        "Historical research and fact-checking",
+        "Epidemiological review",
+        "Books, documentaries, and commissioned writing",
+    ]
+    assert [node.get_text() for node in soup.select(".review-fee b")] == [
+        "$150", "$500 to $1,500", "$175", "$400"
     ]
     for review in registry["packages"]:
         article = soup.find(id=review["id"])

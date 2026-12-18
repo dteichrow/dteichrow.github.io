@@ -757,7 +757,9 @@ small {
 .review-fee {
   font-variant-numeric: tabular-nums;
   color: var(--indigo);
-  font-weight: 600;
+}
+.review-fee b {
+  white-space: nowrap;
 }
 .review-entry p {
   margin-bottom: 12px;

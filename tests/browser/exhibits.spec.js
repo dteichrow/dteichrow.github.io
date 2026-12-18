@@ -292,25 +292,29 @@ test("ordinary pages never request 3D; service inquiry fields and prices agree",
   const requests = [];
   page.on("request", (r) => requests.push(r.url()));
   await page.goto("/opportunities/");
-  await expect(page.locator(".review-entry")).toHaveCount(2);
+  const entries = page.locator(".review-entry");
+  await expect(entries).toHaveCount(3);
   await expect(page.locator(".review-fee")).toHaveText([
-    "$500–$1,500",
-    "$400–$1,500",
+    "Focused fact-checking starts at $150. More extensive historical investigations generally range from $500 to $1,500.",
+    "Single-study reviews start at $175. Broader evidence reviews start at $400.",
+    "Fees depend on the research and reporting involved.",
   ]);
-  const commission = await page
-    .getByRole("link", { name: "Commission a piece" })
-    .getAttribute("href");
-  expect(new URL(commission).searchParams.get("body")).toContain("Publication and audience:");
-  await expect(page.locator('.review-entry a[href^="mailto:"]')).toHaveCount(2);
-  for (const href of await page
-    .locator('.review-entry a[href^="mailto:"]')
-    .evaluateAll((nodes) => nodes.map((n) => n.href))) {
-    expect(decodeURIComponent(href).replaceAll("+", " ")).toContain(
-      "Deadline:",
-    );
-    expect(decodeURIComponent(href).replaceAll("+", " ")).toContain(
-      "Budget range:",
-    );
+  const prompts = [
+    "Claim or passage:",
+    "Study link and claim:",
+    "Project, format, and scope:",
+  ];
+  for (const [index, prompt] of prompts.entries()) {
+    const entry = entries.nth(index);
+    const link = entry.locator('a[href^="mailto:"]');
+    await expect(link).toHaveCount(1);
+    const params = new URL(await link.getAttribute("href")).searchParams;
+    expect(params.get("subject")).toContain(await entry.locator("h2").innerText());
+    for (const field of [
+      prompt, "Publication and audience:", "Existing sources:", "Deadline:", "Budget range:",
+    ]) {
+      expect(params.get("body")).toContain(field);
+    }
   }
   expect(
     requests.filter((u) => u.includes("/three/") || u.includes("ship3d")),

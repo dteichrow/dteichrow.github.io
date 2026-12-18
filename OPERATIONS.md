@@ -9,7 +9,7 @@ This repository owns the final GitHub Pages artifact. Edit source records and re
 | `content/posts.yml`, `content/post_bodies/` | Essay metadata, curated introductions and relationships, available full text |
 | `content/writing.yml` | Curated external bylines and publication status; omit an article URL until it is public |
 | `content/cv.json`, `src/site_cv.py` | Public CV content, accessible HTML, and matching selectable-text PDF |
-| `content/services.json` | Writing commissions, historical fact-checking, study review, and contact details |
+| `content/services.json` | Research and writing services, scope, prices, examples, and inquiry prompts |
 | `content/tools.yml`, `content/atlases.yml` | Exhibit discovery metadata and preserved routes |
 | `data/exhibits/` | Reviewed Viking and Revolutionary records, Histsearch dossiers and provenance |
 | `external/american_epidemic_timeline/data/` | Timeline events, evidence, images, uncertainty |
@@ -38,7 +38,7 @@ pnpm exec playwright install chromium
 
 The public build command is unchanged. It uses `EOE_EPI_DOSSIER_DOCS` when configured, a sibling checkout when available, or a temporary clone of `dteichrow/epi-dossier`. The upstream `rebuild_public` renderer processes existing exports in an isolated temporary directory. It does not fetch reports, send email, or rewrite the original upstream checkout. Collection timestamps remain the original timestamps.
 
-The research and writing page at /opportunities/ and the one-page referral PDF share this registry. The two review fees and essay links appear in both. Writing commissions are quoted individually. About, Writing, and the publication footer link to inquiries. Regenerate the guide independently with `.venv/bin/python -m src.referral`. These files are intentionally public under `assets/referral/`.
+The research and writing page at /opportunities/ and the one-page referral PDF share this registry. Each entry supplies the heading, description, fee terms, and example for both versions. Keep the section IDs stable for links from earlier guides. Consultation and commissioned writing are quoted individually. About, Writing, and the publication footer link to inquiries. Regenerate the guide independently with `.venv/bin/python -m src.referral`. These files are intentionally public under `assets/referral/`.
 
 ## Required validation
 

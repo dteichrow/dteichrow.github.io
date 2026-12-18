@@ -2,6 +2,7 @@
 
 import html
 import json
+import re
 from urllib.parse import quote, urlencode
 
 from .common import CONTENT_DIR, link_for
@@ -10,13 +11,18 @@ from .site_shell import base_html
 
 INQUIRY_TITLE = "Research and writing"
 INQUIRY_DESCRIPTION = (
-    "Commission an essay on the history of disease or ask Devin Teichrow to "
-    "check a historical claim or review how a study is being interpreted."
+    "Historical research, fact-checking, and epidemiological review by Devin Teichrow. "
+    "Ask about writing commissions or consultation on books, documentaries, and podcasts."
 )
 
 
 def load_services():
     return json.loads((CONTENT_DIR / "services.json").read_text())
+
+
+def format_fee(text):
+    """Emphasize just the dollar amounts in both HTML and ReportLab paragraphs."""
+    return re.sub(r"\$[\d,]+(?: to \$[\d,]+)?", r"<b>\g<0></b>", html.escape(text))
 
 
 def inquiry_url(name, contact, subject_prefix="Project inquiry", body=None):
@@ -35,18 +41,19 @@ def render_opportunities_page(base_url):
     def href(path):
         return esc(link_for(base_url, path))
 
-    def mail(name, **kwargs):
-        return esc(inquiry_url(name, contact, **kwargs))
-
     rows = []
     for review in registry["packages"]:
+        mail = inquiry_url(
+            review["name"], contact,
+            body=f"{review['prompt']}:\n\nPublication and audience:\n\nExisting sources:\n\nDeadline:\n\nBudget range:\n",
+        )
         rows.append(f"""
         <article class="review-entry" id="{esc(review['id'])}">
           <div>
             <h2>{esc(review['name'])}</h2>
-            <p class="review-fee">{esc(review['price'])}</p>
             <p>{esc(review['deliverable'])}</p>
-            <a href="{mail(review['name'])}">Ask about {esc(review['name'].lower())}</a>
+            <p class="review-fee">{format_fee(review['price'])}</p>
+            <a href="{esc(mail)}">{esc(review['action'])}</a>
           </div>
           <aside class="review-sample" aria-label="Example from my writing">
             <p>{esc(review['question'])}</p>
@@ -56,10 +63,6 @@ def render_opportunities_page(base_url):
 
     cover = ESSAY_COVERS["who-counted-plague-deaths-in-late"]
     gate = essay_cover_tag(cover, base_url, sizes="(max-width: 700px) 90vw, 360px", eager=True)
-    commission = mail(
-        "Writing commission",
-        body="Story idea:\n\nPublication and audience:\n\nLength:\n\nDeadline:\n\nFee:\n",
-    )
     return base_html(
         title=f"{INQUIRY_TITLE} | Devin Teichrow",
         description=INQUIRY_DESCRIPTION,
@@ -72,9 +75,8 @@ def render_opportunities_page(base_url):
               <p class="kicker">Devin Teichrow · Epidemiologist</p>
               <h1 class="hero-title">{INQUIRY_TITLE}</h1>
               <p class="hero-intro">{esc(registry["intro"])}</p>
-              <p>{esc(registry["commissions"])}</p>
-              <p class="portfolio-links"><a href="{commission}">Commission a piece</a>
-                <a href="{href("writing/")}">Selected writing</a></p>
+              <p class="portfolio-links"><a href="mailto:{esc(contact)}">{esc(contact)}</a>
+                <a href="{href("assets/referral/devin-teichrow-referral-packet.pdf")}" download>Download the one-page guide (PDF)</a></p>
             </div>
             <figure>
               {gate}
@@ -85,8 +87,7 @@ def render_opportunities_page(base_url):
           <section class="inquiry-close">
             <h2>Getting in touch</h2>
             <p>{esc(registry["scope"])}</p>
-            <p class="portfolio-links"><a href="mailto:{esc(contact)}">{esc(contact)}</a>
-              <a href="{href("assets/referral/devin-teichrow-referral-packet.pdf")}" download>Download the one-page guide (PDF)</a></p>
+            <p class="portfolio-links"><a href="mailto:{esc(contact)}">{esc(contact)}</a></p>
           </section>
         </div>""",
     )

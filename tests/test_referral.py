@@ -34,9 +34,14 @@ def test_referral_links_open_the_live_packages_and_examples(tmp_path):
     pdf = PdfReader(build_referral(tmp_path))
     assert len(pdf.pages) == 1
     text = " ".join(pdf.pages[0].extract_text().split())
+    portable = BeautifulSoup(
+        (tmp_path / "devin-teichrow-referral-packet.html").read_text(), "html.parser"
+    )
     for review in load_services()["packages"]:
-        assert review["name"] in text
-        assert review["price"].replace("–", "-") in text
+        entry = portable.find(id=review["id"]).get_text()
+        for field in ("name", "deliverable", "price"):
+            assert review[field] in entry
+            assert review[field].replace("–", "-").replace("’", "'") in text
     assert "maintenance" not in text and "Auto Publications" not in text
     urls = [
         annotation.get_object()["/A"]["/URI"]

@@ -229,7 +229,7 @@ def seo_profile_for_route(
         description = INQUIRY_DESCRIPTION
     elif route == "assets/referral/devin-teichrow-referral-packet.html":
         title = f"{INQUIRY_TITLE} | Devin Teichrow"
-        description = "Devin Teichrow’s guide to historical research, study review, and writing commissions."
+        description = "Devin Teichrow’s guide to historical research, epidemiological review, consultation, and writing commissions."
         noindex = True
         redirect_url = f"{PUBLIC_SITE_ORIGIN}/opportunities/"
 

@@ -784,15 +784,15 @@ atlases:
     assert "history of disease" in opportunities_text
     assert "working in neurology at UC Irvine" not in opportunities_text
     services = BeautifulSoup(opportunities_text, "html.parser")
-    assert len(services.select(".review-entry")) == 2
+    assert len(services.select(".review-entry")) == 3
     assert services.h1.get_text() == "Research and writing"
     assert "Download the one-page guide" in opportunities_text
     assert "Domain direction" not in opportunities_text
     assert "DNS" not in services.get_text()
     assert "devinteichrow@gmail.com" in opportunities_text
-    assert "Commission a piece" in opportunities_text
+    assert "commission a piece" in services.select_one("#commissions").get_text()
     assert "before I start" in opportunities_text
-    assert len(services.select(".review-sample a")) == 2
+    assert len(services.select(".review-sample a")) == 3
     inquiries = [item for item in search_index if item["url"] == "/opportunities/"]
     assert len(inquiries) == 1
     assert inquiries[0]["title"] == services.h1.get_text()
