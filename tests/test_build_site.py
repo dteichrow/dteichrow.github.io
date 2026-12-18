@@ -769,6 +769,10 @@ atlases:
         "/assets/about/josie-window.webp", "/assets/about/josie-nap.webp"
     ]
     assert all("Josie" in img["alt"] for img in portraits)
+    for photo in portraits:
+        assert "240w" in photo["srcset"] and "384w" in photo["srcset"]
+        assert photo["src"] + " 768w" in photo["srcset"]
+        assert photo["sizes"]
     assert about_soup.select_one('.about-bio a[href="/opportunities/"]')
     assert about_soup.select_one('.about-bio a[href="/hiring/"]')
     assert "University of California, Irvine" not in about_text

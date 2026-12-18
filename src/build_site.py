@@ -443,6 +443,21 @@ def render_about_page(base_url: str) -> str:
     def href(route):
         return html.escape(link_for(base_url, route))
 
+    def josie_photo(pose, alt, *, eager=False):
+        path = f"assets/about/josie-{pose}"
+        src = href(f"{path}.webp")
+        srcset = ", ".join(
+            [f"{href(f'{path}-{width}.webp')} {width}w" for width in (240, 384)]
+            + [f"{src} 768w"]
+        )
+        priority = ' fetchpriority="high"' if eager else ""
+        return (
+            f'<img src="{src}" srcset="{srcset}" '
+            'sizes="(max-width: 600px) calc(50vw - 27px), '
+            '(max-width: 960px) calc(46vw - 5px), (max-width: 1440px) 23vw, 326px" '
+            f'alt="{html.escape(alt)}" width="768" height="1024"{priority}>'
+        )
+
     return base_html(
         title="About | Edge of Epidemiology",
         description="Devin Teichrow, epidemiologist and writer behind The Edge of Epidemiology.",
@@ -462,8 +477,8 @@ def render_about_page(base_url: str) -> str:
             <p class="portfolio-links"><a href="{href("opportunities/")}">Research and writing</a><a href="{href("hiring/")}">For hiring teams</a></p>
           </div>
           <figure class="about-josie">
-            <img src="{href("assets/about/josie-window.webp")}" alt="Josie, a gray tabby, looking over her shoulder by the window." width="768" height="1024" fetchpriority="high">
-            <img src="{href("assets/about/josie-nap.webp")}" alt="Josie asleep on her perch with one white paw under her chin." width="768" height="1024">
+            {josie_photo("window", "Josie, a gray tabby, looking over her shoulder by the window.", eager=True)}
+            {josie_photo("nap", "Josie asleep on her perch with one white paw under her chin.")}
             <figcaption>Josie, before and after reading the first draft.</figcaption>
           </figure>
         </div>
